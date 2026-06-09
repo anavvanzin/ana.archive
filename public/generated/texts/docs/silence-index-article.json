@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "id": "silence-index-article",
+    "slug": "silence-index-article",
+    "kind": "proposal",
+    "title": "The Silence Index — Potential Article",
+    "section": "ideas",
+    "sectionLabel": "Ideias",
+    "status": "proposta",
+    "summary": "Esboca um artigo possivel sobre quais alegorias falam e quais permanecem silenciosas no corpus.",
+    "featured": true,
+    "tags": [
+      "silence-index",
+      "artigo",
+      "voz"
+    ],
+    "sourcePath": "ideias/Silence_Index_article.md",
+    "updatedAt": "2026-04-03",
+    "excerpt": "The Silence Index — Potential Article Core idea Map which allegories SPEAK vs.",
+    "wordCount": 262,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        2,
+        8
+      ],
+      "regimes": [
+        "NORMATIVO",
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "UK"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "o-silencio-da-justica",
+        "capitulo-6",
+        "capitulo-7"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "the-silence-index-potential-article",
+      "level": 1,
+      "text": "The Silence Index — Potential Article"
+    },
+    {
+      "id": "core-idea",
+      "level": 2,
+      "text": "Core idea"
+    },
+    {
+      "id": "evidence-from-the-corpus",
+      "level": 2,
+      "text": "Evidence from the corpus"
+    },
+    {
+      "id": "thesis-argument",
+      "level": 2,
+      "text": "Thesis argument"
+    },
+    {
+      "id": "potential-11th-indicator",
+      "level": 2,
+      "text": "Potential 11th indicator?"
+    },
+    {
+      "id": "possible-title",
+      "level": 2,
+      "text": "Possible title"
+    },
+    {
+      "id": "connection-to-existing-theory",
+      "level": 2,
+      "text": "Connection to existing theory"
+    }
+  ],
+  "html": "<h1 id=\"the-silence-index-potential-article\" tabindex=\"-1\">The Silence Index — Potential Article</h1>\n<h2 id=\"core-idea\" tabindex=\"-1\">Core idea</h2>\n<p>Map which allegories SPEAK vs. which are SILENT across the corpus. Silence as an unmeasured dimension of endurecimento — a qualitative layer the 10 quantitative indicators miss.</p>\n<h2 id=\"evidence-from-the-corpus\" tabindex=\"-1\">Evidence from the corpus</h2>\n<ul>\n<li><strong>BR-007</strong> (1827): Justice as speaking statue (prosopopeia) — she HAS voice</li>\n<li><strong>BR-009</strong> (1961): Ceschiatti's Justiça — eyes closed, mouth sealed, mute granite</li>\n<li><strong>FR-008</strong> (1915): Steinlen's Marianne — mouth OPEN, screaming, calling to war</li>\n<li><strong>FR-009</strong> (early 20th c.): Marianne bust — no mouth articulation, silent emblem</li>\n<li><strong>UK-006</strong> (1915): &quot;Women of Britain SAY 'Go!'&quot; — real women given VOICE while allegories lose it</li>\n<li><strong>US-011</strong> (1917): &quot;Wake up America!&quot; — Columbia SLEEPS, cannot speak</li>\n<li><strong>US-008</strong> (1913): Reicher as Columbia — a real woman who can actually speak, inhabiting the silent allegory</li>\n</ul>\n<h2 id=\"thesis-argument\" tabindex=\"-1\">Thesis argument</h2>\n<p>The trajectory from BR-007 (speaking Justice, 1827) to BR-009 (mute Justice, 1961) parallels the endurecimento trajectory: as the body hardens, the voice disappears. Silence is not merely the absence of speech — it is the RESULT of purification. The normative regime requires silence because speech implies agency, individuality, temporality — everything endurecimento eliminates.</p>\n<h2 id=\"potential-11th-indicator\" tabindex=\"-1\">Potential 11th indicator?</h2>\n<p><code>silenciamento</code> — Score 0 (speaking/crying/calling) to 3 (sealed lips/no mouth/geometric abstraction of face)</p>\n<h2 id=\"possible-title\" tabindex=\"-1\">Possible title</h2>\n<p>&quot;O Silêncio da Justiça: A Voz Perdida da Alegoria Feminina na Cultura Jurídica&quot;</p>\n<h2 id=\"connection-to-existing-theory\" tabindex=\"-1\">Connection to existing theory</h2>\n<ul>\n<li>Mondzain (2002): the economy of the icon is an economy of silence — the image that speaks too much destabilizes authority</li>\n<li>Goodrich: <em>ius imaginum</em> — the law of images presupposes images that do not talk back</li>\n<li>Didi-Huberman on the <em>voeu de silence</em> of institutional images</li>\n</ul>\n",
+  "plainText": "The Silence Index — Potential Article Core idea Map which allegories SPEAK vs. which are SILENT across the corpus. Silence as an unmeasured dimension of endurecimento — a qualitative layer the 10 quantitative indicators miss. Evidence from the corpus BR-007 (1827): Justice as speaking statue (prosopopeia) — she HAS voice BR-009 (1961): Ceschiatti's Justiça — eyes closed, mouth sealed, mute granite FR-008 (1915): Steinlen's Marianne — mouth OPEN, screaming, calling to war FR-009 (early 20th c.): Marianne bust — no mouth articulation, silent emblem UK-006 (1915): \"Women of Britain SAY 'Go!'\" — real women given VOICE while allegories lose it US-011 (1917): \"Wake up America!\" — Columbia SLEEPS, cannot speak US-008 (1913): Reicher as Columbia — a real woman who can actually speak, inhabiting the silent allegory Thesis argument The trajectory from BR-007 (speaking Justice, 1827) to BR-009 (mute Justice, 1961) parallels the endurecimento trajectory: as the body hardens, the voice disappears. Silence is not merely the absence of speech — it is the RESULT of purification. The normative regime requires silence because speech implies agency, individuality, temporality — everything endurecimento eliminates. Potential 11th indicator? silenciamento — Score 0 (speaking/crying/calling) to 3 (sealed lips/no mouth/geometric abstraction of face) Possible title \"O Silêncio da Justiça: A Voz Perdida da Alegoria Feminina na Cultura Jurídica\" Connection to existing theory Mondzain (2002): the economy of the icon is an economy of silence — the image that speaks too much destabilizes authority Goodrich: ius imaginum — the law of images presupposes images that do not talk back Didi-Huberman on the voeu de silence of institutional images",
+  "excerpt": "The Silence Index — Potential Article Core idea Map which allegories SPEAK vs.",
+  "chunks": [
+    {
+      "id": "silence-index-article::0",
+      "heading": "Core idea",
+      "index": 0,
+      "text": "Map which allegories SPEAK vs. which are SILENT across the corpus. Silence as an unmeasured dimension of endurecimento — a qualitative layer the 10 quantitative indicators miss.",
+      "wordCount": 27
+    },
+    {
+      "id": "silence-index-article::0",
+      "heading": "Evidence from the corpus",
+      "index": 0,
+      "text": "BR 007 (1827): Justice as speaking statue (prosopopeia) — she HAS voice BR 009 (1961): Ceschiatti's Justiça — eyes closed, mouth sealed, mute granite FR 008 (1915): Steinlen's Marianne — mouth OPEN, screaming, calling to war FR 009 (early 20th c.): Marianne bust — no mouth articulation, silent emblem UK 006 (1915): \"Women of Britain SAY 'Go!'\" — real women given VOICE while allegories lose it US 011 (1917): \"Wake up America!\" — Columbia SLEEPS, cannot speak US 008 (1913): Reicher as Columbia — a real woman who can actually speak, inhabiting the silent allegory",
+      "wordCount": 95
+    },
+    {
+      "id": "silence-index-article::0",
+      "heading": "Thesis argument",
+      "index": 0,
+      "text": "The trajectory from BR 007 (speaking Justice, 1827) to BR 009 (mute Justice, 1961) parallels the endurecimento trajectory: as the body hardens, the voice disappears. Silence is not merely the absence of speech — it is the RESULT of purification. The normative regime requires silence because speech implies agency, individuality, temporality — everything endurecimento eliminates.",
+      "wordCount": 55
+    },
+    {
+      "id": "silence-index-article::0",
+      "heading": "Potential 11th indicator?",
+      "index": 0,
+      "text": "silenciamento — Score 0 (speaking/crying/calling) to 3 (sealed lips/no mouth/geometric abstraction of face)",
+      "wordCount": 13
+    },
+    {
+      "id": "silence-index-article::0",
+      "heading": "Possible title",
+      "index": 0,
+      "text": "\"O Silêncio da Justiça: A Voz Perdida da Alegoria Feminina na Cultura Jurídica\"",
+      "wordCount": 13
+    },
+    {
+      "id": "silence-index-article::0",
+      "heading": "Connection to existing theory",
+      "index": 0,
+      "text": "Mondzain (2002): the economy of the icon is an economy of silence — the image that speaks too much destabilizes authority Goodrich: ius imaginum — the law of images presupposes images that do not talk back Didi Huberman on the voeu de silence of institutional images",
+      "wordCount": 46
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-6",
+      "title": "Análise Quantitativa: Padrões Iconométricos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "o-silencio-da-justica",
+      "title": "O Silêncio da Justiça: Voz, Mutismo e a Purificação do Corpo Alegórico Feminino na Iconografia Jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    }
+  ]
+}

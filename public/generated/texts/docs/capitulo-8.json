@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "capitulo-8",
+    "slug": "capitulo-8",
+    "kind": "chapter",
+    "title": "O Atlas Iconocrático: Princípios e Arquitetura",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "esqueleto",
+    "summary": "Define os principios do Atlas Iconocratico e o Zwischenraum como forma de composicao argumentativa e nao apenas expositiva.",
+    "featured": true,
+    "tags": [
+      "atlas",
+      "zwischenraum",
+      "warburg"
+    ],
+    "sourcePath": "capitulo-8.md",
+    "updatedAt": "2026-03-23",
+    "excerpt": "Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura 8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação 8.2 — Critérios de composição dos painéis 8.3 — O Zwischenraum como princípio estruturante",
+    "wordCount": 33,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regimes": [
+        "FUNDACIONAL",
+        "NORMATIVO",
+        "MILITAR",
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "UK",
+        "US",
+        "DE",
+        "BE"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-9",
+        "pipeline-artigos-2026",
+        "o-contrato-visual-mapa"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "capitulo-8-o-atlas-iconocratico-principios-e-arquitetura",
+      "level": 1,
+      "text": "Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura"
+    },
+    {
+      "id": "8-1-do-mnemosyne-ao-atlas-iconocratico-heranca-e-adaptacao",
+      "level": 2,
+      "text": "8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação"
+    },
+    {
+      "id": "8-2-criterios-de-composicao-dos-paineis",
+      "level": 2,
+      "text": "8.2 — Critérios de composição dos painéis"
+    },
+    {
+      "id": "8-3-o-zwischenraum-como-principio-estruturante",
+      "level": 2,
+      "text": "8.3 — O Zwischenraum como princípio estruturante"
+    }
+  ],
+  "html": "<h1 id=\"capitulo-8-o-atlas-iconocratico-principios-e-arquitetura\" tabindex=\"-1\">Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura</h1>\n<h2 id=\"8-1-do-mnemosyne-ao-atlas-iconocratico-heranca-e-adaptacao\" tabindex=\"-1\">8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação</h2>\n<h2 id=\"8-2-criterios-de-composicao-dos-paineis\" tabindex=\"-1\">8.2 — Critérios de composição dos painéis</h2>\n<h2 id=\"8-3-o-zwischenraum-como-principio-estruturante\" tabindex=\"-1\">8.3 — O Zwischenraum como princípio estruturante</h2>\n",
+  "plainText": "Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura 8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação 8.2 — Critérios de composição dos painéis 8.3 — O Zwischenraum como princípio estruturante",
+  "excerpt": "Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura 8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação 8.2 — Critérios de composição dos painéis 8.3 — O Zwischenraum como princípio estruturante",
+  "chunks": [],
+  "backlinks": [
+    {
+      "slug": "introducao",
+      "title": "Introdução — Feminilidade de Estado e a Constituição Estética da Autoridade",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "capitulo-4",
+      "title": "Desenho Metodológico: Métodos Mistos Sequenciais",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "capitulo-9",
+      "title": "Os 8 Painéis do Atlas Iconocrático",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "conclusao",
+      "title": "Conclusão",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "plano-redacao",
+      "title": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "o-contrato-visual-mapa",
+      "title": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual)",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    },
+    {
+      "slug": "pipeline-artigos-2026",
+      "title": "Pipeline de Artigos — Abril a Junho 2026",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    }
+  ]
+}

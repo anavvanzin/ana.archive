@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "january-8-epilogue",
+    "slug": "january-8-epilogue",
+    "kind": "note",
+    "title": "January 8 Epilogue — Iconoclasm of the Justiça",
+    "section": "ideas",
+    "sectionLabel": "Ideias",
+    "status": "ativo",
+    "summary": "Lê o ataque de 8 de janeiro a Justica de Ceschiatti como epilogo iconoclasta da tese.",
+    "featured": true,
+    "tags": [
+      "8-de-janeiro",
+      "iconoclastia",
+      "brasilia"
+    ],
+    "sourcePath": "ideias/January_8_Epilogue.md",
+    "updatedAt": "2026-04-03",
+    "excerpt": "January 8 Epilogue — Iconoclasm of the Justiça Core idea BR-009 (Ceschiatti's Justiça, STF Brasília) was attacked and damaged on January 8, 2023.",
+    "wordCount": 131,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        8
+      ],
+      "regimes": [
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR"
+      ],
+      "corpusIds": [
+        "BR-009"
+      ],
+      "docs": [
+        "iconocracia-tropical",
+        "capitulo-7",
+        "conclusao"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "january-8-epilogue-iconoclasm-of-the-justica",
+      "level": 1,
+      "text": "January 8 Epilogue — Iconoclasm of the Justiça"
+    },
+    {
+      "id": "core-idea",
+      "level": 2,
+      "text": "Core idea"
+    },
+    {
+      "id": "symmetry",
+      "level": 2,
+      "text": "Symmetry"
+    },
+    {
+      "id": "thesis-closing",
+      "level": 2,
+      "text": "Thesis closing"
+    }
+  ],
+  "html": "<h1 id=\"january-8-epilogue-iconoclasm-of-the-justica\" tabindex=\"-1\">January 8 Epilogue — Iconoclasm of the Justiça</h1>\n<h2 id=\"core-idea\" tabindex=\"-1\">Core idea</h2>\n<p>BR-009 (Ceschiatti's Justiça, STF Brasília) was attacked and damaged on January 8, 2023. The thesis's paradigmatic case of Brazilian endurecimento became a site of iconoclasm in living memory.</p>\n<h2 id=\"symmetry\" tabindex=\"-1\">Symmetry</h2>\n<ul>\n<li><strong>US-008</strong> (Reicher, 1913): the Contrato Sexual Visual broken from the LEFT (suffragists reclaim Columbia)</li>\n<li><strong>BR-009</strong> (January 8, 2023): the Contrato Sexual Visual broken from the RIGHT (insurrectionists attack Justiça)</li>\n</ul>\n<p>Both actions target the allegorical body as proxy for the state. One demands inclusion; the other rejects legitimacy entirely.</p>\n<h2 id=\"thesis-closing\" tabindex=\"-1\">Thesis closing</h2>\n<p>The granite body that represented 60 years of state authority was broken — not by critics, but by a mob that believed the state itself was illegitimate. When the endurecimento fails — when the purified body no longer convinces — what remains?</p>\n",
+  "plainText": "January 8 Epilogue — Iconoclasm of the Justiça Core idea BR-009 (Ceschiatti's Justiça, STF Brasília) was attacked and damaged on January 8, 2023. The thesis's paradigmatic case of Brazilian endurecimento became a site of iconoclasm in living memory. Symmetry US-008 (Reicher, 1913): the Contrato Sexual Visual broken from the LEFT (suffragists reclaim Columbia) BR-009 (January 8, 2023): the Contrato Sexual Visual broken from the RIGHT (insurrectionists attack Justiça) Both actions target the allegorical body as proxy for the state. One demands inclusion; the other rejects legitimacy entirely. Thesis closing The granite body that represented 60 years of state authority was broken — not by critics, but by a mob that believed the state itself was illegitimate. When the endurecimento fails — when the purified body no longer convinces — what remains?",
+  "excerpt": "January 8 Epilogue — Iconoclasm of the Justiça Core idea BR-009 (Ceschiatti's Justiça, STF Brasília) was attacked and damaged on January 8, 2023.",
+  "chunks": [
+    {
+      "id": "january-8-epilogue::0",
+      "heading": "Core idea",
+      "index": 0,
+      "text": "BR 009 (Ceschiatti's Justiça, STF Brasília) was attacked and damaged on January 8, 2023. The thesis's paradigmatic case of Brazilian endurecimento became a site of iconoclasm in living memory.",
+      "wordCount": 29
+    },
+    {
+      "id": "january-8-epilogue::0",
+      "heading": "Symmetry",
+      "index": 0,
+      "text": "US 008 (Reicher, 1913): the Contrato Sexual Visual broken from the LEFT (suffragists reclaim Columbia) BR 009 (January 8, 2023): the Contrato Sexual Visual broken from the RIGHT (insurrectionists attack Justiça) Both actions target the allegorical body as proxy for the state. One demands inclusion; the other rejects legitimacy entirely.",
+      "wordCount": 50
+    },
+    {
+      "id": "january-8-epilogue::0",
+      "heading": "Thesis closing",
+      "index": 0,
+      "text": "The granite body that represented 60 years of state authority was broken — not by critics, but by a mob that believed the state itself was illegitimate. When the endurecimento fails — when the purified body no longer convinces — what remains?",
+      "wordCount": 42
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-7",
+      "title": "Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "conclusao",
+      "title": "Conclusão",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "iconocracia-tropical",
+      "title": "Iconocracia Tropical: regime visual, letramento jurídico e a crise simbólica de 8 de janeiro de 2023",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    },
+    {
+      "slug": "maria-marianne-e-a-republica",
+      "title": "Maria, Marianne e a República: Disputa de Soberania Afetiva na Primeira República (1889–1922)",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    }
+  ]
+}

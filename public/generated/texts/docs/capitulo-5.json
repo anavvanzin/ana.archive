@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "id": "capitulo-5",
+    "slug": "capitulo-5",
+    "kind": "chapter",
+    "title": "O Corpus: Construção, Codificação e Infraestrutura",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "esqueleto",
+    "summary": "Documenta a construcao do corpus, os criterios de escopo, a codificacao e a infraestrutura que sustentam a tese.",
+    "featured": false,
+    "tags": [
+      "corpus",
+      "codificacao",
+      "infraestrutura"
+    ],
+    "sourcePath": "capitulo-5.md",
+    "updatedAt": "2026-03-23",
+    "excerpt": "Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura 5.1 — Amostragem estratificada: critérios de seleção e representação 5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais 5.2.1 — Definição Designa-se por Purificação Clássica a opera",
+    "wordCount": 943,
+    "readingMinutes": 4,
+    "relations": {
+      "panels": [
+        5,
+        7
+      ],
+      "regimes": [
+        "FUNDACIONAL",
+        "NORMATIVO",
+        "MILITAR"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "UK",
+        "DE",
+        "BE",
+        "US"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-4",
+        "capitulo-6",
+        "absence-corpus"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "capitulo-5-o-corpus-construcao-codificacao-e-infraestrutura",
+      "level": 1,
+      "text": "Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura"
+    },
+    {
+      "id": "5-1-amostragem-estratificada-criterios-de-selecao-e-representacao",
+      "level": 2,
+      "text": "5.1 — Amostragem estratificada: critérios de seleção e representação"
+    },
+    {
+      "id": "5-2-purificacao-classica-o-quarto-conceito-original-e-seus-10-indicadores-ordinais",
+      "level": 2,
+      "text": "5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais"
+    },
+    {
+      "id": "5-2-1-definicao",
+      "level": 3,
+      "text": "5.2.1 — Definição"
+    },
+    {
+      "id": "5-2-2-matriz-primaria-juridica",
+      "level": 3,
+      "text": "5.2.2 — Matriz primária jurídica"
+    },
+    {
+      "id": "5-2-3-extensao-ferramental",
+      "level": 3,
+      "text": "5.2.3 — Extensão ferramental"
+    },
+    {
+      "id": "5-2-4-operacionalizacao-os-10-indicadores-ordinais",
+      "level": 3,
+      "text": "5.2.4 — Operacionalização: os 10 indicadores ordinais"
+    },
+    {
+      "id": "5-2-5-articulacao-com-os-outros-tres-conceitos-originais",
+      "level": 3,
+      "text": "5.2.5 — Articulação com os outros três conceitos originais"
+    },
+    {
+      "id": "5-3-sistema-de-codificacao-iconocode-e-integracao-iconclass",
+      "level": 2,
+      "text": "5.3 — Sistema de codificação IconoCode e integração ICONCLASS"
+    },
+    {
+      "id": "5-4-infraestrutura-digital-github-drive-notion",
+      "level": 2,
+      "text": "5.4 — Infraestrutura digital: GitHub, Drive, Notion"
+    }
+  ],
+  "html": "<h1 id=\"capitulo-5-o-corpus-construcao-codificacao-e-infraestrutura\" tabindex=\"-1\">Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura</h1>\n<h2 id=\"5-1-amostragem-estratificada-criterios-de-selecao-e-representacao\" tabindex=\"-1\">5.1 — Amostragem estratificada: critérios de seleção e representação</h2>\n<h2 id=\"5-2-purificacao-classica-o-quarto-conceito-original-e-seus-10-indicadores-ordinais\" tabindex=\"-1\">5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais</h2>\n<h3 id=\"5-2-1-definicao\" tabindex=\"-1\">5.2.1 — Definição</h3>\n<p>Designa-se por <strong>Purificação Clássica</strong> a operação formal pela qual o regime iconocrático extrai o feminino histórico — sua biografia, sua materialidade contingente, sua subjetividade — e o fixa numa superfície alegórica eterna, neoclássica e funcional à soberania. Essa operação não é metáfora, mas mecanismo mensurável: aparece na rigidez postural, no apagamento do gesto, na uniformização facial, no recobrimento heráldico que substitui o corpo singular por um repertório institucional. Trata-se do quarto conceito original desta tese, ao lado do Contrato Sexual Visual (Cap. 1), da Feminilidade de Estado (Cap. 2.2) e do Contrato Racial Visual (Cap. 3). Diferentemente desses três, que designam efeitos políticos, jurídicos e raciais do regime iconocrático, a Purificação Clássica designa o <strong>mecanismo formal</strong> que os produz e os torna acessíveis à mensuração empírica.</p>\n<h3 id=\"5-2-2-matriz-primaria-juridica\" tabindex=\"-1\">5.2.2 — Matriz primária jurídica</h3>\n<p>A genealogia primária da Purificação Clássica é interna à história do direito ocidental. Ernst Kantorowicz, em <em>Os Dois Corpos do Rei</em> (1957), descreve a operação fundamental pela qual a teologia política medieval separa o corpo natural do soberano (mortal, contingente, histórico) do corpo político (perpétuo, abstrato, institucional). Essa cisão é o ato inaugural da purificação jurídica: o corpo concreto é deixado para trás como suporte transitório, enquanto o corpo simbólico é elevado à perenidade institucional. Pierre Legendre (1994) prolonga essa operação quando descreve a antropologia dogmática do Ocidente como uma maquinaria que produz &quot;corpos sem palavras&quot; inscritos numa dogmática do espelho — corpos cuja função é refletir a Lei, não falar por si. António Manuel Hespanha, em <em>Cultura Jurídica Europeia: síntese de um milénio</em> (2005), demonstra como categorias morais e estamentais estabilizam classificações do humano que precedem e enquadram qualquer figuração visual. Os três autores convergem na descrição de um gesto especificamente jurídico: a transformação do humano histórico em forma institucional perdurável. A alegoria feminina estatal é a aplicação iconográfica desse gesto sobre o corpo da mulher.</p>\n<h3 id=\"5-2-3-extensao-ferramental\" tabindex=\"-1\">5.2.3 — Extensão ferramental</h3>\n<p>Para operacionalizar empiricamente a Purificação Clássica sobre as 145 peças do corpus, mobilizam-se três aparatos conceituais externos à dogmática jurídica, tomados como ferramentas analíticas pontuais. Bruno Latour, em <em>Jamais fomos modernos</em> (1991), descreve a &quot;purificação&quot; como o gesto moderno por excelência: a separação ontológica entre humanos e não-humanos, entre natureza e cultura, que permite à modernidade gerir o mundo como conjunto de domínios estanques. Donna Haraway, no <em>Manifesto Ciborgue</em> (1985), oferece o reverso crítico desse gesto: o ciborgue como figura híbrida que recusa a partição purificadora. Aqui se localiza o paralelo analítico decisivo desta tese — a alegoria feminina jurídica é, estruturalmente, o <strong>inverso do ciborgue</strong>: onde o ciborgue celebra a fronteira porosa entre orgânico e inorgânico, a Justitia neoclássica fixa o corpo feminino como superfície purificada e fechada. Philippe Descola, em <em>As Formas do Visível</em> (2023 [2021]), completa o triângulo ao descrever como a ontologia naturalista do Ocidente moderno produz figuras de &quot;presença sem agência&quot; — corpos visíveis dos quais a interioridade é deliberadamente subtraída. Esses três aparatos não fundam o conceito de Purificação Clássica; eles fornecem o vocabulário técnico que permite mensurá-lo.</p>\n<h3 id=\"5-2-4-operacionalizacao-os-10-indicadores-ordinais\" tabindex=\"-1\">5.2.4 — Operacionalização: os 10 indicadores ordinais</h3>\n<p>A Purificação Clássica é mensurada empiricamente, em cada peça do corpus, por meio de dez indicadores ordinais aplicados em escala de 0 a 3, conforme protocolo IconoCode documentado no codebook (ver Codebook — 10 indicadores). Os indicadores são: <strong>desincorporação</strong> (grau de subtração da carne em favor do drapeado abstrato), <strong>rigidez postural</strong> (imobilidade frontal versus dinamismo gestual), <strong>dessexualização</strong> (recobrimento ou neutralização dos marcadores sexuais), <strong>uniformização facial</strong> (substituição do rosto singular por máscara genérica neoclássica), <strong>heraldicização</strong> (incorporação de insígnias estatais que recobrem o corpo), <strong>enquadramento arquitetônico</strong> (fixação numa moldura institucional fixa), <strong>apagamento narrativo</strong> (supressão de cena, contexto, ação), <strong>monocromatização</strong> (redução da paleta cromática a brancos, bronzes e mármores), <strong>serialidade</strong> (replicação industrial do mesmo modelo em moedas, selos, monumentos) e <strong>inscrição estatal</strong> (presença de letra, sigla ou divisa que ancora a figura à soberania). A soma desses dez indicadores, por peça, fornece o índice de endurecimento — termo operacional que designa, na prática estatística desta tese, o resultado mensurável da operação que a Purificação Clássica nomeia conceitualmente.</p>\n<h3 id=\"5-2-5-articulacao-com-os-outros-tres-conceitos-originais\" tabindex=\"-1\">5.2.5 — Articulação com os outros três conceitos originais</h3>\n<p>A Purificação Clássica não substitui os outros três originais; articula-os. O Contrato Sexual Visual descreve a economia política do regime: o feminino é convocado como imagem para que as mulheres reais permaneçam excluídas. A Feminilidade de Estado descreve o efeito subjetivo dessa economia sobre o corpo alegórico: ele se torna recipiente vazio apto a transportar afeto público. O Contrato Racial Visual descreve a distribuição racial desigual da operação: a alegoria &quot;universal&quot; é constitutivamente branca, e sua transferência transatlântica instala um padrão racializado nos repertórios pós-coloniais. A Purificação Clássica é o mecanismo formal que torna os três efeitos possíveis e os torna acessíveis à comparação iconométrica. Sem ela, os três outros conceitos permaneceriam descrições políticas sem ancoragem mensurável; com ela, ganham corpo empírico no índice ordinal.</p>\n<blockquote>\n<p><strong>Nota sobre o recorte:</strong> A Purificação Clássica, tal como aqui formulada, não engaja a tradição decolonial latino-americana (Lugones, Curiel, Segato) como filiação programática; tais autoras serão mobilizadas pontualmente no Cap. 3 para a discussão do Contrato Racial Visual. Tampouco se filia aos desdobramentos pós-2000 do ciberfeminismo (Plant, VNS Matrix, xenofeminismo de Laboria Cuboniks). Os operadores Haraway/Latour/Descola entram, neste capítulo, como ferramentas analíticas para a mensuração da operação jurídica de purificação descrita por Kantorowicz, Legendre e Hespanha — não como adesão ao projeto político-tecnológico ciberfeminista. Essa discussão é reservada a desdobramentos pós-defesa.</p>\n</blockquote>\n<h2 id=\"5-3-sistema-de-codificacao-iconocode-e-integracao-iconclass\" tabindex=\"-1\">5.3 — Sistema de codificação IconoCode e integração ICONCLASS</h2>\n<h2 id=\"5-4-infraestrutura-digital-github-drive-notion\" tabindex=\"-1\">5.4 — Infraestrutura digital: GitHub, Drive, Notion</h2>\n",
+  "plainText": "Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura 5.1 — Amostragem estratificada: critérios de seleção e representação 5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais 5.2.1 — Definição Designa-se por Purificação Clássica a operação formal pela qual o regime iconocrático extrai o feminino histórico — sua biografia, sua materialidade contingente, sua subjetividade — e o fixa numa superfície alegórica eterna, neoclássica e funcional à soberania. Essa operação não é metáfora, mas mecanismo mensurável: aparece na rigidez postural, no apagamento do gesto, na uniformização facial, no recobrimento heráldico que substitui o corpo singular por um repertório institucional. Trata-se do quarto conceito original desta tese, ao lado do Contrato Sexual Visual (Cap. 1), da Feminilidade de Estado (Cap. 2.2) e do Contrato Racial Visual (Cap. 3). Diferentemente desses três, que designam efeitos políticos, jurídicos e raciais do regime iconocrático, a Purificação Clássica designa o mecanismo formal que os produz e os torna acessíveis à mensuração empírica. 5.2.2 — Matriz primária jurídica A genealogia primária da Purificação Clássica é interna à história do direito ocidental. Ernst Kantorowicz, em Os Dois Corpos do Rei (1957), descreve a operação fundamental pela qual a teologia política medieval separa o corpo natural do soberano (mortal, contingente, histórico) do corpo político (perpétuo, abstrato, institucional). Essa cisão é o ato inaugural da purificação jurídica: o corpo concreto é deixado para trás como suporte transitório, enquanto o corpo simbólico é elevado à perenidade institucional. Pierre Legendre (1994) prolonga essa operação quando descreve a antropologia dogmática do Ocidente como uma maquinaria que produz \"corpos sem palavras\" inscritos numa dogmática do espelho — corpos cuja função é refletir a Lei, não falar por si. António Manuel Hespanha, em Cultura Jurídica Europeia: síntese de um milénio (2005), demonstra como categorias morais e estamentais estabilizam classificações do humano que precedem e enquadram qualquer figuração visual. Os três autores convergem na descrição de um gesto especificamente jurídico: a transformação do humano histórico em forma institucional perdurável. A alegoria feminina estatal é a aplicação iconográfica desse gesto sobre o corpo da mulher. 5.2.3 — Extensão ferramental Para operacionalizar empiricamente a Purificação Clássica sobre as 145 peças do corpus, mobilizam-se três aparatos conceituais externos à dogmática jurídica, tomados como ferramentas analíticas pontuais. Bruno Latour, em Jamais fomos modernos (1991), descreve a \"purificação\" como o gesto moderno por excelência: a separação ontológica entre humanos e não-humanos, entre natureza e cultura, que permite à modernidade gerir o mundo como conjunto de domínios estanques. Donna Haraway, no Manifesto Ciborgue (1985), oferece o reverso crítico desse gesto: o ciborgue como figura híbrida que recusa a partição purificadora. Aqui se localiza o paralelo analítico decisivo desta tese — a alegoria feminina jurídica é, estruturalmente, o inverso do ciborgue : onde o ciborgue celebra a fronteira porosa entre orgânico e inorgânico, a Justitia neoclássica fixa o corpo feminino como superfície purificada e fechada. Philippe Descola, em As Formas do Visível (2023 [2021]), completa o triângulo ao descrever como a ontologia naturalista do Ocidente moderno produz figuras de \"presença sem agência\" — corpos visíveis dos quais a interioridade é deliberadamente subtraída. Esses três aparatos não fundam o conceito de Purificação Clássica; eles fornecem o vocabulário técnico que permite mensurá-lo. 5.2.4 — Operacionalização: os 10 indicadores ordinais A Purificação Clássica é mensurada empiricamente, em cada peça do corpus, por meio de dez indicadores ordinais aplicados em escala de 0 a 3, conforme protocolo IconoCode documentado no codebook (ver Codebook — 10 indicadores). Os indicadores são: desincorporação (grau de subtração da carne em favor do drapeado abstrato), rigidez postural (imobilidade frontal versus dinamismo gestual), dessexualização (recobrimento ou neutralização dos marcadores sexuais), uniformização facial (substituição do rosto singular por máscara genérica neoclássica), heraldicização (incorporação de insígnias estatais que recobrem o corpo), enquadramento arquitetônico (fixação numa moldura institucional fixa), apagamento narrativo (supressão de cena, contexto, ação), monocromatização (redução da paleta cromática a brancos, bronzes e mármores), serialidade (replicação industrial do mesmo modelo em moedas, selos, monumentos) e inscrição estatal (presença de letra, sigla ou divisa que ancora a figura à soberania). A soma desses dez indicadores, por peça, fornece o índice de endurecimento — termo operacional que designa, na prática estatística desta tese, o resultado mensurável da operação que a Purificação Clássica nomeia conceitualmente. 5.2.5 — Articulação com os outros três conceitos originais A Purificação Clássica não substitui os outros três originais; articula-os. O Contrato Sexual Visual descreve a economia política do regime: o feminino é convocado como imagem para que as mulheres reais permaneçam excluídas. A Feminilidade de Estado descreve o efeito subjetivo dessa economia sobre o corpo alegórico: ele se torna recipiente vazio apto a transportar afeto público. O Contrato Racial Visual descreve a distribuição racial desigual da operação: a alegoria \"universal\" é constitutivamente branca, e sua transferência transatlântica instala um padrão racializado nos repertórios pós-coloniais. A Purificação Clássica é o mecanismo formal que torna os três efeitos possíveis e os torna acessíveis à comparação iconométrica. Sem ela, os três outros conceitos permaneceriam descrições políticas sem ancoragem mensurável; com ela, ganham corpo empírico no índice ordinal. Nota sobre o recorte: A Purificação Clássica, tal como aqui formulada, não engaja a tradição decolonial latino-americana (Lugones, Curiel, Segato) como filiação programática; tais autoras serão mobilizadas pontualmente no Cap. 3 para a discussão do Contrato Racial Visual. Tampouco se filia aos desdobramentos pós-2000 do ciberfeminismo (Plant, VNS Matrix, xenofeminismo de Laboria Cuboniks). Os operadores Haraway/Latour/Descola entram, neste capítulo, como ferramentas analíticas para a mensuração da operação jurídica de purificação descrita por Kantorowicz, Legendre e Hespanha — não como adesão ao projeto político-tecnológico ciberfeminista. Essa discussão é reservada a desdobramentos pós-defesa. 5.3 — Sistema de codificação IconoCode e integração ICONCLASS 5.4 — Infraestrutura digital: GitHub, Drive, Notion",
+  "excerpt": "Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura 5.1 — Amostragem estratificada: critérios de seleção e representação 5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais 5.2.1 — Definição Designa-se por Purificação Clássica a opera",
+  "chunks": [
+    {
+      "id": "capitulo-5::0",
+      "heading": "5.2.1 — Definição",
+      "index": 0,
+      "text": "Designa se por Purificação Clássica a operação formal pela qual o regime iconocrático extrai o feminino histórico — sua biografia, sua materialidade contingente, sua subjetividade — e o fixa numa superfície alegórica eterna, neoclássica e funcional à soberania. Essa operação não é metáfora, mas mecanismo mensurável: aparece na rigidez postural, no apagamento do gesto, na uniformização facial, no recobrimento heráldico que substitui o corpo singular por um repertório institucional. Trata se do quarto conceito original desta tese, ao lado do Contrato Sexual Visual (Cap. 1), da Feminilidade de Estado (Cap. 2.2) e do Contrato Racial Visual (Cap. 3). Diferentemente desses três, que designam efeitos políticos, jurídicos e raciais do regime iconocrático, a Purificação Clássica designa o mecanismo formal que os produz e os torna acessíveis à mensuração empírica.",
+      "wordCount": 128
+    },
+    {
+      "id": "capitulo-5::0",
+      "heading": "5.2.2 — Matriz primária jurídica",
+      "index": 0,
+      "text": "A genealogia primária da Purificação Clássica é interna à história do direito ocidental. Ernst Kantorowicz, em Os Dois Corpos do Rei (1957), descreve a operação fundamental pela qual a teologia política medieval separa o corpo natural do soberano (mortal, contingente, histórico) do corpo político (perpétuo, abstrato, institucional). Essa cisão é o ato inaugural da purificação jurídica: o corpo concreto é deixado para trás como suporte transitório, enquanto o corpo simbólico é elevado à perenidade institucional. Pierre Legendre (1994) prolonga essa operação quando descreve a antropologia dogmática do Ocidente como uma maquinaria que produz \"corpos sem palavras\" inscritos numa dogmática do espelho — corpos cuja função é refletir a Lei, não falar por si. António Manuel Hespanha, em Cultura Jurídica Europeia: síntese de um milénio (2005), demonstra como categorias morais e estamentais estabilizam classificações do humano que precedem e enquadram qualquer figuração visual. Os três autores convergem na descrição de um gesto especificamente jurídico: a transformação do humano histórico em forma institucional perdurável. A alegoria feminina estatal é a aplicação iconográfica desse gesto sobre o corpo da mulher.",
+      "wordCount": 177
+    },
+    {
+      "id": "capitulo-5::0",
+      "heading": "5.2.3 — Extensão ferramental",
+      "index": 0,
+      "text": "Para operacionalizar empiricamente a Purificação Clássica sobre as 145 peças do corpus, mobilizam se três aparatos conceituais externos à dogmática jurídica, tomados como ferramentas analíticas pontuais. Bruno Latour, em Jamais fomos modernos (1991), descreve a \"purificação\" como o gesto moderno por excelência: a separação ontológica entre humanos e não humanos, entre natureza e cultura, que permite à modernidade gerir o mundo como conjunto de domínios estanques. Donna Haraway, no Manifesto Ciborgue (1985), oferece o reverso crítico desse gesto: o ciborgue como figura híbrida que recusa a partição purificadora. Aqui se localiza o paralelo analítico decisivo desta tese — a alegoria feminina jurídica é, estruturalmente, o inverso do ciborgue : onde o ciborgue celebra a fronteira porosa entre orgânico e inorgânico, a Justitia neoclássica fixa o corpo feminino como superfície purificada e fechada. Philippe Descola, em As Formas do Visível (2023 [2021]), completa o triângulo ao descrever como a ontologia naturalista do Ocidente moderno produz figuras de \"presença sem agência\" — corpos visíveis dos quais a interioridade é deliberadamente subtraída. Esses três aparatos não fundam o conceito de Purificação Clássica; eles fornecem o vocabulário técnico que permite mensurá lo.",
+      "wordCount": 188
+    },
+    {
+      "id": "capitulo-5::0",
+      "heading": "5.2.4 — Operacionalização: os 10 indicadores ordinais",
+      "index": 0,
+      "text": "A Purificação Clássica é mensurada empiricamente, em cada peça do corpus, por meio de dez indicadores ordinais aplicados em escala de 0 a 3, conforme protocolo IconoCode documentado no codebook (ver Codebook — 10 indicadores). Os indicadores são: desincorporação (grau de subtração da carne em favor do drapeado abstrato), rigidez postural (imobilidade frontal versus dinamismo gestual), dessexualização (recobrimento ou neutralização dos marcadores sexuais), uniformização facial (substituição do rosto singular por máscara genérica neoclássica), heraldicização (incorporação de insígnias estatais que recobrem o corpo), enquadramento arquitetônico (fixação numa moldura institucional fixa), apagamento narrativo (supressão de cena, contexto, ação), monocromatização (redução da paleta cromática a brancos, bronzes e mármores), serialidade (replicação industrial do mesmo modelo em moedas, selos, monumentos) e inscrição estatal (presença de letra, sigla ou divisa que ancora a figura à soberania). A soma desses dez indicadores, por peça, fornece o índice de endurecimento — termo operacional que designa, na prática estatística desta tese, o resultado mensurável da operação que a Purificação Clássica nomeia conceitualmente.",
+      "wordCount": 164
+    },
+    {
+      "id": "capitulo-5::0",
+      "heading": "5.2.5 — Articulação com os outros três conceitos originais",
+      "index": 0,
+      "text": "A Purificação Clássica não substitui os outros três originais; articula os. O Contrato Sexual Visual descreve a economia política do regime: o feminino é convocado como imagem para que as mulheres reais permaneçam excluídas. A Feminilidade de Estado descreve o efeito subjetivo dessa economia sobre o corpo alegórico: ele se torna recipiente vazio apto a transportar afeto público. O Contrato Racial Visual descreve a distribuição racial desigual da operação: a alegoria \"universal\" é constitutivamente branca, e sua transferência transatlântica instala um padrão racializado nos repertórios pós coloniais. A Purificação Clássica é o mecanismo formal que torna os três efeitos possíveis e os torna acessíveis à comparação iconométrica. Sem ela, os três outros conceitos permaneceriam descrições políticas sem ancoragem mensurável; com ela, ganham corpo empírico no índice ordinal. Nota sobre o recorte: A Purificação Clássica, tal como aqui formulada, não engaja a tradição decolonial latino americana (Lugones, Curiel, Segato) como filiação programática; tais autoras serão mobilizadas pontualmente no Cap. 3 para a discussão do Contrato Racial Visual. Tampouco se filia aos desdobramentos pós 2000 do ciberfeminismo (Plant, VNS Matrix, xenofeminismo de Laboria Cuboniks). Os operadores Haraway/Latour/Descola entram, neste capítulo, como ferramentas analíticas para a mensuração da operação jurídica de purificação descrita por Kantorowicz, Legendre e Hespanha — não como adesão ao projeto político tecnológico ciberfeminista. Essa discussão é reservada a desdobramentos pós defesa.",
+      "wordCount": 222
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-4",
+      "title": "Desenho Metodológico: Métodos Mistos Sequenciais",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "capitulo-6",
+      "title": "Análise Quantitativa: Padrões Iconométricos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "absence-corpus",
+      "title": "The Absence Corpus — Structured Negatives",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "haptic-dimension",
+      "title": "The Haptic Dimension — Touched Allegories",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    }
+  ]
+}

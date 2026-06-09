@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "id": "conclusao",
+    "slug": "conclusao",
+    "kind": "conclusion",
+    "title": "Conclusão",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "esqueleto",
+    "summary": "Fecha a tese retomando a iconocracia como tecnologia visual do Estado e avaliando as fissuras abertas pelo corpus e pelo atlas.",
+    "featured": false,
+    "tags": [
+      "conclusao",
+      "sintese",
+      "iconocracia"
+    ],
+    "sourcePath": "conclusao.md",
+    "updatedAt": "2026-03-23",
+    "excerpt": "Conclusão C.1 — Síntese dos achados: confirmação, nuances e surpresas A travessia dos nove capítulos consolida a arquitetura de quatro conceitos originais que estrutura a contribuição teórica desta tese.",
+    "wordCount": 263,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        7,
+        8
+      ],
+      "regimes": [
+        "NORMATIVO",
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "US"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-8",
+        "capitulo-9",
+        "january-8-epilogue"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "conclusao",
+      "level": 1,
+      "text": "Conclusão"
+    },
+    {
+      "id": "c-1-sintese-dos-achados-confirmacao-nuances-e-surpresas",
+      "level": 2,
+      "text": "C.1 — Síntese dos achados: confirmação, nuances e surpresas"
+    },
+    {
+      "id": "c-2-o-contrato-sexual-visual-como-chave-de-leitura",
+      "level": 2,
+      "text": "C.2 — O Contrato Sexual Visual como chave de leitura"
+    },
+    {
+      "id": "c-3-implicacoes-para-a-teoria-juridica-e-o-letramento-visual-no-direito",
+      "level": 2,
+      "text": "C.3 — Implicações para a teoria jurídica e o letramento visual no Direito"
+    },
+    {
+      "id": "c-4-os-limites-deste-atlas-e-os-atlas-que-ficam-por-fazer",
+      "level": 2,
+      "text": "C.4 — Os limites deste Atlas e os atlas que ficam por fazer"
+    }
+  ],
+  "html": "<h1 id=\"conclusao\" tabindex=\"-1\">Conclusão</h1>\n<h2 id=\"c-1-sintese-dos-achados-confirmacao-nuances-e-surpresas\" tabindex=\"-1\">C.1 — Síntese dos achados: confirmação, nuances e surpresas</h2>\n<p>A travessia dos nove capítulos consolida a arquitetura de quatro conceitos originais que estrutura a contribuição teórica desta tese. O <strong>Contrato Sexual Visual</strong> (Cap. 1) formula a dimensão iconográfica do contrato sexual formulado por Pateman (1988): a alegoria feminina estatal reconhece simbolicamente o feminino ao mesmo tempo em que perpetua a exclusão cívica das mulheres. A <strong>Feminilidade de Estado</strong> (Cap. 2) descreve o efeito subjetivo dessa economia sobre o corpo alegórico — esvaziado de agência para funcionar como infraestrutura de afeto público, em junção genealógica entre a dogmática totêmica de Legendre (1994) e a hystéra carsoniana (CARSON, 2023). O <strong>Contrato Racial Visual</strong> (Cap. 3) revela a branquitude constitutiva da alegoria &quot;universal&quot; e a transferência transatlântica de modelos neoclássicos que instalam um padrão racializado nos repertórios pós-coloniais. A <strong>Purificação Clássica</strong> (Cap. 5.2) é o mecanismo formal que produz os três efeitos: operação de extração do feminino histórico para fixá-lo no eterno alegórico, ancorada na matriz jurídica de Kantorowicz (1957), Legendre (1994) e Hespanha (2005), e mensurada, em escala ordinal 0–3 sobre as 145 peças do corpus, pelos dez indicadores de endurecimento. Os três primeiros conceitos descrevem efeitos — político, subjetivo, racial; o quarto descreve a operação que os produz, e é sobre ele que recai a operacionalização empírica que distingue metodologicamente esta tese na história da cultura jurídica.</p>\n<h2 id=\"c-2-o-contrato-sexual-visual-como-chave-de-leitura\" tabindex=\"-1\">C.2 — O Contrato Sexual Visual como chave de leitura</h2>\n<h2 id=\"c-3-implicacoes-para-a-teoria-juridica-e-o-letramento-visual-no-direito\" tabindex=\"-1\">C.3 — Implicações para a teoria jurídica e o letramento visual no Direito</h2>\n<h2 id=\"c-4-os-limites-deste-atlas-e-os-atlas-que-ficam-por-fazer\" tabindex=\"-1\">C.4 — Os limites deste Atlas e os atlas que ficam por fazer</h2>\n",
+  "plainText": "Conclusão C.1 — Síntese dos achados: confirmação, nuances e surpresas A travessia dos nove capítulos consolida a arquitetura de quatro conceitos originais que estrutura a contribuição teórica desta tese. O Contrato Sexual Visual (Cap. 1) formula a dimensão iconográfica do contrato sexual formulado por Pateman (1988): a alegoria feminina estatal reconhece simbolicamente o feminino ao mesmo tempo em que perpetua a exclusão cívica das mulheres. A Feminilidade de Estado (Cap. 2) descreve o efeito subjetivo dessa economia sobre o corpo alegórico — esvaziado de agência para funcionar como infraestrutura de afeto público, em junção genealógica entre a dogmática totêmica de Legendre (1994) e a hystéra carsoniana (CARSON, 2023). O Contrato Racial Visual (Cap. 3) revela a branquitude constitutiva da alegoria \"universal\" e a transferência transatlântica de modelos neoclássicos que instalam um padrão racializado nos repertórios pós-coloniais. A Purificação Clássica (Cap. 5.2) é o mecanismo formal que produz os três efeitos: operação de extração do feminino histórico para fixá-lo no eterno alegórico, ancorada na matriz jurídica de Kantorowicz (1957), Legendre (1994) e Hespanha (2005), e mensurada, em escala ordinal 0–3 sobre as 145 peças do corpus, pelos dez indicadores de endurecimento. Os três primeiros conceitos descrevem efeitos — político, subjetivo, racial; o quarto descreve a operação que os produz, e é sobre ele que recai a operacionalização empírica que distingue metodologicamente esta tese na história da cultura jurídica. C.2 — O Contrato Sexual Visual como chave de leitura C.3 — Implicações para a teoria jurídica e o letramento visual no Direito C.4 — Os limites deste Atlas e os atlas que ficam por fazer",
+  "excerpt": "Conclusão C.1 — Síntese dos achados: confirmação, nuances e surpresas A travessia dos nove capítulos consolida a arquitetura de quatro conceitos originais que estrutura a contribuição teórica desta tese.",
+  "chunks": [
+    {
+      "id": "conclusao::0",
+      "heading": "C.1 — Síntese dos achados: confirmação, nuances e surpresas",
+      "index": 0,
+      "text": "A travessia dos nove capítulos consolida a arquitetura de quatro conceitos originais que estrutura a contribuição teórica desta tese. O Contrato Sexual Visual (Cap. 1) formula a dimensão iconográfica do contrato sexual formulado por Pateman (1988): a alegoria feminina estatal reconhece simbolicamente o feminino ao mesmo tempo em que perpetua a exclusão cívica das mulheres. A Feminilidade de Estado (Cap. 2) descreve o efeito subjetivo dessa economia sobre o corpo alegórico — esvaziado de agência para funcionar como infraestrutura de afeto público, em junção genealógica entre a dogmática totêmica de Legendre (1994) e a hystéra carsoniana (CARSON, 2023). O Contrato Racial Visual (Cap. 3) revela a branquitude constitutiva da alegoria \"universal\" e a transferência transatlântica de modelos neoclássicos que instalam um padrão racializado nos repertórios pós coloniais. A Purificação Clássica (Cap. 5.2) é o mecanismo formal que produz os três efeitos: operação de extração do feminino histórico para fixá lo no eterno alegórico, ancorada na matriz jurídica de Kantorowicz (1957), Legendre (1994) e Hespanha (2005), e mensurada, em escala ordinal 0–3 sobre as 145 peças do corpus, pelos dez indicadores de endurecimento. Os três primeiros conceitos descrevem efeitos — político, subjetivo, racial; o quarto descreve a operação que os produz, e é sobre ele que recai a operacionalização empírica que distingue metodologicamente esta tese na história da cultura jurídica.",
+      "wordCount": 219
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "iconocracia-tropical",
+      "title": "Iconocracia Tropical: regime visual, letramento jurídico e a crise simbólica de 8 de janeiro de 2023",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    },
+    {
+      "slug": "january-8-epilogue",
+      "title": "January 8 Epilogue — Iconoclasm of the Justiça",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "id": "absence-corpus",
+    "slug": "absence-corpus",
+    "kind": "note",
+    "title": "The Absence Corpus — Structured Negatives",
+    "section": "ideas",
+    "sectionLabel": "Ideias",
+    "status": "ativo",
+    "summary": "Propõe um corpus das ausencias para tornar visiveis negativos estruturais do repertorio iconografico.",
+    "featured": true,
+    "tags": [
+      "ausencia",
+      "corpus",
+      "negativos"
+    ],
+    "sourcePath": "ideias/Absence_Corpus.md",
+    "updatedAt": "2026-04-03",
+    "excerpt": "The Absence Corpus — Structured Negatives Core idea Systematic study of what's NOT in the corpus: 106 items, zero Black allegories of Justice, zero Indigenous Mariannes, zero male Justices.",
+    "wordCount": 187,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        7,
+        8
+      ],
+      "regimes": [
+        "NORMATIVO",
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "US"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-3",
+        "capitulo-5",
+        "living-allegory-problem"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "the-absence-corpus-structured-negatives",
+      "level": 1,
+      "text": "The Absence Corpus — Structured Negatives"
+    },
+    {
+      "id": "core-idea",
+      "level": 2,
+      "text": "Core idea"
+    },
+    {
+      "id": "structured-absences-by-category",
+      "level": 2,
+      "text": "Structured absences by category"
+    },
+    {
+      "id": "table-format-for-thesis",
+      "level": 2,
+      "text": "Table format for thesis"
+    },
+    {
+      "id": "connection-to-be-congo-1912",
+      "level": 2,
+      "text": "Connection to BE-CONGO-1912"
+    }
+  ],
+  "html": "<h1 id=\"the-absence-corpus-structured-negatives\" tabindex=\"-1\">The Absence Corpus — Structured Negatives</h1>\n<h2 id=\"core-idea\" tabindex=\"-1\">Core idea</h2>\n<p>Systematic study of what's NOT in the corpus: 106 items, zero Black allegories of Justice, zero Indigenous Mariannes, zero male Justices. The corpus proves a negative as powerful as the positive findings.</p>\n<h2 id=\"structured-absences-by-category\" tabindex=\"-1\">Structured absences by category</h2>\n<ul>\n<li><strong>Race:</strong> No Black/Indigenous/Asian allegorical figures representing Justice, Liberty, or the Republic in official state iconography</li>\n<li><strong>Gender inversion:</strong> No male personification of Justice in the 19th-20th century corpus (despite ancient precedents)</li>\n<li><strong>Non-Western traditions:</strong> No Dharma, Ma'at, or other non-Greco-Roman justice personifications in Western state iconography</li>\n<li><strong>Age:</strong> No elderly, no child allegories — always young adult female</li>\n<li><strong>Disability:</strong> No allegorical figure with visible disability (blindfold is symbolic, not disability)</li>\n</ul>\n<h2 id=\"table-format-for-thesis\" tabindex=\"-1\">Table format for thesis</h2>\n<table>\n<thead>\n<tr>\n<th>Absence</th>\n<th>Expected if universal</th>\n<th>Actually found</th>\n<th>What this proves</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Black Justitia</td>\n<td>Yes</td>\n<td>0/106</td>\n<td>Whiteness is constitutive, not incidental</td>\n</tr>\n<tr>\n<td>Male Justitia</td>\n<td>Possible</td>\n<td>0/106</td>\n<td>Feminization is structural, not decorative</td>\n</tr>\n<tr>\n<td>Indigenous Marianne</td>\n<td>Yes (in BR)</td>\n<td>0/11 BR</td>\n<td>Positivist racial exclusion (documented in BR-005)</td>\n</tr>\n</tbody>\n</table>\n<h2 id=\"connection-to-be-congo-1912\" tabindex=\"-1\">Connection to BE-CONGO-1912</h2>\n<p>The Congo banknote proves the point by exception: when a Black female body IS present, it is NOT allegorized — it remains ethnographic. Only white femininity achieves allegorical sublimation.</p>\n",
+  "plainText": "The Absence Corpus — Structured Negatives Core idea Systematic study of what's NOT in the corpus: 106 items, zero Black allegories of Justice, zero Indigenous Mariannes, zero male Justices. The corpus proves a negative as powerful as the positive findings. Structured absences by category Race: No Black/Indigenous/Asian allegorical figures representing Justice, Liberty, or the Republic in official state iconography Gender inversion: No male personification of Justice in the 19th-20th century corpus (despite ancient precedents) Non-Western traditions: No Dharma, Ma'at, or other non-Greco-Roman justice personifications in Western state iconography Age: No elderly, no child allegories — always young adult female Disability: No allegorical figure with visible disability (blindfold is symbolic, not disability) Table format for thesis Absence Expected if universal Actually found What this proves Black Justitia Yes 0/106 Whiteness is constitutive, not incidental Male Justitia Possible 0/106 Feminization is structural, not decorative Indigenous Marianne Yes (in BR) 0/11 BR Positivist racial exclusion (documented in BR-005) Connection to BE-CONGO-1912 The Congo banknote proves the point by exception: when a Black female body IS present, it is NOT allegorized — it remains ethnographic. Only white femininity achieves allegorical sublimation.",
+  "excerpt": "The Absence Corpus — Structured Negatives Core idea Systematic study of what's NOT in the corpus: 106 items, zero Black allegories of Justice, zero Indigenous Mariannes, zero male Justices.",
+  "chunks": [
+    {
+      "id": "absence-corpus::0",
+      "heading": "Core idea",
+      "index": 0,
+      "text": "Systematic study of what's NOT in the corpus: 106 items, zero Black allegories of Justice, zero Indigenous Mariannes, zero male Justices. The corpus proves a negative as powerful as the positive findings.",
+      "wordCount": 32
+    },
+    {
+      "id": "absence-corpus::0",
+      "heading": "Structured absences by category",
+      "index": 0,
+      "text": "Race: No Black/Indigenous/Asian allegorical figures representing Justice, Liberty, or the Republic in official state iconography Gender inversion: No male personification of Justice in the 19th 20th century corpus (despite ancient precedents) Non Western traditions: No Dharma, Ma'at, or other non Greco Roman justice personifications in Western state iconography Age: No elderly, no child allegories — always young adult female Disability: No allegorical figure with visible disability (blindfold is symbolic, not disability)",
+      "wordCount": 71
+    },
+    {
+      "id": "absence-corpus::0",
+      "heading": "Table format for thesis",
+      "index": 0,
+      "text": "| Absence | Expected if universal | Actually found | What this proves | | | | | | | Black Justitia | Yes | 0/106 | Whiteness is constitutive, not incidental | | Male Justitia | Possible | 0/106 | Feminization is structural, not decorative | | Indigenous Marianne | Yes (in BR) | 0/11 BR | Positivist racial exclusion (documented in BR 005) |",
+      "wordCount": 66
+    },
+    {
+      "id": "absence-corpus::0",
+      "heading": "Connection to BE CONGO 1912",
+      "index": 0,
+      "text": "The Congo banknote proves the point by exception: when a Black female body IS present, it is NOT allegorized — it remains ethnographic. Only white femininity achieves allegorical sublimation.",
+      "wordCount": 29
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-3",
+      "title": "A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "capitulo-5",
+      "title": "O Corpus: Construção, Codificação e Infraestrutura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "living-allegory-problem",
+      "title": "The Living Allegory Problem",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    }
+  ]
+}

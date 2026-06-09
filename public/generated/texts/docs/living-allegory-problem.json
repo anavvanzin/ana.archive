@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "id": "living-allegory-problem",
+    "slug": "living-allegory-problem",
+    "kind": "note",
+    "title": "The Living Allegory Problem",
+    "section": "ideas",
+    "sectionLabel": "Ideias",
+    "status": "ativo",
+    "summary": "Identifica os casos em que mulheres reais passam a funcionar como alegorias vivas e desestabilizam o modelo classico.",
+    "featured": true,
+    "tags": [
+      "alegoria-viva",
+      "corpo-real",
+      "desestabilizacao"
+    ],
+    "sourcePath": "ideias/Living_Allegory_Problem.md",
+    "updatedAt": "2026-04-03",
+    "excerpt": "The Living Allegory Problem Core idea Three items broke the allegory/reality barrier: real women functioning AS allegories.",
+    "wordCount": 143,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        8
+      ],
+      "regimes": [
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "US"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "absence-corpus",
+        "meta-reflexive-layer",
+        "capitulo-7"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "the-living-allegory-problem",
+      "level": 1,
+      "text": "The Living Allegory Problem"
+    },
+    {
+      "id": "core-idea",
+      "level": 2,
+      "text": "Core idea"
+    },
+    {
+      "id": "cases",
+      "level": 2,
+      "text": "Cases"
+    },
+    {
+      "id": "theoretical-question",
+      "level": 2,
+      "text": "Theoretical question"
+    },
+    {
+      "id": "possible-title",
+      "level": 2,
+      "text": "Possible title"
+    }
+  ],
+  "html": "<h1 id=\"the-living-allegory-problem\" tabindex=\"-1\">The Living Allegory Problem</h1>\n<h2 id=\"core-idea\" tabindex=\"-1\">Core idea</h2>\n<p>Three items broke the allegory/reality barrier: real women functioning AS allegories. This is a distinct phenomenon deserving its own theoretical treatment.</p>\n<h2 id=\"cases\" tabindex=\"-1\">Cases</h2>\n<ol>\n<li><strong>US-008</strong> (Hedwig Reicher, 1913): actress as Columbia in suffrage pageant → BREAKS the contract (women reclaim the allegory)</li>\n<li><strong>US-009</strong> (CDV, 1861): anonymous woman as Liberty → REPRODUCES the contract (individual woman consumed by allegory)</li>\n<li><strong>UK-006</strong> (&quot;Women of Britain Say Go!&quot;, 1915): real women as national voice → INTENSIFIES the contract (real women command real men to die)</li>\n</ol>\n<h2 id=\"theoretical-question\" tabindex=\"-1\">Theoretical question</h2>\n<p>When a real woman inhabits the allegory, what happens to the Contrato Sexual Visual?</p>\n<ul>\n<li><strong>It breaks</strong> (Reicher: the allegory-become-flesh demands real rights)</li>\n<li><strong>It intensifies</strong> (UK-006: real feminine authority deployed for state violence)</li>\n<li><strong>It dissolves</strong> (CDV: individual body consumed by allegorical function)</li>\n</ul>\n<h2 id=\"possible-title\" tabindex=\"-1\">Possible title</h2>\n<p>&quot;When the Allegory Breathes: Living Women and the Crisis of Feminilidade de Estado&quot;</p>\n",
+  "plainText": "The Living Allegory Problem Core idea Three items broke the allegory/reality barrier: real women functioning AS allegories. This is a distinct phenomenon deserving its own theoretical treatment. Cases US-008 (Hedwig Reicher, 1913): actress as Columbia in suffrage pageant → BREAKS the contract (women reclaim the allegory) US-009 (CDV, 1861): anonymous woman as Liberty → REPRODUCES the contract (individual woman consumed by allegory) UK-006 (\"Women of Britain Say Go!\", 1915): real women as national voice → INTENSIFIES the contract (real women command real men to die) Theoretical question When a real woman inhabits the allegory, what happens to the Contrato Sexual Visual? It breaks (Reicher: the allegory-become-flesh demands real rights) It intensifies (UK-006: real feminine authority deployed for state violence) It dissolves (CDV: individual body consumed by allegorical function) Possible title \"When the Allegory Breathes: Living Women and the Crisis of Feminilidade de Estado\"",
+  "excerpt": "The Living Allegory Problem Core idea Three items broke the allegory/reality barrier: real women functioning AS allegories.",
+  "chunks": [
+    {
+      "id": "living-allegory-problem::0",
+      "heading": "Core idea",
+      "index": 0,
+      "text": "Three items broke the allegory/reality barrier: real women functioning AS allegories. This is a distinct phenomenon deserving its own theoretical treatment.",
+      "wordCount": 21
+    },
+    {
+      "id": "living-allegory-problem::0",
+      "heading": "Cases",
+      "index": 0,
+      "text": "1. US 008 (Hedwig Reicher, 1913): actress as Columbia in suffrage pageant → BREAKS the contract (women reclaim the allegory) 2. US 009 (CDV, 1861): anonymous woman as Liberty → REPRODUCES the contract (individual woman consumed by allegory) 3. UK 006 (\"Women of Britain Say Go!\", 1915): real women as national voice → INTENSIFIES the contract (real women command real men to die)",
+      "wordCount": 63
+    },
+    {
+      "id": "living-allegory-problem::0",
+      "heading": "Theoretical question",
+      "index": 0,
+      "text": "When a real woman inhabits the allegory, what happens to the Contrato Sexual Visual? It breaks (Reicher: the allegory become flesh demands real rights) It intensifies (UK 006: real feminine authority deployed for state violence) It dissolves (CDV: individual body consumed by allegorical function)",
+      "wordCount": 44
+    },
+    {
+      "id": "living-allegory-problem::0",
+      "heading": "Possible title",
+      "index": 0,
+      "text": "\"When the Allegory Breathes: Living Women and the Crisis of Feminilidade de Estado\"",
+      "wordCount": 13
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "absence-corpus",
+      "title": "The Absence Corpus — Structured Negatives",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "meta-reflexive-layer",
+      "title": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "leitura-antropologia-do-ciborgue",
+      "title": "Antropologia do Ciborgue: As vertigens do pós-humano",
+      "section": "readings",
+      "sectionLabel": "Leituras"
+    }
+  ]
+}

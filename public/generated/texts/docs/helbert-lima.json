@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "helbert-lima",
+    "slug": "helbert-lima",
+    "kind": "paper",
+    "title": "HelBERT: A BERT-Based Pretraining Model for Public Procurement Tasks in Portuguese",
+    "section": "methodology",
+    "sectionLabel": "Metodologia",
+    "status": "fichamento",
+    "summary": "Fichamento de HelBERT como referencia recente de pretraining juridico em portugues.",
+    "featured": false,
+    "tags": [
+      "helbert",
+      "pretraining",
+      "portugues"
+    ],
+    "sourcePath": "metodologia-nlp/LIMA et al — HelBERT BERT Pretraining Public Procurement Portuguese (2026).md",
+    "updatedAt": "2026-04-08",
+    "excerpt": "Referência ABNT NBR 6023:2025 LIMA, Weslley; SILVA, Victor; SILVA, Jasson; RABELO, R.",
+    "wordCount": 657,
+    "readingMinutes": 3,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [
+        "BR"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "bertimbau",
+        "justino-semantic-retrieval"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "referencia-abnt-nbr-6023-2025",
+      "level": 2,
+      "text": "Referência ABNT NBR 6023:2025"
+    },
+    {
+      "id": "sintese",
+      "level": 2,
+      "text": "Síntese"
+    },
+    {
+      "id": "analise-critica",
+      "level": 2,
+      "text": "Análise crítica"
+    },
+    {
+      "id": "citacoes-relevantes",
+      "level": 2,
+      "text": "Citações relevantes"
+    },
+    {
+      "id": "conexoes-com-a-tese",
+      "level": 2,
+      "text": "Conexões com a tese"
+    }
+  ],
+  "html": "<h2 id=\"referencia-abnt-nbr-6023-2025\" tabindex=\"-1\">Referência ABNT NBR 6023:2025</h2>\n<p>LIMA, Weslley; SILVA, Victor; SILVA, Jasson; RABELO, R. A. L.; PAIVA, A. HelBERT: A BERT-Based Pretraining Model for Public Procurement Tasks in Portuguese. <strong>Journal of the Brazilian Computer Society</strong>, [S. l.], 2026. DOI: 10.5753/jbcs.2026.5511. Disponível em: <a href=\"https://journals-sol.sbc.org.br/index.php/jbcs/article/view/5511\" target=\"_blank\" rel=\"noopener noreferrer\">https://journals-sol.sbc.org.br/index.php/jbcs/article/view/5511</a>. Acesso em: 8 abr. 2026.</p>\n<hr>\n<h2 id=\"sintese\" tabindex=\"-1\">Síntese</h2>\n<p>O HelBERT é um modelo BERT pré-treinado especificamente sobre corpus de licitações e contratações públicas em português brasileiro, incluindo leis, editais e contratos. O artigo preenche uma lacuna no ecossistema de PLN jurídico em PT-BR: até então, os modelos específicos de domínio legal brasileiro (BERTimbau para português geral, JurisBERT para jurisprudência) não cobriam o subdomínio específico de procurement público, com sua terminologia regulatória muito particular (CNPJ, pregão, habilitação técnica, dispensa de licitação). O corpus de pré-treinamento não é divulgado em detalhes, mas os autores indicam treinamento sobre documentos de organismos públicos de múltiplos níveis (federal, estadual, municipal).</p>\n<p>Os resultados são reportados em duas tarefas: classificação de documentos de licitação (F1 score) e similaridade semântica entre cláusulas contratuais. O HelBERT supera o BERTimbau em 5 pontos percentuais em F1 na classificação, e o JurisBERT em 4 pontos percentuais. Na tarefa de similaridade semântica, o HelBERT obtém ganhos superiores a 3% sobre os modelos baseline. Os autores enfatizam que esses ganhos foram obtidos com recursos computacionais modestos e menor número de épocas de treinamento.</p>\n<p>O artigo constitui evidência adicional de uma tendência clara no PLN jurídico brasileiro: a progressiva especialização de modelos de linguagem em subdomínios cada vez mais específicos do direito, com ganhos de desempenho proporcionais ao nível de especialização.</p>\n<hr>\n<h2 id=\"analise-critica\" tabindex=\"-1\">Análise crítica</h2>\n<p>O HelBERT é o artigo mais recente fichado nesta sessão e documenta o estado atual (2026) do ecossistema de modelos BERT para direito brasileiro. Sua importância para a tese é sobretudo cartográfica: ele confirma que a ecologia de modelos jurídicos em PT-BR está madura o suficiente para ser usada como infraestrutura metodológica de uma pesquisa em história do direito, não apenas em pesquisa computacional stricto sensu.</p>\n<p>A progressão documentada pelos artigos fichados — BERTimbau genérico (2020) &gt; LEGAL-BERT em inglês (2020) &gt; Legal-BERTimbau em PT-BR (2021, STJIRIS) &gt; BumbaBERT específico de jurisprudência (2024) &gt; HelBERT específico de procurement (2026) — constitui ela própria um objeto de interesse metodológico para qualquer pesquisadora que use esses modelos como ferramentas. A escolha de um ou outro modelo não é neutra: cada um carrega um viés de corpus que condiciona o que &quot;parece&quot; semanticamente próximo e o que &quot;parece&quot; distante.</p>\n<p>Para o <code>iconocracy-corpus</code>, o HelBERT é provavelmente inadequado como modelo principal (o corpus é legislativo/licitatório, não doutrinário-iconográfico), mas é útil para processar textos específicos como editais de monumentos públicos, contratos de encomenda de obras, documentação administrativa de casas da moeda e projetos de construção de edifícios forenses — todos documentos que podem integrar o corpus de fontes primárias da tese.</p>\n<p>A tendência de especialização progressiva sugere também uma direção de pesquisa futura que a tese pode indicar em suas considerações finais: o desenvolvimento de um modelo de linguagem para história do direito visual em PT-BR, treinado sobre um corpus histórico curado de textos jurídico-iconográficos do século XIX.</p>\n<hr>\n<h2 id=\"citacoes-relevantes\" tabindex=\"-1\">Citações relevantes</h2>\n<blockquote>\n<p>&quot;Although pretrained BERT models exist for legal documents in some languages, none target public procurement documents in Portuguese.&quot; (p. 1)</p>\n</blockquote>\n<blockquote>\n<p>&quot;HelBERT surpasses models such as BERTimbau and JurisBERT in classification tasks by achieving improvements of 5% and 4% in the F1 Score, respectively.&quot; (resumo)</p>\n</blockquote>\n<blockquote>\n<p>&quot;The results highlight the effectiveness of domain-specific pretraining even when working with limited GPU resources.&quot; (seção de conclusão)</p>\n</blockquote>\n<hr>\n<h2 id=\"conexoes-com-a-tese\" tabindex=\"-1\">Conexões com a tese</h2>\n<ul>\n<li>Documenta o estado atual (2026) da ecologia de modelos BERT jurídicos para PT-BR</li>\n<li>Progressão de especialização BERTimbau &gt; Legal-BERTimbau &gt; HelBERT é argumento metodológico para a escolha de modelos no <code>iconocracy-corpus</code></li>\n<li>Aplicável especificamente para processamento de documentação administrativa de encomendas de monumentos e contratos de obras iconográficas</li>\n<li>Indica direção de pesquisa futura: modelo BERT para história do direito visual em PT-BR</li>\n<li>Ver SOUZA NOGUEIRA LOTUFO — BERTimbau (2020) para o ponto de partida desta progressão</li>\n</ul>\n",
+  "plainText": "Referência ABNT NBR 6023:2025 LIMA, Weslley; SILVA, Victor; SILVA, Jasson; RABELO, R. A. L.; PAIVA, A. HelBERT: A BERT-Based Pretraining Model for Public Procurement Tasks in Portuguese. Journal of the Brazilian Computer Society , [S. l.], 2026. DOI: 10.5753/jbcs.2026.5511. Disponível em: https://journals-sol.sbc.org.br/index.php/jbcs/article/view/5511 . Acesso em: 8 abr. 2026. Síntese O HelBERT é um modelo BERT pré-treinado especificamente sobre corpus de licitações e contratações públicas em português brasileiro, incluindo leis, editais e contratos. O artigo preenche uma lacuna no ecossistema de PLN jurídico em PT-BR: até então, os modelos específicos de domínio legal brasileiro (BERTimbau para português geral, JurisBERT para jurisprudência) não cobriam o subdomínio específico de procurement público, com sua terminologia regulatória muito particular (CNPJ, pregão, habilitação técnica, dispensa de licitação). O corpus de pré-treinamento não é divulgado em detalhes, mas os autores indicam treinamento sobre documentos de organismos públicos de múltiplos níveis (federal, estadual, municipal). Os resultados são reportados em duas tarefas: classificação de documentos de licitação (F1 score) e similaridade semântica entre cláusulas contratuais. O HelBERT supera o BERTimbau em 5 pontos percentuais em F1 na classificação, e o JurisBERT em 4 pontos percentuais. Na tarefa de similaridade semântica, o HelBERT obtém ganhos superiores a 3% sobre os modelos baseline. Os autores enfatizam que esses ganhos foram obtidos com recursos computacionais modestos e menor número de épocas de treinamento. O artigo constitui evidência adicional de uma tendência clara no PLN jurídico brasileiro: a progressiva especialização de modelos de linguagem em subdomínios cada vez mais específicos do direito, com ganhos de desempenho proporcionais ao nível de especialização. Análise crítica O HelBERT é o artigo mais recente fichado nesta sessão e documenta o estado atual (2026) do ecossistema de modelos BERT para direito brasileiro. Sua importância para a tese é sobretudo cartográfica: ele confirma que a ecologia de modelos jurídicos em PT-BR está madura o suficiente para ser usada como infraestrutura metodológica de uma pesquisa em história do direito, não apenas em pesquisa computacional stricto sensu. A progressão documentada pelos artigos fichados — BERTimbau genérico (2020) > LEGAL-BERT em inglês (2020) > Legal-BERTimbau em PT-BR (2021, STJIRIS) > BumbaBERT específico de jurisprudência (2024) > HelBERT específico de procurement (2026) — constitui ela própria um objeto de interesse metodológico para qualquer pesquisadora que use esses modelos como ferramentas. A escolha de um ou outro modelo não é neutra: cada um carrega um viés de corpus que condiciona o que \"parece\" semanticamente próximo e o que \"parece\" distante. Para o iconocracy-corpus , o HelBERT é provavelmente inadequado como modelo principal (o corpus é legislativo/licitatório, não doutrinário-iconográfico), mas é útil para processar textos específicos como editais de monumentos públicos, contratos de encomenda de obras, documentação administrativa de casas da moeda e projetos de construção de edifícios forenses — todos documentos que podem integrar o corpus de fontes primárias da tese. A tendência de especialização progressiva sugere também uma direção de pesquisa futura que a tese pode indicar em suas considerações finais: o desenvolvimento de um modelo de linguagem para história do direito visual em PT-BR, treinado sobre um corpus histórico curado de textos jurídico-iconográficos do século XIX. Citações relevantes \"Although pretrained BERT models exist for legal documents in some languages, none target public procurement documents in Portuguese.\" (p. 1) \"HelBERT surpasses models such as BERTimbau and JurisBERT in classification tasks by achieving improvements of 5% and 4% in the F1 Score, respectively.\" (resumo) \"The results highlight the effectiveness of domain-specific pretraining even when working with limited GPU resources.\" (seção de conclusão) Conexões com a tese Documenta o estado atual (2026) da ecologia de modelos BERT jurídicos para PT-BR Progressão de especialização BERTimbau > Legal-BERTimbau > HelBERT é argumento metodológico para a escolha de modelos no iconocracy-corpus Aplicável especificamente para processamento de documentação administrativa de encomendas de monumentos e contratos de obras iconográficas Indica direção de pesquisa futura: modelo BERT para história do direito visual em PT-BR Ver SOUZA NOGUEIRA LOTUFO — BERTimbau (2020) para o ponto de partida desta progressão",
+  "excerpt": "Referência ABNT NBR 6023:2025 LIMA, Weslley; SILVA, Victor; SILVA, Jasson; RABELO, R.",
+  "chunks": [
+    {
+      "id": "helbert-lima::0",
+      "heading": "Referência ABNT NBR 6023:2025",
+      "index": 0,
+      "text": "LIMA, Weslley; SILVA, Victor; SILVA, Jasson; RABELO, R. A. L.; PAIVA, A. HelBERT: A BERT Based Pretraining Model for Public Procurement Tasks in Portuguese. Journal of the Brazilian Computer Society , [S. l.], 2026. DOI: 10.5753/jbcs.2026.5511. Disponível em: https://journals sol.sbc.org.br/index.php/jbcs/article/view/5511. Acesso em: 8 abr. 2026.",
+      "wordCount": 45
+    },
+    {
+      "id": "helbert-lima::0",
+      "heading": "Síntese",
+      "index": 0,
+      "text": "O HelBERT é um modelo BERT pré treinado especificamente sobre corpus de licitações e contratações públicas em português brasileiro, incluindo leis, editais e contratos. O artigo preenche uma lacuna no ecossistema de PLN jurídico em PT BR: até então, os modelos específicos de domínio legal brasileiro (BERTimbau para português geral, JurisBERT para jurisprudência) não cobriam o subdomínio específico de procurement público, com sua terminologia regulatória muito particular (CNPJ, pregão, habilitação técnica, dispensa de licitação). O corpus de pré treinamento não é divulgado em detalhes, mas os autores indicam treinamento sobre documentos de organismos públicos de múltiplos níveis (federal, estadual, municipal). Os resultados são reportados em duas tarefas: classificação de documentos de licitação (F1 score) e similaridade semântica entre cláusulas contratuais. O HelBERT supera o BERTimbau em 5 pontos percentuais em F1 na classificação, e o JurisBERT em 4 pontos percentuais. Na tarefa de similaridade semântica, o HelBERT obtém ganhos superiores a 3% sobre os modelos baseline. Os autores enfatizam que esses ganhos foram obtidos com recursos computacionais modestos e menor número de épocas de treinamento. O artigo constitui evidência adicional de uma tendência clara no PLN jurídico brasileiro: a progressiva especialização de modelos de linguagem em subdomínios cada vez mais específicos do direito, com ganhos de desempenho proporcionais ao nível de especialização.",
+      "wordCount": 212
+    },
+    {
+      "id": "helbert-lima::0",
+      "heading": "Análise crítica",
+      "index": 0,
+      "text": "O HelBERT é o artigo mais recente fichado nesta sessão e documenta o estado atual (2026) do ecossistema de modelos BERT para direito brasileiro. Sua importância para a tese é sobretudo cartográfica: ele confirma que a ecologia de modelos jurídicos em PT BR está madura o suficiente para ser usada como infraestrutura metodológica de uma pesquisa em história do direito, não apenas em pesquisa computacional stricto sensu. A progressão documentada pelos artigos fichados — BERTimbau genérico (2020) LEGAL BERT em inglês (2020) Legal BERTimbau em PT BR (2021, STJIRIS) BumbaBERT específico de jurisprudência (2024) HelBERT específico de procurement (2026) — constitui ela própria um objeto de interesse metodológico para qualquer pesquisadora que use esses modelos como ferramentas. A escolha de um ou outro modelo não é neutra: cada um carrega um viés de corpus que condiciona o que \"parece\" semanticamente próximo e o que \"parece\" distante. Para o iconocracy corpus , o HelBERT é provavelmente inadequado como modelo principal (o corpus é legislativo/licitatório, não doutrinário iconográfico), mas é útil para processar textos específicos como editais de monumentos públicos, contratos de encomenda de obras, documentação administrativa de casas da moeda e projetos de construção de edifícios forenses — todos documentos que podem integrar o corpus de fontes primárias da tese. A tendência de especialização progressiva sugere também uma direção de pesquisa futura que a tese pode indicar em suas considerações finais: o desenvolvimento de um modelo de linguagem para história do direito visual em PT BR, treinado sobre um corpus histórico curado de textos jurídico iconográficos do século XIX.",
+      "wordCount": 258
+    },
+    {
+      "id": "helbert-lima::0",
+      "heading": "Citações relevantes",
+      "index": 0,
+      "text": "\"Although pretrained BERT models exist for legal documents in some languages, none target public procurement documents in Portuguese.\" (p. 1) \"HelBERT surpasses models such as BERTimbau and JurisBERT in classification tasks by achieving improvements of 5% and 4% in the F1 Score, respectively.\" (resumo) \"The results highlight the effectiveness of domain specific pretraining even when working with limited GPU resources.\" (seção de conclusão)",
+      "wordCount": 63
+    },
+    {
+      "id": "helbert-lima::0",
+      "heading": "Conexões com a tese",
+      "index": 0,
+      "text": "Documenta o estado atual (2026) da ecologia de modelos BERT jurídicos para PT BR Progressão de especialização BERTimbau Legal BERTimbau HelBERT é argumento metodológico para a escolha de modelos no iconocracy corpus Aplicável especificamente para processamento de documentação administrativa de encomendas de monumentos e contratos de obras iconográficas Indica direção de pesquisa futura: modelo BERT para história do direito visual em PT BR Ver SOUZA NOGUEIRA LOTUFO — BERTimbau (2020) para o ponto de partida desta progressão",
+      "wordCount": 77
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "sessao-nlp-2026-04-08",
+      "title": "sessao-nlp-2026-04-08",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "bertimbau",
+      "title": "BERTimbau: Pretrained BERT Models for Brazilian Portuguese",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    }
+  ]
+}

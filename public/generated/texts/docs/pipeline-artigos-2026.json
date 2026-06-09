@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "pipeline-artigos-2026",
+    "slug": "pipeline-artigos-2026",
+    "kind": "plan",
+    "title": "Pipeline de Artigos — Abril a Junho 2026",
+    "section": "articles",
+    "sectionLabel": "Artigos",
+    "status": "ativo",
+    "summary": "Consolida a fila editorial dos artigos de 2026 e serve como ponte entre tese, atlas e publicacoes derivadas.",
+    "featured": false,
+    "tags": [
+      "pipeline",
+      "publicacao",
+      "planejamento"
+    ],
+    "sourcePath": "rascunhos-artigos/Pipeline_Artigos_2026.md",
+    "updatedAt": "2026-04-18",
+    "excerpt": "Pipeline de Artigos — Abril a Junho 2026 Semana 1 Semana 2 Semana 3 Semana 4 Semana 5 Semana 6 Semana 7 Semana 8 Artigo A Ideia ║ Outline Draft I Draft II Revisão Submissão —— —— Artigo B —— Ideia ║ Pesquisa Outline Draft I Draft II Revisão Submissão Artigo C Dados ║ Dados Síntes",
+    "wordCount": 433,
+    "readingMinutes": 2,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [],
+      "corpusIds": [],
+      "docs": [
+        "plano-redacao",
+        "capitulo-8",
+        "o-contrato-visual"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "pipeline-de-artigos-abril-a-junho-2026",
+      "level": 1,
+      "text": "Pipeline de Artigos — Abril a Junho 2026"
+    },
+    {
+      "id": "artigo-a-contrato-sexual-visual-endurecimento",
+      "level": 2,
+      "text": "Artigo A — Contrato Sexual Visual & endurecimento"
+    },
+    {
+      "id": "artigo-b-iconometria-juridica-comparada",
+      "level": 2,
+      "text": "Artigo B — Iconometria Jurídica Comparada"
+    },
+    {
+      "id": "artigo-c-nota-didatica-dir410346",
+      "level": 2,
+      "text": "Artigo C — Nota Didática DIR410346"
+    },
+    {
+      "id": "acoes-imediatas",
+      "level": 2,
+      "text": "Ações Imediatas"
+    }
+  ],
+  "html": "<h1 id=\"pipeline-de-artigos-abril-a-junho-2026\" tabindex=\"-1\">Pipeline de Artigos — Abril a Junho 2026</h1>\n<pre><code>          Semana 1   Semana 2   Semana 3   Semana 4   Semana 5   Semana 6   Semana 7   Semana 8\nArtigo A  Ideia ║    Outline    Draft I    Draft II   Revisão    Submissão  ——        ——\nArtigo B  ——        Ideia ║     Pesquisa   Outline    Draft I    Draft II   Revisão    Submissão\nArtigo C  Dados ║   Dados       Síntese    Draft I    Draft II   Revisão    Pré-sub    Submissão\nLegenda: ║ = mapa conceitual + coleção de fontes\n</code></pre>\n<h2 id=\"artigo-a-contrato-sexual-visual-endurecimento\" tabindex=\"-1\">Artigo A — Contrato Sexual Visual &amp; endurecimento</h2>\n<ul>\n<li><strong>Tese</strong>: o endurecimento funciona como operador do Contrato Sexual Visual ao transformar reconhecimento simbólico em exclusão política.</li>\n<li><strong>Estrutura</strong>:\n<ol>\n<li>Cena inicial: Marianne selo tipo Blanc vs. Justiça de Ceschiatti.</li>\n<li>Teoria: Pateman (1988), Mondzain (2002), Goodrich (2017), Legendre (2004).</li>\n<li>Dados: estatísticas Cap. 6 (Kruskal Wallace + regressão ordinal), figura mostrando shift fundacional → militar.</li>\n<li>Discussão: implicações para dogmática penal e feminismo jurídico.</li>\n</ol>\n</li>\n<li><strong>Revista alvo</strong>: <em>Revista Direito e Práxis</em> (Qualis A1).</li>\n<li><strong>Checklist criativo</strong>:\n<ul>\n<li>Abrir com descrição sinestésica de tinta azul nos selos.</li>\n<li>Inserir box com definições operacionais do IconoCode.</li>\n<li>Usar Dataview para puxar notas sobre Feminilidade de Estado.</li>\n</ul>\n</li>\n</ul>\n<h2 id=\"artigo-b-iconometria-juridica-comparada\" tabindex=\"-1\">Artigo B — Iconometria Jurídica Comparada</h2>\n<ul>\n<li><strong>Tese</strong>: o protocolo IconoCode viabiliza uma iconometria replicável entre jurisdições, permitindo comparar regimes iconocráticos em dados abertos.</li>\n<li><strong>Estrutura</strong>:\n<ol>\n<li>Contextualização: lacuna nos estudos de direito visual (Warner, Huygebaert, Manderson).</li>\n<li>Metodologia: detalhar pipeline WebScout → IconoCode → notebooks (pandas, scipy, scikit posthocs).</li>\n<li>Resultados: mapa de correspondência, clusters transatlânticos, tabela Field 11.</li>\n<li>Discussão: propostas de replicação em tribunais internacionais, limites da ordinalidade.</li>\n</ol>\n</li>\n<li><strong>Revista alvo</strong>: <em>Law and Humanities</em> ou <em>Visual Studies</em>.</li>\n<li><strong>Insumos criativos</strong>:\n<ul>\n<li>Incluir diagrama ASCII do pipeline.</li>\n<li>Convidar leitor a executar notebook via link GitHub Codespaces.</li>\n<li>Criar seção “lições aprendidas” com bullet metas.</li>\n</ul>\n</li>\n</ul>\n<h2 id=\"artigo-c-nota-didatica-dir410346\" tabindex=\"-1\">Artigo C — Nota Didática DIR410346</h2>\n<ul>\n<li><strong>Tese</strong>: oficinas iconográficas podem renovar o ensino de história do direito penal ao tornar visível a Feminilidade de Estado.</li>\n<li><strong>Estrutura</strong>:\n<ol>\n<li>Contexto da disciplina e objetivos de aprendizagem.</li>\n<li>Descrição da Trilogia Iconocracia (aulas 1–3) + materiais usados.</li>\n<li>Análise de resultados (feedback, microensaios, rubricas).</li>\n<li>Repositório aberto (slides, painéis, dashboard).</li>\n</ol>\n</li>\n<li><strong>Revista alvo</strong>: <em>Revista Ensino do Direito</em> ou <em>Revista Brasileira de Ensino Jurídico</em>.</li>\n<li><strong>Elementos criativos</strong>:\n<ul>\n<li>Galeria de fotos dos painéis Warburguianos.</li>\n<li>Box “como avaliar Pathosformel em sala”.</li>\n<li>Inserir QR code para template de aula.</li>\n</ul>\n</li>\n</ul>\n<h2 id=\"acoes-imediatas\" tabindex=\"-1\">Ações Imediatas</h2>\n<ol>\n<li><s>Gerar mapa conceitual de Artigo A no Excalidraw (exportar preview para Obsidian).</s> ✅ ver <code>O contrato visual — mapa conceitual</code>.</li>\n<li><s>Atualizar estatísticas do Cap. 6 e anexar tabelas no repositório.</s> ✅ <code>notebooks/01_exploratory/output/endurecimento_por_regime.csv</code>.</li>\n<li>Preparar formulário de consentimento para uso das atividades da disciplina no Artigo C.</li>\n<li><s>Criar pasta <code>output/artigos-2026</code> com versões submetidas.</s> ✅ diretório criado em 10 abr. 2026.</li>\n</ol>\n",
+  "plainText": "Pipeline de Artigos — Abril a Junho 2026 Semana 1 Semana 2 Semana 3 Semana 4 Semana 5 Semana 6 Semana 7 Semana 8 Artigo A Ideia ║ Outline Draft I Draft II Revisão Submissão —— —— Artigo B —— Ideia ║ Pesquisa Outline Draft I Draft II Revisão Submissão Artigo C Dados ║ Dados Síntese Draft I Draft II Revisão Pré-sub Submissão Legenda: ║ = mapa conceitual + coleção de fontes Artigo A — Contrato Sexual Visual & endurecimento Tese : o endurecimento funciona como operador do Contrato Sexual Visual ao transformar reconhecimento simbólico em exclusão política. Estrutura : Cena inicial: Marianne selo tipo Blanc vs. Justiça de Ceschiatti. Teoria: Pateman (1988), Mondzain (2002), Goodrich (2017), Legendre (2004). Dados: estatísticas Cap. 6 (Kruskal Wallace + regressão ordinal), figura mostrando shift fundacional → militar. Discussão: implicações para dogmática penal e feminismo jurídico. Revista alvo : Revista Direito e Práxis (Qualis A1). Checklist criativo : Abrir com descrição sinestésica de tinta azul nos selos. Inserir box com definições operacionais do IconoCode. Usar Dataview para puxar notas sobre Feminilidade de Estado. Artigo B — Iconometria Jurídica Comparada Tese : o protocolo IconoCode viabiliza uma iconometria replicável entre jurisdições, permitindo comparar regimes iconocráticos em dados abertos. Estrutura : Contextualização: lacuna nos estudos de direito visual (Warner, Huygebaert, Manderson). Metodologia: detalhar pipeline WebScout → IconoCode → notebooks (pandas, scipy, scikit posthocs). Resultados: mapa de correspondência, clusters transatlânticos, tabela Field 11. Discussão: propostas de replicação em tribunais internacionais, limites da ordinalidade. Revista alvo : Law and Humanities ou Visual Studies . Insumos criativos : Incluir diagrama ASCII do pipeline. Convidar leitor a executar notebook via link GitHub Codespaces. Criar seção “lições aprendidas” com bullet metas. Artigo C — Nota Didática DIR410346 Tese : oficinas iconográficas podem renovar o ensino de história do direito penal ao tornar visível a Feminilidade de Estado. Estrutura : Contexto da disciplina e objetivos de aprendizagem. Descrição da Trilogia Iconocracia (aulas 1–3) + materiais usados. Análise de resultados (feedback, microensaios, rubricas). Repositório aberto (slides, painéis, dashboard). Revista alvo : Revista Ensino do Direito ou Revista Brasileira de Ensino Jurídico . Elementos criativos : Galeria de fotos dos painéis Warburguianos. Box “como avaliar Pathosformel em sala”. Inserir QR code para template de aula. Ações Imediatas Gerar mapa conceitual de Artigo A no Excalidraw (exportar preview para Obsidian). ✅ ver O contrato visual — mapa conceitual . Atualizar estatísticas do Cap. 6 e anexar tabelas no repositório. ✅ notebooks/01_exploratory/output/endurecimento_por_regime.csv . Preparar formulário de consentimento para uso das atividades da disciplina no Artigo C. Criar pasta output/artigos-2026 com versões submetidas. ✅ diretório criado em 10 abr. 2026.",
+  "excerpt": "Pipeline de Artigos — Abril a Junho 2026 Semana 1 Semana 2 Semana 3 Semana 4 Semana 5 Semana 6 Semana 7 Semana 8 Artigo A Ideia ║ Outline Draft I Draft II Revisão Submissão —— —— Artigo B —— Ideia ║ Pesquisa Outline Draft I Draft II Revisão Submissão Artigo C Dados ║ Dados Síntes",
+  "chunks": [
+    {
+      "id": "pipeline-artigos-2026::0",
+      "heading": "Pipeline de Artigos — Abril a Junho 2026",
+      "index": 0,
+      "text": "Semana 1 Semana 2 Semana 3 Semana 4 Semana 5 Semana 6 Semana 7 Semana 8 Artigo A Ideia ║ Outline Draft I Draft II Revisão Submissão —— —— Artigo B —— Ideia ║ Pesquisa Outline Draft I Draft II Revisão Submissão Artigo C Dados ║ Dados Síntese Draft I Draft II Revisão Pré sub Submissão Legenda: ║ = mapa conceitual + coleção de fontes",
+      "wordCount": 65
+    },
+    {
+      "id": "pipeline-artigos-2026::0",
+      "heading": "Artigo A — Contrato Sexual Visual & endurecimento",
+      "index": 0,
+      "text": "Tese : o endurecimento funciona como operador do Contrato Sexual Visual ao transformar reconhecimento simbólico em exclusão política. Estrutura : 1. Cena inicial: Marianne selo tipo Blanc vs. Justiça de Ceschiatti. 2. Teoria: Pateman (1988), Mondzain (2002), Goodrich (2017), Legendre (2004). 3. Dados: estatísticas Cap. 6 (Kruskal Wallace + regressão ordinal), figura mostrando shift fundacional → militar. 4. Discussão: implicações para dogmática penal e feminismo jurídico. Revista alvo : Revista Direito e Práxis (Qualis A1). Checklist criativo : Abrir com descrição sinestésica de tinta azul nos selos. Inserir box com definições operacionais do IconoCode. Usar Dataview para puxar notas sobre Feminilidade de Estado.",
+      "wordCount": 103
+    },
+    {
+      "id": "pipeline-artigos-2026::0",
+      "heading": "Artigo B — Iconometria Jurídica Comparada",
+      "index": 0,
+      "text": "Tese : o protocolo IconoCode viabiliza uma iconometria replicável entre jurisdições, permitindo comparar regimes iconocráticos em dados abertos. Estrutura : 1. Contextualização: lacuna nos estudos de direito visual (Warner, Huygebaert, Manderson). 2. Metodologia: detalhar pipeline WebScout → IconoCode → notebooks (pandas, scipy, scikit posthocs). 3. Resultados: mapa de correspondência, clusters transatlânticos, tabela Field 11. 4. Discussão: propostas de replicação em tribunais internacionais, limites da ordinalidade. Revista alvo : Law and Humanities ou Visual Studies . Insumos criativos : Incluir diagrama ASCII do pipeline. Convidar leitor a executar notebook via link GitHub Codespaces. Criar seção “lições aprendidas” com bullet metas.",
+      "wordCount": 99
+    },
+    {
+      "id": "pipeline-artigos-2026::0",
+      "heading": "Artigo C — Nota Didática DIR410346",
+      "index": 0,
+      "text": "Tese : oficinas iconográficas podem renovar o ensino de história do direito penal ao tornar visível a Feminilidade de Estado. Estrutura : 1. Contexto da disciplina e objetivos de aprendizagem. 2. Descrição da Trilogia Iconocracia (aulas 1–3) + materiais usados. 3. Análise de resultados (feedback, microensaios, rubricas). 4. Repositório aberto (slides, painéis, dashboard). Revista alvo : Revista Ensino do Direito ou Revista Brasileira de Ensino Jurídico . Elementos criativos : Galeria de fotos dos painéis Warburguianos. Box “como avaliar Pathosformel em sala”. Inserir QR code para template de aula.",
+      "wordCount": 89
+    },
+    {
+      "id": "pipeline-artigos-2026::0",
+      "heading": "Ações Imediatas",
+      "index": 0,
+      "text": "1. ~~Gerar mapa conceitual de Artigo A no Excalidraw (exportar preview para Obsidian).~~ ✅ ver O contrato visual — mapa conceitual . 2. ~~Atualizar estatísticas do Cap. 6 e anexar tabelas no repositório.~~ ✅ notebooks/01 exploratory/output/endurecimento por regime.csv . 3. Preparar formulário de consentimento para uso das atividades da disciplina no Artigo C. 4. ~~Criar pasta output/artigos 2026 com versões submetidas.~~ ✅ diretório criado em 10 abr. 2026.",
+      "wordCount": 68
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-8",
+      "title": "O Atlas Iconocrático: Princípios e Arquitetura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "plano-redacao",
+      "title": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    }
+  ]
+}

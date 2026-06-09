@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "justino-semantic-retrieval",
+    "slug": "justino-semantic-retrieval",
+    "kind": "paper",
+    "title": "Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents",
+    "section": "methodology",
+    "sectionLabel": "Metodologia",
+    "status": "fichamento",
+    "summary": "Avalia modelos BERT para recuperacao semantica em documentos juridicos longos em portugues brasileiro.",
+    "featured": true,
+    "tags": [
+      "recuperacao-semantica",
+      "bert",
+      "documentos-juridicos"
+    ],
+    "sourcePath": "metodologia-nlp/JUSTINO et al — BERT Models Semantic Retrieval Brazilian Legal Documents (2025).md",
+    "updatedAt": "2026-04-08",
+    "excerpt": "Referência ABNT NBR 6023:2025 JUSTINO, A.",
+    "wordCount": 607,
+    "readingMinutes": 3,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [
+        "BR"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "legal-bert-chalkidis",
+        "bertimbau",
+        "sessao-nlp-2026-04-08"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "referencia-abnt-nbr-6023-2025",
+      "level": 2,
+      "text": "Referência ABNT NBR 6023:2025"
+    },
+    {
+      "id": "sintese",
+      "level": 2,
+      "text": "Síntese"
+    },
+    {
+      "id": "analise-critica",
+      "level": 2,
+      "text": "Análise crítica"
+    },
+    {
+      "id": "citacoes-relevantes",
+      "level": 2,
+      "text": "Citações relevantes"
+    },
+    {
+      "id": "conexoes-com-a-tese",
+      "level": 2,
+      "text": "Conexões com a tese"
+    }
+  ],
+  "html": "<h2 id=\"referencia-abnt-nbr-6023-2025\" tabindex=\"-1\">Referência ABNT NBR 6023:2025</h2>\n<p>JUSTINO, A. F.; JACOB JÚNIOR, A. F. L.; MARCACINI, Ricardo M.; LOBATO, F. Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents. In: <strong>ENCONTRO NACIONAL DE INTELIGÊNCIA ARTIFICIAL E COMPUTACIONAL (ENIAC), 22.</strong>, 2025. <strong>Anais [...].</strong> Porto Alegre: SBC, 2025. DOI: 10.5753/eniac.2025.14328. Disponível em: <a href=\"https://sol.sbc.org.br/index.php/eniac/article/view/38790\" target=\"_blank\" rel=\"noopener noreferrer\">https://sol.sbc.org.br/index.php/eniac/article/view/38790</a>. Acesso em: 8 abr. 2026.</p>\n<hr>\n<h2 id=\"sintese\" tabindex=\"-1\">Síntese</h2>\n<p>O artigo avalia sistematicamente cinco modelos BERT na tarefa de recuperação densa de informações (<em>dense retrieval</em>) em documentos judiciais longos em português brasileiro. O problema central que motiva a pesquisa é prático e urgente: o Judiciário brasileiro produz volumes crescentes de documentos digitais, mas os sistemas de busca tradicionais baseados em palavras-chave são insuficientes para identificar precedentes semanticamente relevantes em casos novos. Os autores implementam um pipeline baseado em segmentação de documentos longos (<em>chunking</em>) e recuperação vetorial via Elasticsearch.</p>\n<p>Os cinco modelos testados distribuem-se em três categorias: modelos de uso geral para PT (BERTimbau), modelos específicos de domínio jurídico treinados sobre corpus brasileiro (BumbaBERT, JurisBERT, Legal-BERTimbau) e modelo específico de tarefa (SBERT-pt para similaridade semântica). O desempenho é medido pela coerência intra-cluster das representações vetoriais, em cenário <em>zero-shot</em> (sem fine-tuning adicional sobre o corpus de avaliação). O resultado principal é que o BumbaBERT (modelo específico do domínio jurídico brasileiro) alcança o melhor desempenho, confirmando a hipótese de que a especialização de domínio é decisiva para recuperação semântica eficaz em contexto jurídico.</p>\n<p>A estratégia de <em>chunking</em> adotada para lidar com documentos longos é especialmente relevante: como o BERT processa sequências de até 512 tokens, documentos judiciais completos precisam ser segmentados e representados por múltiplos vetores que são depois agregados por pooling.</p>\n<hr>\n<h2 id=\"analise-critica\" tabindex=\"-1\">Análise crítica</h2>\n<p>Este é o artigo mais diretamente aplicável à metodologia do <code>iconocracy-corpus</code> entre todos os fichados. Ele responde empiricamente, com corpus jurídico brasileiro, à questão que o artigo de Chalkidis et al. (2020) coloca teoricamente: qual modelo, dentre os disponíveis em PT-BR, produz as melhores representações para recuperação semântica de documentos jurídicos?</p>\n<p>A resposta — BumbaBERT sobre BERTimbau genérico, com ganho estatisticamente significativo em cenário <em>zero-shot</em> — tem implicação direta para o pipeline do corpus. Para as tarefas de recuperação e agrupamento semântico de textos doutrinários e iconográficos do <code>iconocracy-corpus</code>, o BumbaBERT deve ser testado como alternativa ao Legal-BERTimbau. O cenário <em>zero-shot</em> reportado é relevante porque o corpus histórico da tese não dispõe de anotações de treino suficientes para fine-tuning supervisionado em escala.</p>\n<p>Há, no entanto, uma limitação importante para o caso da tese: os documentos avaliados por Justino et al. são processos judiciais contemporâneos do Judiciário brasileiro, não textos históricos do século XIX. A transferência dos resultados para documentos oitocentistas exige cautela. O artigo funciona como piso metodológico, não como solução diretamente transplantável.</p>\n<p>O pipeline de chunking + Elasticsearch descrito é reutilizável. Para o <code>iconocracy-corpus</code>, a segmentação de documentos longos (pareceres jurídicos, relatórios ministeriais, tratados doutrinários) em chunks de 512 tokens, com recuperação vetorial subsequente, pode ser implementada com o código disponível no repositório associado ao artigo.</p>\n<hr>\n<h2 id=\"citacoes-relevantes\" tabindex=\"-1\">Citações relevantes</h2>\n<blockquote>\n<p>&quot;O BumbaBERT (específico de domínio) teve o melhor desempenho, confirmando que a especialização de domínio é crucial para a recuperação semântica eficaz em cenários de zero-shot no contexto jurídico brasileiro.&quot; (resumo)</p>\n</blockquote>\n<blockquote>\n<p>&quot;A segmentação de documentos longos é um pré-requisito indispensável para o uso de modelos BERT em processos judiciais completos.&quot; (seção de metodologia)</p>\n</blockquote>\n<hr>\n<h2 id=\"conexoes-com-a-tese\" tabindex=\"-1\">Conexões com a tese</h2>\n<ul>\n<li>BumbaBERT como alternativa a testar para recuperação semântica no <code>iconocracy-corpus</code></li>\n<li>Pipeline chunking + Elasticsearch diretamente adaptável para o corpus de textos doutrinários históricos</li>\n<li>Complementar com JUSTINO et al — Comparative BERT Brazilian legal precedents (2025) para abordagem via task-specific fine-tuning (SBERT-pt)</li>\n<li>Limitação a registrar na dissertação: todos os benchmarks disponíveis usam corpus contemporâneo, não histórico</li>\n</ul>\n",
+  "plainText": "Referência ABNT NBR 6023:2025 JUSTINO, A. F.; JACOB JÚNIOR, A. F. L.; MARCACINI, Ricardo M.; LOBATO, F. Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents. In: ENCONTRO NACIONAL DE INTELIGÊNCIA ARTIFICIAL E COMPUTACIONAL (ENIAC), 22. , 2025. Anais [...]. Porto Alegre: SBC, 2025. DOI: 10.5753/eniac.2025.14328. Disponível em: https://sol.sbc.org.br/index.php/eniac/article/view/38790 . Acesso em: 8 abr. 2026. Síntese O artigo avalia sistematicamente cinco modelos BERT na tarefa de recuperação densa de informações ( dense retrieval ) em documentos judiciais longos em português brasileiro. O problema central que motiva a pesquisa é prático e urgente: o Judiciário brasileiro produz volumes crescentes de documentos digitais, mas os sistemas de busca tradicionais baseados em palavras-chave são insuficientes para identificar precedentes semanticamente relevantes em casos novos. Os autores implementam um pipeline baseado em segmentação de documentos longos ( chunking ) e recuperação vetorial via Elasticsearch. Os cinco modelos testados distribuem-se em três categorias: modelos de uso geral para PT (BERTimbau), modelos específicos de domínio jurídico treinados sobre corpus brasileiro (BumbaBERT, JurisBERT, Legal-BERTimbau) e modelo específico de tarefa (SBERT-pt para similaridade semântica). O desempenho é medido pela coerência intra-cluster das representações vetoriais, em cenário zero-shot (sem fine-tuning adicional sobre o corpus de avaliação). O resultado principal é que o BumbaBERT (modelo específico do domínio jurídico brasileiro) alcança o melhor desempenho, confirmando a hipótese de que a especialização de domínio é decisiva para recuperação semântica eficaz em contexto jurídico. A estratégia de chunking adotada para lidar com documentos longos é especialmente relevante: como o BERT processa sequências de até 512 tokens, documentos judiciais completos precisam ser segmentados e representados por múltiplos vetores que são depois agregados por pooling. Análise crítica Este é o artigo mais diretamente aplicável à metodologia do iconocracy-corpus entre todos os fichados. Ele responde empiricamente, com corpus jurídico brasileiro, à questão que o artigo de Chalkidis et al. (2020) coloca teoricamente: qual modelo, dentre os disponíveis em PT-BR, produz as melhores representações para recuperação semântica de documentos jurídicos? A resposta — BumbaBERT sobre BERTimbau genérico, com ganho estatisticamente significativo em cenário zero-shot — tem implicação direta para o pipeline do corpus. Para as tarefas de recuperação e agrupamento semântico de textos doutrinários e iconográficos do iconocracy-corpus , o BumbaBERT deve ser testado como alternativa ao Legal-BERTimbau. O cenário zero-shot reportado é relevante porque o corpus histórico da tese não dispõe de anotações de treino suficientes para fine-tuning supervisionado em escala. Há, no entanto, uma limitação importante para o caso da tese: os documentos avaliados por Justino et al. são processos judiciais contemporâneos do Judiciário brasileiro, não textos históricos do século XIX. A transferência dos resultados para documentos oitocentistas exige cautela. O artigo funciona como piso metodológico, não como solução diretamente transplantável. O pipeline de chunking + Elasticsearch descrito é reutilizável. Para o iconocracy-corpus , a segmentação de documentos longos (pareceres jurídicos, relatórios ministeriais, tratados doutrinários) em chunks de 512 tokens, com recuperação vetorial subsequente, pode ser implementada com o código disponível no repositório associado ao artigo. Citações relevantes \"O BumbaBERT (específico de domínio) teve o melhor desempenho, confirmando que a especialização de domínio é crucial para a recuperação semântica eficaz em cenários de zero-shot no contexto jurídico brasileiro.\" (resumo) \"A segmentação de documentos longos é um pré-requisito indispensável para o uso de modelos BERT em processos judiciais completos.\" (seção de metodologia) Conexões com a tese BumbaBERT como alternativa a testar para recuperação semântica no iconocracy-corpus Pipeline chunking + Elasticsearch diretamente adaptável para o corpus de textos doutrinários históricos Complementar com JUSTINO et al — Comparative BERT Brazilian legal precedents (2025) para abordagem via task-specific fine-tuning (SBERT-pt) Limitação a registrar na dissertação: todos os benchmarks disponíveis usam corpus contemporâneo, não histórico",
+  "excerpt": "Referência ABNT NBR 6023:2025 JUSTINO, A.",
+  "chunks": [
+    {
+      "id": "justino-semantic-retrieval::0",
+      "heading": "Referência ABNT NBR 6023:2025",
+      "index": 0,
+      "text": "JUSTINO, A. F.; JACOB JÚNIOR, A. F. L.; MARCACINI, Ricardo M.; LOBATO, F. Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents. In: ENCONTRO NACIONAL DE INTELIGÊNCIA ARTIFICIAL E COMPUTACIONAL (ENIAC), 22. , 2025. Anais [...]. Porto Alegre: SBC, 2025. DOI: 10.5753/eniac.2025.14328. Disponível em: https://sol.sbc.org.br/index.php/eniac/article/view/38790. Acesso em: 8 abr. 2026.",
+      "wordCount": 52
+    },
+    {
+      "id": "justino-semantic-retrieval::0",
+      "heading": "Síntese",
+      "index": 0,
+      "text": "O artigo avalia sistematicamente cinco modelos BERT na tarefa de recuperação densa de informações ( dense retrieval ) em documentos judiciais longos em português brasileiro. O problema central que motiva a pesquisa é prático e urgente: o Judiciário brasileiro produz volumes crescentes de documentos digitais, mas os sistemas de busca tradicionais baseados em palavras chave são insuficientes para identificar precedentes semanticamente relevantes em casos novos. Os autores implementam um pipeline baseado em segmentação de documentos longos ( chunking ) e recuperação vetorial via Elasticsearch. Os cinco modelos testados distribuem se em três categorias: modelos de uso geral para PT (BERTimbau), modelos específicos de domínio jurídico treinados sobre corpus brasileiro (BumbaBERT, JurisBERT, Legal BERTimbau) e modelo específico de tarefa (SBERT pt para similaridade semântica). O desempenho é medido pela coerência intra cluster das representações vetoriais, em cenário zero shot (sem fine tuning adicional sobre o corpus de avaliação). O resultado principal é que o BumbaBERT (modelo específico do domínio jurídico brasileiro) alcança o melhor desempenho, confirmando a hipótese de que a especialização de domínio é decisiva para recuperação semântica eficaz em contexto jurídico. A estratégia de chunking adotada para lidar com documentos longos é especialmente relevante: como o BERT processa sequências de até 512 tokens, documentos judiciais completos precisam ser segmentados e representados por múltiplos vetores que são depois agregados por pooling.",
+      "wordCount": 221
+    },
+    {
+      "id": "justino-semantic-retrieval::0",
+      "heading": "Análise crítica",
+      "index": 0,
+      "text": "Este é o artigo mais diretamente aplicável à metodologia do iconocracy corpus entre todos os fichados. Ele responde empiricamente, com corpus jurídico brasileiro, à questão que o artigo de Chalkidis et al. (2020) coloca teoricamente: qual modelo, dentre os disponíveis em PT BR, produz as melhores representações para recuperação semântica de documentos jurídicos? A resposta — BumbaBERT sobre BERTimbau genérico, com ganho estatisticamente significativo em cenário zero shot — tem implicação direta para o pipeline do corpus. Para as tarefas de recuperação e agrupamento semântico de textos doutrinários e iconográficos do iconocracy corpus , o BumbaBERT deve ser testado como alternativa ao Legal BERTimbau. O cenário zero shot reportado é relevante porque o corpus histórico da tese não dispõe de anotações de treino suficientes para fine tuning supervisionado em escala. Há, no entanto, uma limitação importante para o caso da tese: os documentos avaliados por Justino et al. são processos judiciais contemporâneos do Judiciário brasileiro, não textos históricos do século XIX. A transferência dos resultados para documentos oitocentistas exige cautela. O artigo funciona como piso metodológico, não como solução diretamente transplantável. O pipeline de chunking + Elasticsearch descrito é reutilizável. Para o iconocracy corpus , a segmentação de documentos longos (pareceres jurídicos, relatórios ministeriais, tratados doutrinários) em chunks de 512 tokens, com recuperação vetorial subsequente, pode ser implementada com o código disponível no repositório associado ao artigo.",
+      "wordCount": 227
+    },
+    {
+      "id": "justino-semantic-retrieval::0",
+      "heading": "Citações relevantes",
+      "index": 0,
+      "text": "\"O BumbaBERT (específico de domínio) teve o melhor desempenho, confirmando que a especialização de domínio é crucial para a recuperação semântica eficaz em cenários de zero shot no contexto jurídico brasileiro.\" (resumo) \"A segmentação de documentos longos é um pré requisito indispensável para o uso de modelos BERT em processos judiciais completos.\" (seção de metodologia)",
+      "wordCount": 55
+    },
+    {
+      "id": "justino-semantic-retrieval::0",
+      "heading": "Conexões com a tese",
+      "index": 0,
+      "text": "BumbaBERT como alternativa a testar para recuperação semântica no iconocracy corpus Pipeline chunking + Elasticsearch diretamente adaptável para o corpus de textos doutrinários históricos Complementar com JUSTINO et al — Comparative BERT Brazilian legal precedents (2025) para abordagem via task specific fine tuning (SBERT pt) Limitação a registrar na dissertação: todos os benchmarks disponíveis usam corpus contemporâneo, não histórico",
+      "wordCount": 59
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "legal-bert-chalkidis",
+      "title": "LEGAL-BERT: The Muppets straight out of Law School",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "helbert-lima",
+      "title": "HelBERT: A BERT-Based Pretraining Model for Public Procurement Tasks in Portuguese",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "oliveira-nascimento-similarities",
+      "title": "Analysing similarities between legal court documents using natural language processing approaches based on Transformers",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "sessao-nlp-2026-04-08",
+      "title": "sessao-nlp-2026-04-08",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "bertimbau",
+      "title": "BERTimbau: Pretrained BERT Models for Brazilian Portuguese",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    }
+  ]
+}

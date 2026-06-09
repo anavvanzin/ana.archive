@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "id": "plano-redacao",
+    "slug": "plano-redacao",
+    "kind": "plan",
+    "title": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "ativo",
+    "summary": "Organiza a macroestrutura de escrita da tese, com funcoes capitulares, ritmo de redacao e prioridades editoriais.",
+    "featured": false,
+    "tags": [
+      "planejamento",
+      "redacao",
+      "estrutura"
+    ],
+    "sourcePath": "plano-capitulos-2026-04-11.md",
+    "updatedAt": "2026-04-18",
+    "excerpt": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo Tese de doutorado : Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX) Programa : PPGD/UFSC — Linha: Historicismo, Conhecimento Crítico e Controle Social Orientador : Prof.",
+    "wordCount": 2322,
+    "readingMinutes": 11,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [],
+      "corpusIds": [],
+      "docs": [
+        "introducao",
+        "capitulo-8",
+        "pipeline-artigos-2026"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "iconocracia-plano-de-redacao-capitulo-a-capitulo",
+      "level": 1,
+      "text": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo"
+    },
+    {
+      "id": "step-0-research-readiness",
+      "level": 2,
+      "text": "STEP 0 — RESEARCH READINESS"
+    },
+    {
+      "id": "step-1-thesis-crystallization",
+      "level": 2,
+      "text": "STEP 1 — THESIS CRYSTALLIZATION"
+    },
+    {
+      "id": "tese-central",
+      "level": 3,
+      "text": "Tese central"
+    },
+    {
+      "id": "conceitos-originais-4-arquitetura-revisada-2026-04-17",
+      "level": 3,
+      "text": "Conceitos originais (4) — arquitetura revisada 2026-04-17"
+    },
+    {
+      "id": "pergunta-central",
+      "level": 3,
+      "text": "Pergunta central"
+    },
+    {
+      "id": "mudanca-de-perspectiva-esperada-no-leitor",
+      "level": 3,
+      "text": "Mudança de perspectiva esperada no leitor"
+    },
+    {
+      "id": "step-2-chapter-by-chapter-plan",
+      "level": 2,
+      "text": "STEP 2 — CHAPTER-BY-CHAPTER PLAN"
+    },
+    {
+      "id": "estrutura-geral",
+      "level": 3,
+      "text": "Estrutura geral"
+    },
+    {
+      "id": "introducao",
+      "level": 3,
+      "text": "INTRODUÇÃO"
+    },
+    {
+      "id": "capitulo-1-o-contrato-sexual-e-a-imagem-de-pateman-a-visiocracia",
+      "level": 3,
+      "text": "CAPÍTULO 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia"
+    },
+    {
+      "id": "capitulo-2-iconocracia-a-economia-politica-da-imagem-soberana",
+      "level": 3,
+      "text": "CAPÍTULO 2 — Iconocracia: a Economia Política da Imagem Soberana"
+    },
+    {
+      "id": "capitulo-3-a-colonialidade-do-ver-genero-raca-e-transferencia-visual-transatlantica",
+      "level": 3,
+      "text": "CAPÍTULO 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica"
+    },
+    {
+      "id": "capitulo-4-desenho-metodologico-metodos-mistos-sequenciais",
+      "level": 3,
+      "text": "CAPÍTULO 4 — Desenho Metodológico: Métodos Mistos Sequenciais"
+    },
+    {
+      "id": "capitulo-5-o-corpus-construcao-codificacao-e-infraestrutura",
+      "level": 3,
+      "text": "CAPÍTULO 5 — O Corpus: Construção, Codificação e Infraestrutura"
+    },
+    {
+      "id": "capitulo-6-analise-quantitativa-padroes-iconometricos",
+      "level": 3,
+      "text": "CAPÍTULO 6 — Análise Quantitativa: Padrões Iconométricos"
+    },
+    {
+      "id": "capitulo-7-analise-qualitativa-iconologia-de-casos-paradigmaticos",
+      "level": 3,
+      "text": "CAPÍTULO 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos"
+    },
+    {
+      "id": "capitulo-8-o-atlas-iconocratico-principios-e-arquitetura",
+      "level": 3,
+      "text": "CAPÍTULO 8 — O Atlas Iconocrático: Princípios e Arquitetura"
+    },
+    {
+      "id": "capitulo-9-os-8-paineis-do-atlas-iconocratico",
+      "level": 3,
+      "text": "CAPÍTULO 9 — Os 8 Painéis do Atlas Iconocrático"
+    },
+    {
+      "id": "conclusao",
+      "level": 3,
+      "text": "CONCLUSÃO"
+    },
+    {
+      "id": "step-3-stress-test-e-riscos",
+      "level": 2,
+      "text": "STEP 3 — STRESS TEST E RISCOS"
+    },
+    {
+      "id": "pontos-fracos-identificados",
+      "level": 3,
+      "text": "Pontos fracos identificados"
+    },
+    {
+      "id": "cronograma-de-redacao-abordagem-dois-trilhos",
+      "level": 2,
+      "text": "CRONOGRAMA DE REDAÇÃO — ABORDAGEM \"DOIS TRILHOS\""
+    },
+    {
+      "id": "trilho-a-teorico-e-trilho-b-empirico-tecnico-em-paralelo",
+      "level": 3,
+      "text": "Trilho A (teórico) e Trilho B (empírico-técnico) em paralelo"
+    },
+    {
+      "id": "meta-para-qualificacao-nov-2027",
+      "level": 3,
+      "text": "Meta para qualificação (nov 2027)"
+    },
+    {
+      "id": "mapa-de-reciclagem-dos-artigos",
+      "level": 2,
+      "text": "MAPA DE RECICLAGEM DOS ARTIGOS"
+    },
+    {
+      "id": "mapa-dos-notebooks-cap-6",
+      "level": 2,
+      "text": "MAPA DOS NOTEBOOKS → CAP. 6"
+    }
+  ],
+  "html": "<h1 id=\"iconocracia-plano-de-redacao-capitulo-a-capitulo\" tabindex=\"-1\">ICONOCRACIA — Plano de Redação Capítulo a Capítulo</h1>\n<p><strong>Tese de doutorado</strong>: Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)\n<strong>Programa</strong>: PPGD/UFSC — Linha: Historicismo, Conhecimento Crítico e Controle Social\n<strong>Orientador</strong>: Prof. Arno Dal Ri Júnior, PhD\n<strong>Ingresso</strong>: 2026/1 · <strong>Prazo defesa</strong>: março 2030 · <strong>Qualificação</strong>: até nov 2027\n<strong>Data deste plano</strong>: 2026-04-11</p>\n<hr>\n<h2 id=\"step-0-research-readiness\" tabindex=\"-1\">STEP 0 — RESEARCH READINESS</h2>\n<table>\n<thead>\n<tr>\n<th>Recurso</th>\n<th>Status</th>\n<th>Cobertura</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Projeto de tese (processo seletivo 2025)</td>\n<td>Completo</td>\n<td>Hipótese, objetivos, referencial — precisa atualização para qualificação</td>\n</tr>\n<tr>\n<td>Corpus empírico</td>\n<td>145 itens, 88% codificados (endurecimento)</td>\n<td>6 países, 27% da matriz país×regime×suporte preenchida</td>\n</tr>\n<tr>\n<td>Notebooks estatísticos</td>\n<td>4/4 completos e executados</td>\n<td>Cap. 6 inteiro coberto (descritivo, Kruskal-Wallis, regressão, correspondência)</td>\n</tr>\n<tr>\n<td>Rascunhos de artigos</td>\n<td>7 textos, ~40k palavras</td>\n<td>Alimentam Caps. 1–5, 7 diretamente</td>\n</tr>\n<tr>\n<td>Capítulos redigidos</td>\n<td>Intro (~5.3k), Cap. 1 (~3.3k), Cap. 2 (~1.2k vault)</td>\n<td>3/11 peças com texto</td>\n</tr>\n<tr>\n<td>Pipeline/infra</td>\n<td>Automatizado (7 estágios, dashboards, 4 crons)</td>\n<td>Cap. 5 pode ser &quot;documentado&quot;</td>\n</tr>\n<tr>\n<td>Referencial teórico</td>\n<td>Sólido (Mondzain, Pateman, Goodrich, Warburg, Warner, Agulhon, Benjamin)</td>\n<td>Base completa</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Veredito</strong>: Prontidão alta. Nenhuma lacuna bloqueia a redação.</p>\n<hr>\n<h2 id=\"step-1-thesis-crystallization\" tabindex=\"-1\">STEP 1 — THESIS CRYSTALLIZATION</h2>\n<h3 id=\"tese-central\" tabindex=\"-1\">Tese central</h3>\n<blockquote>\n<p>A recorrência de alegorias femininas nos repertórios estatais e jurídicos dos séculos XIX–XX constitui um regime iconocrático que materializa visualmente o contrato sexual, oferecendo reconhecimento simbólico ao feminino enquanto mantém a exclusão cívica das mulheres reais.</p>\n</blockquote>\n<h3 id=\"conceitos-originais-4-arquitetura-revisada-2026-04-17\" tabindex=\"-1\">Conceitos originais (4) — arquitetura revisada 2026-04-17</h3>\n<ol>\n<li><strong>Contrato Sexual Visual</strong> (Cap. 1) — ponte Pateman↔Goodrich: a dimensão visual do contrato sexual</li>\n<li><strong>Feminilidade de Estado</strong> (Cap. 2.2) — o corpo feminino esvaziado como infraestrutura de afeto público; raízes genealógicas: Legendre (juiz totêmico) + Carson (hystéra)</li>\n<li><strong>Contrato Racial Visual</strong> (Cap. 3) — a branquitude constitutiva da alegoria &quot;universal&quot; (dimensão pós-colonial)</li>\n<li><strong>Purificação Clássica</strong> (Cap. 5.2) — operação formal de extração do feminino histórico para fixá-lo no eterno alegórico. Matriz primária jurídica (Kantorowicz/Legendre/Hespanha); extensão ferramental (Latour 1991/Haraway 1985/Descola). Operacionalizada empiricamente em endurecimento (10 indicadores ordinais). Ver 2026 04 17 ultraplan qualificacao</li>\n</ol>\n<blockquote>\n<p><strong>Decisão 2026-04-17 (Council A+):</strong> A palavra &quot;ciberfeminismo&quot; não aparece no manuscrito. Tradição reservada para paper derivado pós-defesa.</p>\n</blockquote>\n<h3 id=\"pergunta-central\" tabindex=\"-1\">Pergunta central</h3>\n<blockquote>\n<p>Como o regime iconocrático operacionaliza a alegoria feminina como extensão do contrato sexual, e como essa operação varia entre regimes (fundacional, normativo, militar) e contextos nacionais?</p>\n</blockquote>\n<h3 id=\"mudanca-de-perspectiva-esperada-no-leitor\" tabindex=\"-1\">Mudança de perspectiva esperada no leitor</h3>\n<blockquote>\n<p>O Direito não é apenas texto — é imagem. E a imagem do Direito tem rosto de mulher não por acaso, mas como tecnologia de soberania que perpetua o contrato sexual em forma visual.</p>\n</blockquote>\n<hr>\n<h2 id=\"step-2-chapter-by-chapter-plan\" tabindex=\"-1\">STEP 2 — CHAPTER-BY-CHAPTER PLAN</h2>\n<h3 id=\"estrutura-geral\" tabindex=\"-1\">Estrutura geral</h3>\n<table>\n<thead>\n<tr>\n<th>Parte</th>\n<th>Capítulo</th>\n<th>Argumento central</th>\n<th>Palavras-alvo</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>—</td>\n<td>Introdução</td>\n<td>Paradoxo hipervisibilidade feminina vs. exclusão cívica</td>\n<td>10.000</td>\n</tr>\n<tr>\n<td>I — Moldura Teórica</td>\n<td>Cap. 1 — O Contrato Sexual e a Imagem</td>\n<td>Pateman não viu a dimensão visual; o Contrato Sexual Visual preenche essa lacuna</td>\n<td>12.000</td>\n</tr>\n<tr>\n<td>I</td>\n<td>Cap. 2 — Iconocracia</td>\n<td>O Estado administra o corpo feminino como recurso icônico (Mondzain, Feminilidade de Estado, 3 regimes, Pathosformel)</td>\n<td>15.000</td>\n</tr>\n<tr>\n<td>I</td>\n<td>Cap. 3 — A Colonialidade do Ver</td>\n<td>A &quot;universalidade&quot; da alegoria clássica é operação colonial; o contrato racial visual instala-se no Brasil</td>\n<td>12.000</td>\n</tr>\n<tr>\n<td>II — Método e Corpus</td>\n<td>Cap. 4 — Desenho Metodológico</td>\n<td>Iconometria jurídica (QUAN) e iconologia (QUAL) são complementares; a montagem warburguiana sintetiza</td>\n<td>10.000</td>\n</tr>\n<tr>\n<td>II</td>\n<td>Cap. 5 — O Corpus</td>\n<td>145+ itens, 10 indicadores ordinais, IconoCode, infraestrutura auditável = contribuição metodológica original</td>\n<td>10.000</td>\n</tr>\n<tr>\n<td>III — Resultados</td>\n<td>Cap. 6 — Análise Quantitativa</td>\n<td>endurecimento difere entre regimes; regime+suporte predizem purificação; famílias alegóricas transatlânticas</td>\n<td>12.000</td>\n</tr>\n<tr>\n<td>III</td>\n<td>Cap. 7 — Análise Qualitativa</td>\n<td>Casos paradigmáticos revelam agência, contestação e sobrevivência das fórmulas</td>\n<td>18.000</td>\n</tr>\n<tr>\n<td>IV — Atlas e Síntese</td>\n<td>Cap. 8 — Atlas: Princípios</td>\n<td>O Atlas é método de demonstração, não ilustração</td>\n<td>8.000</td>\n</tr>\n<tr>\n<td>IV</td>\n<td>Cap. 9 — Os 8 Painéis</td>\n<td>Cada painel é argumento visual (Gênese, Justitia, Domesticação, endurecimento, Pedra, Balança, Branquitude, Fissuras)</td>\n<td>15.000</td>\n</tr>\n<tr>\n<td>—</td>\n<td>Conclusão</td>\n<td>Contrato Sexual Visual como chave de leitura; limites; agenda futura</td>\n<td>6.000</td>\n</tr>\n<tr>\n<td></td>\n<td><strong>TOTAL</strong></td>\n<td></td>\n<td><strong>~128.000</strong></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h3 id=\"introducao\" tabindex=\"-1\">INTRODUÇÃO</h3>\n<ul>\n<li><strong>Função</strong>: Abertura com imagem-caso, formulação do problema, hipótese, justificativa, mapa de leitura</li>\n<li><strong>Seções</strong>: I.1 Rosto feminino do Estado · I.2 Perguntas e hipótese · I.3 Justificativa · I.4 Delimitação · I.5 Mapa de leitura</li>\n<li><strong>Material existente</strong>: <code>tese/manuscrito/Introducao_rev.md</code> (5.327 palavras, 2 versões)</li>\n<li><strong>A fazer</strong>: Incorporar os 3 conceitos originais, atualizar dados do corpus</li>\n<li><strong>Dependências</strong>: Nenhuma (revisada por último)</li>\n<li><strong>Trilho</strong>: Transversal</li>\n<li><strong>Risco</strong>: Baixo</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-1-o-contrato-sexual-e-a-imagem-de-pateman-a-visiocracia\" tabindex=\"-1\">CAPÍTULO 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia</h3>\n<ul>\n<li><strong>Argumento</strong>: O contrato social pressupõe um contrato sexual (Pateman), mas Pateman não viu a dimensão visual — a tese preenche essa lacuna com o Contrato Sexual Visual</li>\n<li><strong>Seções</strong>: 1.1 Contrato sexual como fundação silenciada · 1.2 O ponto cego visual de Pateman · 1.3 Visiocracia de Goodrich · 1.4 Proposição: o Contrato Sexual Visual</li>\n<li><strong>Material existente</strong>: <code>Capitulo1_rev.md</code> (3.338 palavras) + &quot;O contrato visual&quot; (5.703) + &quot;Iconocracia Tropical&quot; (parcial)</li>\n<li><strong>A fazer</strong>: Expandir §1.2 (lacuna de Pateman) e §1.4 (conceito original)</li>\n<li><strong>Dependências</strong>: Nenhuma</li>\n<li><strong>Trilho</strong>: A (teórico)</li>\n<li><strong>Risco</strong>: Baixo — argumento maduro, material abundante</li>\n<li><strong>Stress test</strong>: &quot;Pateman não precisa de extensão visual&quot; → Resposta: selos, moedas e monumentos são o contrato sexual em ação</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-2-iconocracia-a-economia-politica-da-imagem-soberana\" tabindex=\"-1\">CAPÍTULO 2 — Iconocracia: a Economia Política da Imagem Soberana</h3>\n<ul>\n<li><strong>Argumento</strong>: O Estado administra o corpo feminino como recurso icônico — Feminilidade de Estado é o mecanismo, os regimes iconocráticos são as fases, o Pathosformel é a engrenagem trans-histórica</li>\n<li><strong>Seções</strong>: 2.1 Mondzain e economia do ícone · 2.2 Feminilidade de Estado · 2.3 Regimes iconocráticos (F/N/M) · 2.4 Pathosformel jurídico (Warburg + Agamben)</li>\n<li><strong>Material existente</strong>: <code>capitulo-2.md</code> vault (1.220 palavras, rascunho forte) + &quot;Imagens da Nação&quot; (10.176) + &quot;Vrouwe Justitia&quot; (5.830) + &quot;O contrato visual&quot; (parcial)</li>\n<li><strong>A fazer</strong>: Expandir §2.3 (regimes com exemplos do corpus) e §2.4 (Pathosformel)</li>\n<li><strong>Dependências</strong>: Cap. 1 (Contrato Sexual Visual é premissa)</li>\n<li><strong>Trilho</strong>: A (teórico)</li>\n<li><strong>Risco</strong>: Médio — capítulo mais denso; risco de sobrecarregar conceitos</li>\n<li><strong>Stress test</strong>: 4 &quot;histórias&quot; (Mondzain, Feminilidade, regimes, Warburg) — o fio é a &quot;economia icônica&quot; como máquina única</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-3-a-colonialidade-do-ver-genero-raca-e-transferencia-visual-transatlantica\" tabindex=\"-1\">CAPÍTULO 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica</h3>\n<ul>\n<li><strong>Argumento</strong>: A &quot;universalidade&quot; da alegoria clássica é operação colonial — o corpo branco neoclássico viaja com o projeto imperial e se instala no Brasil como contrato racial visual</li>\n<li><strong>Seções</strong>: 3.1 Iconografia como tecnologia colonial · 3.2 Contrato racial visual (Brasil) · 3.3 Paternalismo jurídico-visual (Bélgica/Huygebaert) · 3.4 Contra-alegorias e rupturas</li>\n<li><strong>Material existente</strong>: &quot;Iconocracia Tropical&quot; (4.039) + &quot;Maria, Marianne e a República&quot; (6.179) + SCOUT campaigns BR (SCOUT-418 a 424, ZW-09)</li>\n<li><strong>A fazer</strong>: Escrever do zero, integrando os artigos. Ancorar cada seção num dispositivo jurídico concreto</li>\n<li><strong>Dependências</strong>: Cap. 2 (regimes iconocráticos é pressuposto)</li>\n<li><strong>Trilho</strong>: A (teórico) — <strong>CAMINHO CRÍTICO</strong></li>\n<li><strong>Risco</strong>: Alto — mais original e menos maduro; manter voz jurídico-penal (não antropológica)</li>\n<li><strong>Stress test</strong>: Não &quot;descobrir&quot; a colonialidade — a contribuição é a dimensão visual do contrato racial no Direito</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-4-desenho-metodologico-metodos-mistos-sequenciais\" tabindex=\"-1\">CAPÍTULO 4 — Desenho Metodológico: Métodos Mistos Sequenciais</h3>\n<ul>\n<li><strong>Argumento</strong>: A iconometria jurídica (QUAN) e a iconologia (QUAL) são complementares; os números revelam padrões, os casos aprofundam, o Atlas sintetiza</li>\n<li><strong>Seções</strong>: 4.1 Epistemologia (crítica, histórico-comparada, decolonial) · 4.2 Desenho QUAN→QUAL · 4.3 Panofsky adaptado (3 níveis + IconoCode) · 4.4 Montagem warburguiana como síntese</li>\n<li><strong>Material existente</strong>: <code>Capitulo2_metodologia.md</code> (2.902 palavras) + &quot;A Materialidade&quot; (epistemologia) + &quot;Vrouwe Justitia&quot; (Panofsky adaptado) + projeto original §8</li>\n<li><strong>A fazer</strong>: Expandir a partir do rascunho existente; descrever decisões já tomadas</li>\n<li><strong>Dependências</strong>: Caps. 1–3 (teoria informa epistemologia)</li>\n<li><strong>Trilho</strong>: B (empírico-técnico)</li>\n<li><strong>Risco</strong>: Baixo — descreve o que já existe</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-5-o-corpus-construcao-codificacao-e-infraestrutura\" tabindex=\"-1\">CAPÍTULO 5 — O Corpus: Construção, Codificação e Infraestrutura</h3>\n<ul>\n<li><strong>Argumento</strong>: O corpus de 145+ itens, estratificado e codificado com 10 indicadores ordinais, auditável via GitHub, é contribuição metodológica original</li>\n<li><strong>Seções</strong>: 5.1 Amostragem estratificada · 5.2 Protocolo de 10 indicadores · 5.3 IconoCode + ICONCLASS · 5.4 Infraestrutura digital (GitHub, Drive, Obsidian)</li>\n<li><strong>Material existente</strong>: Corpus inteiro, pipeline, schemas, dashboards, notebooks. &quot;O Silêncio da Justiça&quot; (indicadores). CODEBOOK_PROMPTS.md</li>\n<li><strong>A fazer</strong>: Redigir documentação como prosa acadêmica. Atualizar §5.4 (Notion → Obsidian)</li>\n<li><strong>Dependências</strong>: Cap. 4 (método justifica escolhas)</li>\n<li><strong>Trilho</strong>: B (empírico-técnico)</li>\n<li><strong>Risco</strong>: Baixo — documentação do que existe. Manter voz acadêmica, não técnica</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-6-analise-quantitativa-padroes-iconometricos\" tabindex=\"-1\">CAPÍTULO 6 — Análise Quantitativa: Padrões Iconométricos</h3>\n<ul>\n<li><strong>Argumento</strong>: endurecimento difere significativamente entre regimes; regime+suporte predizem purificação; análise de correspondência revela famílias alegóricas transatlânticas</li>\n<li><strong>Seções</strong>: 6.1 Panorama descritivo · 6.2 Kruskal-Wallis · 6.3 Regressão ordinal · 6.4 Correspondência múltipla · 6.5 Limites da quantificação</li>\n<li><strong>Material existente</strong>: 4 notebooks completos (01_exploratory → 02_kruskal_wallis → 03_regression → 04_correspondence) + 10 figuras + CSV 145 itens</li>\n<li><strong>Dados-chave</strong>: Kruskal-Wallis 9/10 significativos; Regressão R²=0.49 (regime+medium); MCA 3 dims = 10.9% inércia; endurecimento médio 1.44</li>\n<li><strong>A fazer</strong>: Converter resultados em prosa acadêmica; conectar estatística ↔ teoria dos regimes</li>\n<li><strong>Dependências</strong>: Cap. 5 (corpus descrito) + notebooks (FEITO)</li>\n<li><strong>Trilho</strong>: B (empírico-técnico)</li>\n<li><strong>Risco</strong>: Médio — narrativa deve ser argumentativa, não apenas reportar p-values</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-7-analise-qualitativa-iconologia-de-casos-paradigmaticos\" tabindex=\"-1\">CAPÍTULO 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos</h3>\n<ul>\n<li><strong>Argumento</strong>: Casos paradigmáticos e desviantes revelam agência, contestação e sobrevivência das fórmulas — o que os números não dizem</li>\n<li><strong>Seções</strong>: 7.1 Marianne (barricada→selo) · 7.2 Britannia e Thatcher · 7.3 Columbia e Justice no Capitólio · 7.4 Ceschiatti e República brasileira · 7.5 Palais de Justice Bruxelas · 7.6 Balança como arma geopolítica</li>\n<li><strong>Material existente</strong>: &quot;Imagens da Nação&quot; (10.176) + &quot;Maria, Marianne&quot; (6.179) + &quot;O Silêncio da Justiça&quot; (2.684) + notas vault por item</li>\n<li><strong>A fazer</strong>: Reescrever artigos como estudos de caso integrados; cada caso deve demonstrar algo sobre os regimes</li>\n<li><strong>Dependências</strong>: Cap. 6 (padrões selecionam os casos)</li>\n<li><strong>Trilho</strong>: B (empírico-técnico)</li>\n<li><strong>Risco</strong>: Médio-alto — capítulo mais longo (18k); risco de descritivo vs. analítico</li>\n<li><strong>Stress test</strong>: Para cada caso, qual é o &quot;agora de reconhecibilidade&quot; (Benjamin) que justifica inclusão?</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-8-o-atlas-iconocratico-principios-e-arquitetura\" tabindex=\"-1\">CAPÍTULO 8 — O Atlas Iconocrático: Princípios e Arquitetura</h3>\n<ul>\n<li><strong>Argumento</strong>: O Atlas não é ilustração — é método de demonstração. A montagem warburguiana revela relações que nem texto nem estatística mostram</li>\n<li><strong>Seções</strong>: 8.1 Do Mnemosyne ao Atlas Iconocrático · 8.2 Critérios de composição · 8.3 Zwischenraum como princípio</li>\n<li><strong>Material existente</strong>: Sumário detalhado §8.1–8.3 + DASHBOARD_CORPUS.html (protótipo visual)</li>\n<li><strong>A fazer</strong>: Escrever do zero; articular Warburg com rigor</li>\n<li><strong>Dependências</strong>: Caps. 6–7 (resultados informam seleção dos painéis)</li>\n<li><strong>Trilho</strong>: Convergência (A+B)</li>\n<li><strong>Risco</strong>: Médio — conceitual, exige articulação rigorosa</li>\n</ul>\n<hr>\n<h3 id=\"capitulo-9-os-8-paineis-do-atlas-iconocratico\" tabindex=\"-1\">CAPÍTULO 9 — Os 8 Painéis do Atlas Iconocrático</h3>\n<ul>\n<li><strong>Argumento</strong>: Cada painel é argumento visual — Gênese, Justitia, Domesticação, endurecimento, Pedra e Bronze, Balança e Império, Branquitude, Fissuras</li>\n<li><strong>Seções</strong>: 9.1–9.8 (um por painel: título, epígrafe, seleção de imagens, texto interpretativo)</li>\n<li><strong>Material existente</strong>: Sumário dos 8 painéis + corpus com imagens + Zwischenräume (ZW-01 a ZW-09)</li>\n<li><strong>A fazer</strong>: Montar painéis + redigir textos interpretativos (~1.500–1.800 por painel)</li>\n<li><strong>Dependências</strong>: Cap. 8 (princípios) + Caps. 6–7 (resultados) + imagens em alta resolução</li>\n<li><strong>Trilho</strong>: Convergência (A+B) — último a ser escrito</li>\n<li><strong>Risco</strong>: Alto — depende de imagens (SSD/Drive), direitos autorais, qualidade de reprodução</li>\n</ul>\n<hr>\n<h3 id=\"conclusao\" tabindex=\"-1\">CONCLUSÃO</h3>\n<ul>\n<li><strong>Argumento</strong>: O Contrato Sexual Visual é chave de leitura válida para a cultura jurídica; o Atlas demonstra o que o texto sozinho não consegue</li>\n<li><strong>Seções</strong>: C.1 Síntese · C.2 Rendimento do CSV · C.3 Implicações para teoria jurídica · C.4 Limites e atlas por fazer</li>\n<li><strong>Material existente</strong>: Nenhum (depende de tudo)</li>\n<li><strong>Dependências</strong>: Caps. 1–9</li>\n<li><strong>Trilho</strong>: Transversal (penúltima a ser escrita)</li>\n</ul>\n<hr>\n<h2 id=\"step-3-stress-test-e-riscos\" tabindex=\"-1\">STEP 3 — STRESS TEST E RISCOS</h2>\n<h3 id=\"pontos-fracos-identificados\" tabindex=\"-1\">Pontos fracos identificados</h3>\n<ol>\n<li>\n<p><strong>Cap. 3 (Colonialidade)</strong> — Argumento mais original mas menos maduro. Risco de perder a voz jurídico-penal. <strong>Mitigação</strong>: ancorar cada seção num dispositivo jurídico concreto (decreto, código, constituição)</p>\n</li>\n<li>\n<p><strong>Transição Cap. 6 → Cap. 7 (QUAN→QUAL)</strong> — O critério de seleção dos casos deve ser explícito. <strong>Mitigação</strong>: usar §6.5 &quot;Limites da quantificação&quot; como ponte</p>\n</li>\n<li>\n<p><strong>Cap. 9 (Painéis)</strong> — Depende de imagens de alta resolução e direitos. <strong>Mitigação</strong>: IIIF manifests, CC licenses, fair use acadêmico, SSD como backup</p>\n</li>\n<li>\n<p><strong>Corpus 145 vs meta 300</strong> — Projeto prometia ~300; hoje são 145. <strong>Mitigação</strong>: justificar na qualificação com saturação teórica + representatividade</p>\n</li>\n<li>\n<p><strong>Confiabilidade inter-codificadores</strong> — Plano de IRR (Krippendorff alpha) existe mas não foi executado. <strong>Mitigação</strong>: executar com 30 itens amostrais antes da qualificação</p>\n</li>\n<li>\n<p><strong>Terminologia</strong>: Projeto original usa &quot;Kappa de Cohen&quot; → corrigir para &quot;Alpha de Krippendorff (ordinal)&quot; em todos os documentos</p>\n</li>\n</ol>\n<hr>\n<h2 id=\"cronograma-de-redacao-abordagem-dois-trilhos\" tabindex=\"-1\">CRONOGRAMA DE REDAÇÃO — ABORDAGEM &quot;DOIS TRILHOS&quot;</h2>\n<h3 id=\"trilho-a-teorico-e-trilho-b-empirico-tecnico-em-paralelo\" tabindex=\"-1\">Trilho A (teórico) e Trilho B (empírico-técnico) em paralelo</h3>\n<pre><code>Fase 0 (abr–mai 2026):  ATUALIZAR O PROJETO DE TESE (documento fundacional)\n                                      ↓\n                        TRILHO A (teórico)          TRILHO B (empírico)\n                        ──────────────────          ───────────────────\nFase 1 (mai–ago 2026): Cap. 2 (finalizar)          Cap. 4–5 (documentar)\n                             ↓                           ↓\nFase 2 (set 2026–fev 2027): Cap. 1 (expandir)      Cap. 6 (narrar notebooks)\n                             ↓                           ↓\nFase 3 (mar–ago 2027):  Cap. 3 (escrever)           Cap. 7 (estudos de caso)\n                             ↓                           ↓\n                        ──────── CONVERGÊNCIA ────────\nFase 4 (set 2027–mar 2028):    Cap. 8 + Cap. 9 (Atlas)\n                                      ↓\nFase 5 (abr–set 2028):         Conclusão → Introdução (revisão final)\n                                      ↓\nFase 6 (2028–2029):            Revisão integral → Defesa prévia → Defesa\n</code></pre>\n<h3 id=\"meta-para-qualificacao-nov-2027\" tabindex=\"-1\">Meta para qualificação (nov 2027)</h3>\n<ul>\n<li>Projeto de tese atualizado (Fase 0 — concluído)</li>\n<li>Parte I completa (Caps. 1–3)</li>\n<li>Parte II completa (Caps. 4–5)</li>\n<li>Cap. 6 em versão avançada</li>\n<li>Esboço do Cap. 7</li>\n<li>IRR executado (30 itens)</li>\n</ul>\n<hr>\n<h2 id=\"mapa-de-reciclagem-dos-artigos\" tabindex=\"-1\">MAPA DE RECICLAGEM DOS ARTIGOS</h2>\n<table>\n<thead>\n<tr>\n<th>Artigo</th>\n<th>Palavras</th>\n<th>Capítulos-destino</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>O contrato visual</td>\n<td>5.703</td>\n<td>Cap. 1 (§1.2, §1.4), Cap. 2 (parcial)</td>\n</tr>\n<tr>\n<td>Iconocracia Tropical</td>\n<td>4.039</td>\n<td>Cap. 1 (§1.3), Cap. 2 (§2.1), Cap. 3 (§3.2)</td>\n</tr>\n<tr>\n<td>Imagens da Nação</td>\n<td>10.176</td>\n<td>Cap. 2 (§2.2, §2.3), Cap. 7 (§7.1, §7.2)</td>\n</tr>\n<tr>\n<td>Maria, Marianne e a República</td>\n<td>6.179</td>\n<td>Cap. 3 (§3.2, §3.4), Cap. 7 (§7.1, §7.4)</td>\n</tr>\n<tr>\n<td>A Materialidade do Indeterminado</td>\n<td>4.863</td>\n<td>Cap. 2 (§2.4), Cap. 4 (§4.3), Cap. 7 (§7.6)</td>\n</tr>\n<tr>\n<td>O Silêncio da Justiça</td>\n<td>2.684</td>\n<td>Cap. 5 (§5.2), Cap. 7 (§7.4), Cap. 2 (§2.4)</td>\n</tr>\n<tr>\n<td>Vrouwe Justitia não é uma mulher</td>\n<td>5.830</td>\n<td>Cap. 2 (§2.2), Cap. 4 (§4.1, §4.3), Cap. 5 (§5.2)</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2 id=\"mapa-dos-notebooks-cap-6\" tabindex=\"-1\">MAPA DOS NOTEBOOKS → CAP. 6</h2>\n<table>\n<thead>\n<tr>\n<th>Notebook</th>\n<th>Análise</th>\n<th>Subsection</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>01_exploratory.ipynb</td>\n<td>Descritivas, heatmap, radar, correlações (N=145)</td>\n<td>§6.1</td>\n</tr>\n<tr>\n<td>02_kruskal_wallis.ipynb</td>\n<td>H-test por indicador, Dunn post-hoc (9/10 sig.)</td>\n<td>§6.2</td>\n</tr>\n<tr>\n<td>03_regression.ipynb</td>\n<td>OLS (R²=0.28 regime; R²=0.49 regime+medium)</td>\n<td>§6.3</td>\n</tr>\n<tr>\n<td>04_correspondence.ipynb</td>\n<td>MCA (3 dims = 10.9% inércia)</td>\n<td>§6.4</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<p><em>Plano gerado com auxílio do framework academic-paper (plan mode) + brainstorming skill.</em>\n<em>Aprovado pela autora em 2026-04-11.</em></p>\n<p>Co-Authored-By: Claude Opus 4.6 <a href=\"mailto:noreply@anthropic.com\">noreply@anthropic.com</a></p>\n",
+  "plainText": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo Tese de doutorado : Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX) Programa : PPGD/UFSC — Linha: Historicismo, Conhecimento Crítico e Controle Social Orientador : Prof. Arno Dal Ri Júnior, PhD Ingresso : 2026/1 · Prazo defesa : março 2030 · Qualificação : até nov 2027 Data deste plano : 2026-04-11 STEP 0 — RESEARCH READINESS Recurso Status Cobertura Projeto de tese (processo seletivo 2025) Completo Hipótese, objetivos, referencial — precisa atualização para qualificação Corpus empírico 145 itens, 88% codificados (endurecimento) 6 países, 27% da matriz país×regime×suporte preenchida Notebooks estatísticos 4/4 completos e executados Cap. 6 inteiro coberto (descritivo, Kruskal-Wallis, regressão, correspondência) Rascunhos de artigos 7 textos, ~40k palavras Alimentam Caps. 1–5, 7 diretamente Capítulos redigidos Intro (~5.3k), Cap. 1 (~3.3k), Cap. 2 (~1.2k vault) 3/11 peças com texto Pipeline/infra Automatizado (7 estágios, dashboards, 4 crons) Cap. 5 pode ser \"documentado\" Referencial teórico Sólido (Mondzain, Pateman, Goodrich, Warburg, Warner, Agulhon, Benjamin) Base completa Veredito : Prontidão alta. Nenhuma lacuna bloqueia a redação. STEP 1 — THESIS CRYSTALLIZATION Tese central A recorrência de alegorias femininas nos repertórios estatais e jurídicos dos séculos XIX–XX constitui um regime iconocrático que materializa visualmente o contrato sexual, oferecendo reconhecimento simbólico ao feminino enquanto mantém a exclusão cívica das mulheres reais. Conceitos originais (4) — arquitetura revisada 2026-04-17 Contrato Sexual Visual (Cap. 1) — ponte Pateman↔Goodrich: a dimensão visual do contrato sexual Feminilidade de Estado (Cap. 2.2) — o corpo feminino esvaziado como infraestrutura de afeto público; raízes genealógicas: Legendre (juiz totêmico) + Carson (hystéra) Contrato Racial Visual (Cap. 3) — a branquitude constitutiva da alegoria \"universal\" (dimensão pós-colonial) Purificação Clássica (Cap. 5.2) — operação formal de extração do feminino histórico para fixá-lo no eterno alegórico. Matriz primária jurídica (Kantorowicz/Legendre/Hespanha); extensão ferramental (Latour 1991/Haraway 1985/Descola). Operacionalizada empiricamente em endurecimento (10 indicadores ordinais). Ver 2026 04 17 ultraplan qualificacao Decisão 2026-04-17 (Council A+): A palavra \"ciberfeminismo\" não aparece no manuscrito. Tradição reservada para paper derivado pós-defesa. Pergunta central Como o regime iconocrático operacionaliza a alegoria feminina como extensão do contrato sexual, e como essa operação varia entre regimes (fundacional, normativo, militar) e contextos nacionais? Mudança de perspectiva esperada no leitor O Direito não é apenas texto — é imagem. E a imagem do Direito tem rosto de mulher não por acaso, mas como tecnologia de soberania que perpetua o contrato sexual em forma visual. STEP 2 — CHAPTER-BY-CHAPTER PLAN Estrutura geral Parte Capítulo Argumento central Palavras-alvo — Introdução Paradoxo hipervisibilidade feminina vs. exclusão cívica 10.000 I — Moldura Teórica Cap. 1 — O Contrato Sexual e a Imagem Pateman não viu a dimensão visual; o Contrato Sexual Visual preenche essa lacuna 12.000 I Cap. 2 — Iconocracia O Estado administra o corpo feminino como recurso icônico (Mondzain, Feminilidade de Estado, 3 regimes, Pathosformel) 15.000 I Cap. 3 — A Colonialidade do Ver A \"universalidade\" da alegoria clássica é operação colonial; o contrato racial visual instala-se no Brasil 12.000 II — Método e Corpus Cap. 4 — Desenho Metodológico Iconometria jurídica (QUAN) e iconologia (QUAL) são complementares; a montagem warburguiana sintetiza 10.000 II Cap. 5 — O Corpus 145+ itens, 10 indicadores ordinais, IconoCode, infraestrutura auditável = contribuição metodológica original 10.000 III — Resultados Cap. 6 — Análise Quantitativa endurecimento difere entre regimes; regime+suporte predizem purificação; famílias alegóricas transatlânticas 12.000 III Cap. 7 — Análise Qualitativa Casos paradigmáticos revelam agência, contestação e sobrevivência das fórmulas 18.000 IV — Atlas e Síntese Cap. 8 — Atlas: Princípios O Atlas é método de demonstração, não ilustração 8.000 IV Cap. 9 — Os 8 Painéis Cada painel é argumento visual (Gênese, Justitia, Domesticação, endurecimento, Pedra, Balança, Branquitude, Fissuras) 15.000 — Conclusão Contrato Sexual Visual como chave de leitura; limites; agenda futura 6.000 TOTAL ~128.000 INTRODUÇÃO Função : Abertura com imagem-caso, formulação do problema, hipótese, justificativa, mapa de leitura Seções : I.1 Rosto feminino do Estado · I.2 Perguntas e hipótese · I.3 Justificativa · I.4 Delimitação · I.5 Mapa de leitura Material existente : tese/manuscrito/Introducao_rev.md (5.327 palavras, 2 versões) A fazer : Incorporar os 3 conceitos originais, atualizar dados do corpus Dependências : Nenhuma (revisada por último) Trilho : Transversal Risco : Baixo CAPÍTULO 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia Argumento : O contrato social pressupõe um contrato sexual (Pateman), mas Pateman não viu a dimensão visual — a tese preenche essa lacuna com o Contrato Sexual Visual Seções : 1.1 Contrato sexual como fundação silenciada · 1.2 O ponto cego visual de Pateman · 1.3 Visiocracia de Goodrich · 1.4 Proposição: o Contrato Sexual Visual Material existente : Capitulo1_rev.md (3.338 palavras) + \"O contrato visual\" (5.703) + \"Iconocracia Tropical\" (parcial) A fazer : Expandir §1.2 (lacuna de Pateman) e §1.4 (conceito original) Dependências : Nenhuma Trilho : A (teórico) Risco : Baixo — argumento maduro, material abundante Stress test : \"Pateman não precisa de extensão visual\" → Resposta: selos, moedas e monumentos são o contrato sexual em ação CAPÍTULO 2 — Iconocracia: a Economia Política da Imagem Soberana Argumento : O Estado administra o corpo feminino como recurso icônico — Feminilidade de Estado é o mecanismo, os regimes iconocráticos são as fases, o Pathosformel é a engrenagem trans-histórica Seções : 2.1 Mondzain e economia do ícone · 2.2 Feminilidade de Estado · 2.3 Regimes iconocráticos (F/N/M) · 2.4 Pathosformel jurídico (Warburg + Agamben) Material existente : capitulo-2.md vault (1.220 palavras, rascunho forte) + \"Imagens da Nação\" (10.176) + \"Vrouwe Justitia\" (5.830) + \"O contrato visual\" (parcial) A fazer : Expandir §2.3 (regimes com exemplos do corpus) e §2.4 (Pathosformel) Dependências : Cap. 1 (Contrato Sexual Visual é premissa) Trilho : A (teórico) Risco : Médio — capítulo mais denso; risco de sobrecarregar conceitos Stress test : 4 \"histórias\" (Mondzain, Feminilidade, regimes, Warburg) — o fio é a \"economia icônica\" como máquina única CAPÍTULO 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica Argumento : A \"universalidade\" da alegoria clássica é operação colonial — o corpo branco neoclássico viaja com o projeto imperial e se instala no Brasil como contrato racial visual Seções : 3.1 Iconografia como tecnologia colonial · 3.2 Contrato racial visual (Brasil) · 3.3 Paternalismo jurídico-visual (Bélgica/Huygebaert) · 3.4 Contra-alegorias e rupturas Material existente : \"Iconocracia Tropical\" (4.039) + \"Maria, Marianne e a República\" (6.179) + SCOUT campaigns BR (SCOUT-418 a 424, ZW-09) A fazer : Escrever do zero, integrando os artigos. Ancorar cada seção num dispositivo jurídico concreto Dependências : Cap. 2 (regimes iconocráticos é pressuposto) Trilho : A (teórico) — CAMINHO CRÍTICO Risco : Alto — mais original e menos maduro; manter voz jurídico-penal (não antropológica) Stress test : Não \"descobrir\" a colonialidade — a contribuição é a dimensão visual do contrato racial no Direito CAPÍTULO 4 — Desenho Metodológico: Métodos Mistos Sequenciais Argumento : A iconometria jurídica (QUAN) e a iconologia (QUAL) são complementares; os números revelam padrões, os casos aprofundam, o Atlas sintetiza Seções : 4.1 Epistemologia (crítica, histórico-comparada, decolonial) · 4.2 Desenho QUAN→QUAL · 4.3 Panofsky adaptado (3 níveis + IconoCode) · 4.4 Montagem warburguiana como síntese Material existente : Capitulo2_metodologia.md (2.902 palavras) + \"A Materialidade\" (epistemologia) + \"Vrouwe Justitia\" (Panofsky adaptado) + projeto original §8 A fazer : Expandir a partir do rascunho existente; descrever decisões já tomadas Dependências : Caps. 1–3 (teoria informa epistemologia) Trilho : B (empírico-técnico) Risco : Baixo — descreve o que já existe CAPÍTULO 5 — O Corpus: Construção, Codificação e Infraestrutura Argumento : O corpus de 145+ itens, estratificado e codificado com 10 indicadores ordinais, auditável via GitHub, é contribuição metodológica original Seções : 5.1 Amostragem estratificada · 5.2 Protocolo de 10 indicadores · 5.3 IconoCode + ICONCLASS · 5.4 Infraestrutura digital (GitHub, Drive, Obsidian) Material existente : Corpus inteiro, pipeline, schemas, dashboards, notebooks. \"O Silêncio da Justiça\" (indicadores). CODEBOOK_PROMPTS.md A fazer : Redigir documentação como prosa acadêmica. Atualizar §5.4 (Notion → Obsidian) Dependências : Cap. 4 (método justifica escolhas) Trilho : B (empírico-técnico) Risco : Baixo — documentação do que existe. Manter voz acadêmica, não técnica CAPÍTULO 6 — Análise Quantitativa: Padrões Iconométricos Argumento : endurecimento difere significativamente entre regimes; regime+suporte predizem purificação; análise de correspondência revela famílias alegóricas transatlânticas Seções : 6.1 Panorama descritivo · 6.2 Kruskal-Wallis · 6.3 Regressão ordinal · 6.4 Correspondência múltipla · 6.5 Limites da quantificação Material existente : 4 notebooks completos (01_exploratory → 02_kruskal_wallis → 03_regression → 04_correspondence) + 10 figuras + CSV 145 itens Dados-chave : Kruskal-Wallis 9/10 significativos; Regressão R²=0.49 (regime+medium); MCA 3 dims = 10.9% inércia; endurecimento médio 1.44 A fazer : Converter resultados em prosa acadêmica; conectar estatística ↔ teoria dos regimes Dependências : Cap. 5 (corpus descrito) + notebooks (FEITO) Trilho : B (empírico-técnico) Risco : Médio — narrativa deve ser argumentativa, não apenas reportar p-values CAPÍTULO 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos Argumento : Casos paradigmáticos e desviantes revelam agência, contestação e sobrevivência das fórmulas — o que os números não dizem Seções : 7.1 Marianne (barricada→selo) · 7.2 Britannia e Thatcher · 7.3 Columbia e Justice no Capitólio · 7.4 Ceschiatti e República brasileira · 7.5 Palais de Justice Bruxelas · 7.6 Balança como arma geopolítica Material existente : \"Imagens da Nação\" (10.176) + \"Maria, Marianne\" (6.179) + \"O Silêncio da Justiça\" (2.684) + notas vault por item A fazer : Reescrever artigos como estudos de caso integrados; cada caso deve demonstrar algo sobre os regimes Dependências : Cap. 6 (padrões selecionam os casos) Trilho : B (empírico-técnico) Risco : Médio-alto — capítulo mais longo (18k); risco de descritivo vs. analítico Stress test : Para cada caso, qual é o \"agora de reconhecibilidade\" (Benjamin) que justifica inclusão? CAPÍTULO 8 — O Atlas Iconocrático: Princípios e Arquitetura Argumento : O Atlas não é ilustração — é método de demonstração. A montagem warburguiana revela relações que nem texto nem estatística mostram Seções : 8.1 Do Mnemosyne ao Atlas Iconocrático · 8.2 Critérios de composição · 8.3 Zwischenraum como princípio Material existente : Sumário detalhado §8.1–8.3 + DASHBOARD_CORPUS.html (protótipo visual) A fazer : Escrever do zero; articular Warburg com rigor Dependências : Caps. 6–7 (resultados informam seleção dos painéis) Trilho : Convergência (A+B) Risco : Médio — conceitual, exige articulação rigorosa CAPÍTULO 9 — Os 8 Painéis do Atlas Iconocrático Argumento : Cada painel é argumento visual — Gênese, Justitia, Domesticação, endurecimento, Pedra e Bronze, Balança e Império, Branquitude, Fissuras Seções : 9.1–9.8 (um por painel: título, epígrafe, seleção de imagens, texto interpretativo) Material existente : Sumário dos 8 painéis + corpus com imagens + Zwischenräume (ZW-01 a ZW-09) A fazer : Montar painéis + redigir textos interpretativos (~1.500–1.800 por painel) Dependências : Cap. 8 (princípios) + Caps. 6–7 (resultados) + imagens em alta resolução Trilho : Convergência (A+B) — último a ser escrito Risco : Alto — depende de imagens (SSD/Drive), direitos autorais, qualidade de reprodução CONCLUSÃO Argumento : O Contrato Sexual Visual é chave de leitura válida para a cultura jurídica; o Atlas demonstra o que o texto sozinho não consegue Seções : C.1 Síntese · C.2 Rendimento do CSV · C.3 Implicações para teoria jurídica · C.4 Limites e atlas por fazer Material existente : Nenhum (depende de tudo) Dependências : Caps. 1–9 Trilho : Transversal (penúltima a ser escrita) STEP 3 — STRESS TEST E RISCOS Pontos fracos identificados Cap. 3 (Colonialidade) — Argumento mais original mas menos maduro. Risco de perder a voz jurídico-penal. Mitigação : ancorar cada seção num dispositivo jurídico concreto (decreto, código, constituição) Transição Cap. 6 → Cap. 7 (QUAN→QUAL) — O critério de seleção dos casos deve ser explícito. Mitigação : usar §6.5 \"Limites da quantificação\" como ponte Cap. 9 (Painéis) — Depende de imagens de alta resolução e direitos. Mitigação : IIIF manifests, CC licenses, fair use acadêmico, SSD como backup Corpus 145 vs meta 300 — Projeto prometia ~300; hoje são 145. Mitigação : justificar na qualificação com saturação teórica + representatividade Confiabilidade inter-codificadores — Plano de IRR (Krippendorff alpha) existe mas não foi executado. Mitigação : executar com 30 itens amostrais antes da qualificação Terminologia : Projeto original usa \"Kappa de Cohen\" → corrigir para \"Alpha de Krippendorff (ordinal)\" em todos os documentos CRONOGRAMA DE REDAÇÃO — ABORDAGEM \"DOIS TRILHOS\" Trilho A (teórico) e Trilho B (empírico-técnico) em paralelo Fase 0 (abr–mai 2026): ATUALIZAR O PROJETO DE TESE (documento fundacional) ↓ TRILHO A (teórico) TRILHO B (empírico) ────────────────── ─────────────────── Fase 1 (mai–ago 2026): Cap. 2 (finalizar) Cap. 4–5 (documentar) ↓ ↓ Fase 2 (set 2026–fev 2027): Cap. 1 (expandir) Cap. 6 (narrar notebooks) ↓ ↓ Fase 3 (mar–ago 2027): Cap. 3 (escrever) Cap. 7 (estudos de caso) ↓ ↓ ──────── CONVERGÊNCIA ──────── Fase 4 (set 2027–mar 2028): Cap. 8 + Cap. 9 (Atlas) ↓ Fase 5 (abr–set 2028): Conclusão → Introdução (revisão final) ↓ Fase 6 (2028–2029): Revisão integral → Defesa prévia → Defesa Meta para qualificação (nov 2027) Projeto de tese atualizado (Fase 0 — concluído) Parte I completa (Caps. 1–3) Parte II completa (Caps. 4–5) Cap. 6 em versão avançada Esboço do Cap. 7 IRR executado (30 itens) MAPA DE RECICLAGEM DOS ARTIGOS Artigo Palavras Capítulos-destino O contrato visual 5.703 Cap. 1 (§1.2, §1.4), Cap. 2 (parcial) Iconocracia Tropical 4.039 Cap. 1 (§1.3), Cap. 2 (§2.1), Cap. 3 (§3.2) Imagens da Nação 10.176 Cap. 2 (§2.2, §2.3), Cap. 7 (§7.1, §7.2) Maria, Marianne e a República 6.179 Cap. 3 (§3.2, §3.4), Cap. 7 (§7.1, §7.4) A Materialidade do Indeterminado 4.863 Cap. 2 (§2.4), Cap. 4 (§4.3), Cap. 7 (§7.6) O Silêncio da Justiça 2.684 Cap. 5 (§5.2), Cap. 7 (§7.4), Cap. 2 (§2.4) Vrouwe Justitia não é uma mulher 5.830 Cap. 2 (§2.2), Cap. 4 (§4.1, §4.3), Cap. 5 (§5.2) MAPA DOS NOTEBOOKS → CAP. 6 Notebook Análise Subsection 01_exploratory.ipynb Descritivas, heatmap, radar, correlações (N=145) §6.1 02_kruskal_wallis.ipynb H-test por indicador, Dunn post-hoc (9/10 sig.) §6.2 03_regression.ipynb OLS (R²=0.28 regime; R²=0.49 regime+medium) §6.3 04_correspondence.ipynb MCA (3 dims = 10.9% inércia) §6.4 Plano gerado com auxílio do framework academic-paper (plan mode) + brainstorming skill. Aprovado pela autora em 2026-04-11. Co-Authored-By: Claude Opus 4.6 noreply@anthropic.com",
+  "excerpt": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo Tese de doutorado : Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX) Programa : PPGD/UFSC — Linha: Historicismo, Conhecimento Crítico e Controle Social Orientador : Prof.",
+  "chunks": [
+    {
+      "id": "plano-redacao::0",
+      "heading": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo",
+      "index": 0,
+      "text": "Tese de doutorado : Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX) Programa : PPGD/UFSC — Linha: Historicismo, Conhecimento Crítico e Controle Social Orientador : Prof. Arno Dal Ri Júnior, PhD Ingresso : 2026/1 · Prazo defesa : março 2030 · Qualificação : até nov 2027 Data deste plano : 2026 04 11",
+      "wordCount": 55
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "STEP 0 — RESEARCH READINESS",
+      "index": 0,
+      "text": "| Recurso | Status | Cobertura | | | | | | Projeto de tese (processo seletivo 2025) | Completo | Hipótese, objetivos, referencial — precisa atualização para qualificação | | Corpus empírico | 145 itens, 88% codificados (endurecimento) | 6 países, 27% da matriz país×regime×suporte preenchida | | Notebooks estatísticos | 4/4 completos e executados | Cap. 6 inteiro coberto (descritivo, Kruskal Wallis, regressão, correspondência) | | Rascunhos de artigos | 7 textos, ~40k palavras | Alimentam Caps. 1–5, 7 diretamente | | Capítulos redigidos | Intro (~5.3k), Cap. 1 (~3.3k), Cap. 2 (~1.2k vault) | 3/11 peças com texto | | Pipeline/infra | Automatizado (7 estágios, dashboards, 4 crons) | Cap. 5 pode ser \"documentado\" | | Referencial teórico | Sólido (Mondzain, Pateman, Goodrich, Warburg, Warner, Agulhon, Benjamin) | Base completa | Veredito : Prontidão alta. Nenhuma lacuna bloqueia a redação.",
+      "wordCount": 143
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Tese central",
+      "index": 0,
+      "text": "A recorrência de alegorias femininas nos repertórios estatais e jurídicos dos séculos XIX–XX constitui um regime iconocrático que materializa visualmente o contrato sexual, oferecendo reconhecimento simbólico ao feminino enquanto mantém a exclusão cívica das mulheres reais.",
+      "wordCount": 36
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Conceitos originais (4) — arquitetura revisada 2026 04 17",
+      "index": 0,
+      "text": "1. Contrato Sexual Visual (Cap. 1) — ponte Pateman↔Goodrich: a dimensão visual do contrato sexual 2. Feminilidade de Estado (Cap. 2.2) — o corpo feminino esvaziado como infraestrutura de afeto público; raízes genealógicas: Legendre (juiz totêmico) + Carson (hystéra) 3. Contrato Racial Visual (Cap. 3) — a branquitude constitutiva da alegoria \"universal\" (dimensão pós colonial) 4. Purificação Clássica (Cap. 5.2) — operação formal de extração do feminino histórico para fixá lo no eterno alegórico. Matriz primária jurídica (Kantorowicz/Legendre/Hespanha); extensão ferramental (Latour 1991/Haraway 1985/Descola). Operacionalizada empiricamente em endurecimento (10 indicadores ordinais). Ver 2026 04 17 ultraplan qualificacao Decisão 2026 04 17 (Council A+): A palavra \"ciberfeminismo\" não aparece no manuscrito. Tradição reservada para paper derivado pós defesa.",
+      "wordCount": 116
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Pergunta central",
+      "index": 0,
+      "text": "Como o regime iconocrático operacionaliza a alegoria feminina como extensão do contrato sexual, e como essa operação varia entre regimes (fundacional, normativo, militar) e contextos nacionais?",
+      "wordCount": 26
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Mudança de perspectiva esperada no leitor",
+      "index": 0,
+      "text": "O Direito não é apenas texto — é imagem. E a imagem do Direito tem rosto de mulher não por acaso, mas como tecnologia de soberania que perpetua o contrato sexual em forma visual.",
+      "wordCount": 34
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Estrutura geral",
+      "index": 0,
+      "text": "| Parte | Capítulo | Argumento central | Palavras alvo | | | | | | | — | Introdução | Paradoxo hipervisibilidade feminina vs. exclusão cívica | 10.000 | | I — Moldura Teórica | Cap. 1 — O Contrato Sexual e a Imagem | Pateman não viu a dimensão visual; o Contrato Sexual Visual preenche essa lacuna | 12.000 | | I | Cap. 2 — Iconocracia | O Estado administra o corpo feminino como recurso icônico (Mondzain, Feminilidade de Estado, 3 regimes, Pathosformel) | 15.000 | | I | Cap. 3 — A Colonialidade do Ver | A \"universalidade\" da alegoria clássica é operação colonial; o contrato racial visual instala se no Brasil | 12.000 | | II — Método e Corpus | Cap. 4 — Desenho Metodológico | Iconometria jurídica (QUAN) e iconologia (QUAL) são complementares; a montagem warburguiana sintetiza | 10.000 | | II | Cap. 5 — O Corpus | 145+ itens, 10 indicadores ordinais, IconoCode, infraestrutura auditável = contribuição metodológica original | 10.000 | | III — Resultados | Cap. 6 — Análise Quantitativa | endurecimento difere entre regimes; regime+suporte predizem purificação; famílias alegóricas transatlânticas | 12.000 | | III | Cap. 7 — Análise Qualitativa | Casos paradigmáticos revelam agência, contestação e sobrevivência das fórmulas | 18.000 | | IV — Atlas e Síntese | Cap. 8 — Atlas: Princípios | O Atlas é método de demonstração, não ilustração | 8.000 | | IV | Cap. 9 — Os 8 Painéis | Cada painel é argumento visual (Gênese, Justitia, Domesticação, endurecimento, Pedra, Balança, Branquitude, Fissuras) | 15.000 | | — | Conclusão | Contrato Sexual Visual como chave de leitura; limites; agenda futura | 6.000 | | | TOTAL | | ~128.000 |",
+      "wordCount": 291
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "INTRODUÇÃO",
+      "index": 0,
+      "text": "Função : Abertura com imagem caso, formulação do problema, hipótese, justificativa, mapa de leitura Seções : I.1 Rosto feminino do Estado · I.2 Perguntas e hipótese · I.3 Justificativa · I.4 Delimitação · I.5 Mapa de leitura Material existente : tese/manuscrito/Introducao rev.md (5.327 palavras, 2 versões) A fazer : Incorporar os 3 conceitos originais, atualizar dados do corpus Dependências : Nenhuma (revisada por último) Trilho : Transversal Risco : Baixo",
+      "wordCount": 70
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia",
+      "index": 0,
+      "text": "Argumento : O contrato social pressupõe um contrato sexual (Pateman), mas Pateman não viu a dimensão visual — a tese preenche essa lacuna com o Contrato Sexual Visual Seções : 1.1 Contrato sexual como fundação silenciada · 1.2 O ponto cego visual de Pateman · 1.3 Visiocracia de Goodrich · 1.4 Proposição: o Contrato Sexual Visual Material existente : Capitulo1 rev.md (3.338 palavras) + \"O contrato visual\" (5.703) + \"Iconocracia Tropical\" (parcial) A fazer : Expandir §1.2 (lacuna de Pateman) e §1.4 (conceito original) Dependências : Nenhuma Trilho : A (teórico) Risco : Baixo — argumento maduro, material abundante Stress test : \"Pateman não precisa de extensão visual\" → Resposta: selos, moedas e monumentos são o contrato sexual em ação",
+      "wordCount": 120
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 2 — Iconocracia: a Economia Política da Imagem Soberana",
+      "index": 0,
+      "text": "Argumento : O Estado administra o corpo feminino como recurso icônico — Feminilidade de Estado é o mecanismo, os regimes iconocráticos são as fases, o Pathosformel é a engrenagem trans histórica Seções : 2.1 Mondzain e economia do ícone · 2.2 Feminilidade de Estado · 2.3 Regimes iconocráticos (F/N/M) · 2.4 Pathosformel jurídico (Warburg + Agamben) Material existente : capitulo 2.md vault (1.220 palavras, rascunho forte) + \"Imagens da Nação\" (10.176) + \"Vrouwe Justitia\" (5.830) + \"O contrato visual\" (parcial) A fazer : Expandir §2.3 (regimes com exemplos do corpus) e §2.4 (Pathosformel) Dependências : Cap. 1 (Contrato Sexual Visual é premissa) Trilho : A (teórico) Risco : Médio — capítulo mais denso; risco de sobrecarregar conceitos Stress test : 4 \"histórias\" (Mondzain, Feminilidade, regimes, Warburg) — o fio é a \"economia icônica\" como máquina única",
+      "wordCount": 136
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica",
+      "index": 0,
+      "text": "Argumento : A \"universalidade\" da alegoria clássica é operação colonial — o corpo branco neoclássico viaja com o projeto imperial e se instala no Brasil como contrato racial visual Seções : 3.1 Iconografia como tecnologia colonial · 3.2 Contrato racial visual (Brasil) · 3.3 Paternalismo jurídico visual (Bélgica/Huygebaert) · 3.4 Contra alegorias e rupturas Material existente : \"Iconocracia Tropical\" (4.039) + \"Maria, Marianne e a República\" (6.179) + SCOUT campaigns BR (SCOUT 418 a 424, ZW 09) A fazer : Escrever do zero, integrando os artigos. Ancorar cada seção num dispositivo jurídico concreto Dependências : Cap. 2 (regimes iconocráticos é pressuposto) Trilho : A (teórico) — CAMINHO CRÍTICO Risco : Alto — mais original e menos maduro; manter voz jurídico penal (não antropológica) Stress test : Não \"descobrir\" a colonialidade — a contribuição é a dimensão visual do contrato racial no Direito",
+      "wordCount": 142
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 4 — Desenho Metodológico: Métodos Mistos Sequenciais",
+      "index": 0,
+      "text": "Argumento : A iconometria jurídica (QUAN) e a iconologia (QUAL) são complementares; os números revelam padrões, os casos aprofundam, o Atlas sintetiza Seções : 4.1 Epistemologia (crítica, histórico comparada, decolonial) · 4.2 Desenho QUAN→QUAL · 4.3 Panofsky adaptado (3 níveis + IconoCode) · 4.4 Montagem warburguiana como síntese Material existente : Capitulo2 metodologia.md (2.902 palavras) + \"A Materialidade\" (epistemologia) + \"Vrouwe Justitia\" (Panofsky adaptado) + projeto original §8 A fazer : Expandir a partir do rascunho existente; descrever decisões já tomadas Dependências : Caps. 1–3 (teoria informa epistemologia) Trilho : B (empírico técnico) Risco : Baixo — descreve o que já existe",
+      "wordCount": 102
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 5 — O Corpus: Construção, Codificação e Infraestrutura",
+      "index": 0,
+      "text": "Argumento : O corpus de 145+ itens, estratificado e codificado com 10 indicadores ordinais, auditável via GitHub, é contribuição metodológica original Seções : 5.1 Amostragem estratificada · 5.2 Protocolo de 10 indicadores · 5.3 IconoCode + ICONCLASS · 5.4 Infraestrutura digital (GitHub, Drive, Obsidian) Material existente : Corpus inteiro, pipeline, schemas, dashboards, notebooks. \"O Silêncio da Justiça\" (indicadores). CODEBOOK PROMPTS.md A fazer : Redigir documentação como prosa acadêmica. Atualizar §5.4 (Notion → Obsidian) Dependências : Cap. 4 (método justifica escolhas) Trilho : B (empírico técnico) Risco : Baixo — documentação do que existe. Manter voz acadêmica, não técnica",
+      "wordCount": 98
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 6 — Análise Quantitativa: Padrões Iconométricos",
+      "index": 0,
+      "text": "Argumento : endurecimento difere significativamente entre regimes; regime+suporte predizem purificação; análise de correspondência revela famílias alegóricas transatlânticas Seções : 6.1 Panorama descritivo · 6.2 Kruskal Wallis · 6.3 Regressão ordinal · 6.4 Correspondência múltipla · 6.5 Limites da quantificação Material existente : 4 notebooks completos (01 exploratory → 02 kruskal wallis → 03 regression → 04 correspondence) + 10 figuras + CSV 145 itens Dados chave : Kruskal Wallis 9/10 significativos; Regressão R²=0.49 (regime+medium); MCA 3 dims = 10.9% inércia; endurecimento médio 1.44 A fazer : Converter resultados em prosa acadêmica; conectar estatística ↔ teoria dos regimes Dependências : Cap. 5 (corpus descrito) + notebooks (FEITO) Trilho : B (empírico técnico) Risco : Médio — narrativa deve ser argumentativa, não apenas reportar p values",
+      "wordCount": 124
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+      "index": 0,
+      "text": "Argumento : Casos paradigmáticos e desviantes revelam agência, contestação e sobrevivência das fórmulas — o que os números não dizem Seções : 7.1 Marianne (barricada→selo) · 7.2 Britannia e Thatcher · 7.3 Columbia e Justice no Capitólio · 7.4 Ceschiatti e República brasileira · 7.5 Palais de Justice Bruxelas · 7.6 Balança como arma geopolítica Material existente : \"Imagens da Nação\" (10.176) + \"Maria, Marianne\" (6.179) + \"O Silêncio da Justiça\" (2.684) + notas vault por item A fazer : Reescrever artigos como estudos de caso integrados; cada caso deve demonstrar algo sobre os regimes Dependências : Cap. 6 (padrões selecionam os casos) Trilho : B (empírico técnico) Risco : Médio alto — capítulo mais longo (18k); risco de descritivo vs. analítico Stress test : Para cada caso, qual é o \"agora de reconhecibilidade\" (Benjamin) que justifica inclusão?",
+      "wordCount": 138
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 8 — O Atlas Iconocrático: Princípios e Arquitetura",
+      "index": 0,
+      "text": "Argumento : O Atlas não é ilustração — é método de demonstração. A montagem warburguiana revela relações que nem texto nem estatística mostram Seções : 8.1 Do Mnemosyne ao Atlas Iconocrático · 8.2 Critérios de composição · 8.3 Zwischenraum como princípio Material existente : Sumário detalhado §8.1–8.3 + DASHBOARD CORPUS.html (protótipo visual) A fazer : Escrever do zero; articular Warburg com rigor Dependências : Caps. 6–7 (resultados informam seleção dos painéis) Trilho : Convergência (A+B) Risco : Médio — conceitual, exige articulação rigorosa",
+      "wordCount": 83
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CAPÍTULO 9 — Os 8 Painéis do Atlas Iconocrático",
+      "index": 0,
+      "text": "Argumento : Cada painel é argumento visual — Gênese, Justitia, Domesticação, endurecimento, Pedra e Bronze, Balança e Império, Branquitude, Fissuras Seções : 9.1–9.8 (um por painel: título, epígrafe, seleção de imagens, texto interpretativo) Material existente : Sumário dos 8 painéis + corpus com imagens + Zwischenräume (ZW 01 a ZW 09) A fazer : Montar painéis + redigir textos interpretativos (~1.500–1.800 por painel) Dependências : Cap. 8 (princípios) + Caps. 6–7 (resultados) + imagens em alta resolução Trilho : Convergência (A+B) — último a ser escrito Risco : Alto — depende de imagens (SSD/Drive), direitos autorais, qualidade de reprodução",
+      "wordCount": 99
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "CONCLUSÃO",
+      "index": 0,
+      "text": "Argumento : O Contrato Sexual Visual é chave de leitura válida para a cultura jurídica; o Atlas demonstra o que o texto sozinho não consegue Seções : C.1 Síntese · C.2 Rendimento do CSV · C.3 Implicações para teoria jurídica · C.4 Limites e atlas por fazer Material existente : Nenhum (depende de tudo) Dependências : Caps. 1–9 Trilho : Transversal (penúltima a ser escrita)",
+      "wordCount": 65
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Pontos fracos identificados",
+      "index": 0,
+      "text": "1. Cap. 3 (Colonialidade) — Argumento mais original mas menos maduro. Risco de perder a voz jurídico penal. Mitigação : ancorar cada seção num dispositivo jurídico concreto (decreto, código, constituição) 2. Transição Cap. 6 → Cap. 7 (QUAN→QUAL) — O critério de seleção dos casos deve ser explícito. Mitigação : usar §6.5 \"Limites da quantificação\" como ponte 3. Cap. 9 (Painéis) — Depende de imagens de alta resolução e direitos. Mitigação : IIIF manifests, CC licenses, fair use acadêmico, SSD como backup 4. Corpus 145 vs meta 300 — Projeto prometia ~300; hoje são 145. Mitigação : justificar na qualificação com saturação teórica + representatividade 5. Confiabilidade inter codificadores — Plano de IRR (Krippendorff alpha) existe mas não foi executado. Mitigação : executar com 30 itens amostrais antes da qualificação 6. Terminologia : Projeto original usa \"Kappa de Cohen\" → corrigir para \"Alpha de Krippendorff (ordinal)\" em todos os documentos",
+      "wordCount": 150
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Trilho A (teórico) e Trilho B (empírico técnico) em paralelo",
+      "index": 0,
+      "text": "Fase 0 (abr–mai 2026): ATUALIZAR O PROJETO DE TESE (documento fundacional) ↓ TRILHO A (teórico) TRILHO B (empírico) ────────────────── ─────────────────── Fase 1 (mai–ago 2026): Cap. 2 (finalizar) Cap. 4–5 (documentar) ↓ ↓ Fase 2 (set 2026–fev 2027): Cap. 1 (expandir) Cap. 6 (narrar notebooks) ↓ ↓ Fase 3 (mar–ago 2027): Cap. 3 (escrever) Cap. 7 (estudos de caso) ↓ ↓ ──────── CONVERGÊNCIA ──────── Fase 4 (set 2027–mar 2028): Cap. 8 + Cap. 9 (Atlas) ↓ Fase 5 (abr–set 2028): Conclusão → Introdução (revisão final) ↓ Fase 6 (2028–2029): Revisão integral → Defesa prévia → Defesa",
+      "wordCount": 95
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "Meta para qualificação (nov 2027)",
+      "index": 0,
+      "text": "Projeto de tese atualizado (Fase 0 — concluído) Parte I completa (Caps. 1–3) Parte II completa (Caps. 4–5) Cap. 6 em versão avançada Esboço do Cap. 7 IRR executado (30 itens)",
+      "wordCount": 31
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "MAPA DE RECICLAGEM DOS ARTIGOS",
+      "index": 0,
+      "text": "| Artigo | Palavras | Capítulos destino | | | | | | O contrato visual | 5.703 | Cap. 1 (§1.2, §1.4), Cap. 2 (parcial) | | Iconocracia Tropical | 4.039 | Cap. 1 (§1.3), Cap. 2 (§2.1), Cap. 3 (§3.2) | | Imagens da Nação | 10.176 | Cap. 2 (§2.2, §2.3), Cap. 7 (§7.1, §7.2) | | Maria, Marianne e a República | 6.179 | Cap. 3 (§3.2, §3.4), Cap. 7 (§7.1, §7.4) | | A Materialidade do Indeterminado | 4.863 | Cap. 2 (§2.4), Cap. 4 (§4.3), Cap. 7 (§7.6) | | O Silêncio da Justiça | 2.684 | Cap. 5 (§5.2), Cap. 7 (§7.4), Cap. 2 (§2.4) | | Vrouwe Justitia não é uma mulher | 5.830 | Cap. 2 (§2.2), Cap. 4 (§4.1, §4.3), Cap. 5 (§5.2) |",
+      "wordCount": 134
+    },
+    {
+      "id": "plano-redacao::0",
+      "heading": "MAPA DOS NOTEBOOKS → CAP. 6",
+      "index": 0,
+      "text": "| Notebook | Análise | Subsection | | | | | | 01 exploratory.ipynb | Descritivas, heatmap, radar, correlações (N=145) | §6.1 | | 02 kruskal wallis.ipynb | H test por indicador, Dunn post hoc (9/10 sig.) | §6.2 | | 03 regression.ipynb | OLS (R²=0.28 regime; R²=0.49 regime+medium) | §6.3 | | 04 correspondence.ipynb | MCA (3 dims = 10.9% inércia) | §6.4 | Plano gerado com auxílio do framework academic paper (plan mode) + brainstorming skill. Aprovado pela autora em 2026 04 11. Co Authored By: Claude Opus 4.6 <noreply@anthropic.com",
+      "wordCount": 92
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "pipeline-artigos-2026",
+      "title": "Pipeline de Artigos — Abril a Junho 2026",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    }
+  ]
+}

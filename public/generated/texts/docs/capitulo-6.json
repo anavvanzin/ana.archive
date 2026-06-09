@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "id": "capitulo-6",
+    "slug": "capitulo-6",
+    "kind": "chapter",
+    "title": "Análise Quantitativa: Padrões Iconométricos",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "rascunho",
+    "summary": "Organiza os padroes iconometricos do corpus e transforma series, decadas e scores em argumento historico.",
+    "featured": false,
+    "tags": [
+      "iconometria",
+      "series",
+      "endurecimento"
+    ],
+    "sourcePath": "capitulo-6.md",
+    "updatedAt": "2026-04-15",
+    "excerpt": "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos Este capítulo tem como objetivo apresentar os resultados da aplicação do protocolo IconoCode ao corpus da pesquisa, traduzindo as categorias iconográficas desenvolvidas nos capítulos anteriores em variáveis mensuráveis.",
+    "wordCount": 1208,
+    "readingMinutes": 5,
+    "relations": {
+      "panels": [
+        3,
+        4,
+        7
+      ],
+      "regimes": [
+        "FUNDACIONAL",
+        "NORMATIVO",
+        "MILITAR"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "UK",
+        "DE"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-5",
+        "capitulo-7",
+        "silence-index-article"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "capitulo-6-analise-quantitativa-padroes-iconometricos",
+      "level": 1,
+      "text": "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos"
+    },
+    {
+      "id": "6-1-panorama-descritivo-do-corpus-e-do-grau-de-purificacao",
+      "level": 2,
+      "text": "6.1 — Panorama descritivo do corpus e do grau de purificação"
+    },
+    {
+      "id": "6-2-regimes-iconocraticos-e-morfologia-corporal-analise-de-variancia-kruskal-wallis",
+      "level": 2,
+      "text": "6.2 — Regimes iconocráticos e morfologia corporal: Análise de variância (Kruskal-Wallis)"
+    },
+    {
+      "id": "6-3-preditores-do-endurecimento-regressao-e-o-papel-do-suporte-material",
+      "level": 2,
+      "text": "6.3 — Preditores do endurecimento: Regressão e o papel do suporte material"
+    },
+    {
+      "id": "6-4-circulacao-transatlantica-e-o-espaco-das-correspondencias",
+      "level": 2,
+      "text": "6.4 — Circulação transatlântica e o espaço das correspondências"
+    },
+    {
+      "id": "6-5-limites-da-quantificacao-o-que-os-numeros-nao-dizem",
+      "level": 2,
+      "text": "6.5 — Limites da quantificação: o que os números não dizem"
+    }
+  ],
+  "html": "<h1 id=\"capitulo-6-analise-quantitativa-padroes-iconometricos\" tabindex=\"-1\">Capítulo 6 — Análise Quantitativa: Padrões Iconométricos</h1>\n<p>Este capítulo tem como objetivo apresentar os resultados da aplicação do protocolo <em>IconoCode</em> ao corpus da pesquisa, traduzindo as categorias iconográficas desenvolvidas nos capítulos anteriores em variáveis mensuráveis. Longe de pretender uma exatidão matemática sobre objetos visuais historicamente contingentes, a iconometria aqui proposta funciona como uma ferramenta heurística: ela permite visualizar padrões de longa duração e continuidades transatlânticas que escapariam à análise qualitativa de imagens isoladas.</p>\n<h2 id=\"6-1-panorama-descritivo-do-corpus-e-do-grau-de-purificacao\" tabindex=\"-1\">6.1 — Panorama descritivo do corpus e do grau de purificação</h2>\n<p>O corpus analisado é composto por 145 artefatos visuais codificados integralmente, englobando suportes que transitam desde a grande estatuária oficial até a numismática e o meio impresso. O recorte geográfico reflete o circuito hegemônico de produção da cultura jurídica ocidental moderna, com predominância da França (42 itens) e dos Estados Unidos (20 itens), seguidos por Alemanha (18), Brasil (12), Reino Unido (10) e Itália (8).</p>\n<p>A métrica central desta análise é o <em>score</em> composto de endurecimento (variando teoricamente de 0 a 3), que agrega os dez indicadores ordinais de purificação corporal. No conjunto global do corpus, a média de endurecimento situa-se em 1.44 (com dispersão de 0.10 a 3.10). Contudo, esse valor médio oculta variações cruciais quando os artefatos são agrupados por regime iconocrático.</p>\n<p>O corpus distribui-se de maneira desigual entre os quatro regimes identificados: o regime <em>fundacional</em> é o mais populoso (71 itens), refletindo a proliferação de imagens no calor das rupturas constitucionais ou revolucionárias; segue-se o regime <em>normativo</em> (40 itens), característico da consolidação e rotinização do poder estatal; o regime <em>militar</em> ou imperial (27 itens); e, marginalmente, as <em>contra-alegorias</em> (7 itens), que funcionam como o reverso subversivo da iconografia oficial.</p>\n<p>A análise das correlações internas ($\\rho$ de Spearman) entre os dez indicadores revela que o processo de &quot;purificação&quot; estatal não opera de forma isolada sobre partes do corpo, mas como um &quot;pacote&quot; integrado de disciplinamento. As correlações mais fortes ocorrem entre a <em>rigidez postural</em> e a <em>uniformização facial</em> ($\\rho = 0.750$), bem como entre a <em>dessexualização</em> e a <em>uniformização facial</em> ($\\rho = 0.738$). Isso demonstra que a captura do corpo feminino pela linguagem do Estado exige, simultaneamente, o congelamento da espinha dorsal e o apagamento das particularidades do rosto e do sexo. A carne que se faz lei perde, antes de tudo, sua mobilidade e seu desejo.</p>\n<h2 id=\"6-2-regimes-iconocraticos-e-morfologia-corporal-analise-de-variancia-kruskal-wallis\" tabindex=\"-1\">6.2 — Regimes iconocráticos e morfologia corporal: Análise de variância (Kruskal-Wallis)</h2>\n<p>Para testar estatisticamente a hipótese de que diferentes momentos da cultura jurídica produzem diferentes morfologias corporais, aplicou-se o teste não-paramétrico de Kruskal-Wallis. Os resultados são contundentes: para 9 dos 10 indicadores de purificação, a hipótese nula de igualdade entre as distribuições foi rejeitada com altíssima significância estatística ($p &lt; 0.05$). A única exceção foi o indicador de <em>enquadramento arquitetônico</em> ($H = 4.48, p = 0.106$), sugerindo que o uso de nichos, pedestais ou molduras não discrimina adequadamente o regime político, consistindo em uma técnica transversal da gramática arquitetônica oficial.</p>\n<p>Os testes <em>post-hoc</em> de Dunn (com correção de Bonferroni) revelaram o exato ponto de fratura na iconocracia. Há uma cisão clara: os regimes <em>militar</em> e <em>normativo</em> operam em um patamar de endurecimento corporal severamente superior ao do regime <em>fundacional</em>.</p>\n<p>No momento fundacional da lei (como as imagens da primeira República francesa ou os esboços da República brasileira), o corpo alegórico retém traços de fluidez, movimento e corporalidade — o caos originário ainda pulsa na imagem. No entanto, quando a ordem jurídica se consolida (regime normativo, média de endurecimento = 1.82) ou se impõe pela força armada (regime militar, média = 1.80), o corpo sofre uma mineralização. Os testes confirmam que a diferença entre o regime normativo e o fundacional é estatisticamente significativa para indicadores vitais como a dessexualização ($p = 0.0004$) e o apagamento narrativo ($p = 0.0003$). A lei estabilizada exige, visualmente, um corpo inerte.</p>\n<h2 id=\"6-3-preditores-do-endurecimento-regressao-e-o-papel-do-suporte-material\" tabindex=\"-1\">6.3 — Preditores do endurecimento: Regressão e o papel do suporte material</h2>\n<p>A fim de isolar o efeito do regime iconocrático em relação a outros fatores, construiu-se um modelo de regressão (Ordinary Least Squares - OLS) tendo o <em>score</em> composto de endurecimento como variável dependente ($R^2$ ajustado = 0.451).</p>\n<p>O modelo confirmou as intuições visuais: a materialidade do suporte exerce um poder ditatorial sobre a forma do corpo jurídico. A mídia da numismática (moedas e medalhas) atua como um fortíssimo preditor do endurecimento corporal (coeficiente $\\beta = 0.797, p &lt; 0.001$). A moeda não apenas miniaturiza a alegoria; sua ontologia circulante e metálica exige um grau extremo de dessexualização e heraldicização para garantir a legitimação serial do valor do Estado. Em contrapartida, as mídias da pintura e do desenho predizem um <em>relaxamento</em> dos indicadores de purificação ($\\beta = -0.529, p &lt; 0.01$). O óleo sobre tela abriga a carne; a numismática exige o brasão.</p>\n<p>Ainda controlando pelo suporte material, a regressão demonstra que o tipo de regime permanece como um preditor altamente significativo. Em comparação com as contra-alegorias (usadas como <em>baseline</em>), a passagem para o regime normativo impulsiona drasticamente o congelamento do corpo ($\\beta = 0.818, p &lt; 0.001$).</p>\n<p>Quando se analisa qual indicador possui maior peso preditivo para o <em>score</em> composto geral, a <em>uniformização facial</em> ($\\rho = 0.855$) e a <em>rigidez postural</em> ($\\rho = 0.820$) emergem como os vetores primários. O Estado moderno, ao converter corpos femininos em avatares da Justiça e da República, realiza sua operação ideológica mais violenta não apenas ao cobrir a figura, mas ao petrificar seu rosto em uma simetria inexpressiva e alinhar sua coluna a um eixo estritamente ortogonal.</p>\n<h2 id=\"6-4-circulacao-transatlantica-e-o-espaco-das-correspondencias\" tabindex=\"-1\">6.4 — Circulação transatlântica e o espaço das correspondências</h2>\n<p>A Análise de Correspondência Múltipla (MCA) permitiu mapear as distâncias multivariadas entre os itens do corpus, integrando período histórico, país, suporte, regime e nível de endurecimento. A inércia explicada pelas primeiras dimensões, embora limitada matematicamente (típico de MCA com variáveis densas), desenha uma topologia clara do imaginário jurídico transatlântico.</p>\n<p>No espaço Euclidiano projetado pelo algoritmo, itens periféricos ou de expansão ultramarina muitas vezes adotam um grau superlativo de endurecimento para compensar sua posição subordinada ou justificar a dominação. Entre os artefatos com maior distância da origem no mapa de correspondências, encontra-se a alegoria colonial belga (BE-CONGO-1912), perfeitamente alinhada ao quadrante militar de alto endurecimento, assim como a <em>Britannia</em> da expansão imperial comercial britânica do final do século XIX (UK-TRADE-1895). Ao mesmo tempo, no extremo oposto do gráfico, agrupam-se as caricaturas e contra-alegorias francesas (como FR-031 e FR-032), que subvertem a gramática visual desincorporando a alegoria de seu pedestal estatal ou devolvendo-lhe as paixões narrativas.</p>\n<h2 id=\"6-5-limites-da-quantificacao-o-que-os-numeros-nao-dizem\" tabindex=\"-1\">6.5 — Limites da quantificação: o que os números não dizem</h2>\n<p>A iconometria, embora desvele padrões morfológicos ocultos sob a poeira dos arquivos, esbarra em um limite epistemológico essencial. O número captura a rigidez postural, mas não captura a raça; ele quantifica o enquadramento arquitetônico, mas não a branquitude como pré-requisito da universalidade. A estatística revela que o Estado dessexualiza a alegoria para torná-la lei, mas a operação excludente que converte <em>apenas</em> corpos caucasianos e classicizados em metáforas válidas da jurisdição opera muitas vezes abaixo do radar da abstração quantitativa.</p>\n<p>Para essa dimensão do contrato visual, a contagem deve necessariamente ceder espaço à crítica teórica: é a <em>colonialidade do ver</em> (objeto do Capítulo 3) que ilumina por que o endurecimento afeta de maneira diferencial os corpos que podem — ou não — ascender ao Panteão normativo do Estado moderno.</p>\n",
+  "plainText": "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos Este capítulo tem como objetivo apresentar os resultados da aplicação do protocolo IconoCode ao corpus da pesquisa, traduzindo as categorias iconográficas desenvolvidas nos capítulos anteriores em variáveis mensuráveis. Longe de pretender uma exatidão matemática sobre objetos visuais historicamente contingentes, a iconometria aqui proposta funciona como uma ferramenta heurística: ela permite visualizar padrões de longa duração e continuidades transatlânticas que escapariam à análise qualitativa de imagens isoladas. 6.1 — Panorama descritivo do corpus e do grau de purificação O corpus analisado é composto por 145 artefatos visuais codificados integralmente, englobando suportes que transitam desde a grande estatuária oficial até a numismática e o meio impresso. O recorte geográfico reflete o circuito hegemônico de produção da cultura jurídica ocidental moderna, com predominância da França (42 itens) e dos Estados Unidos (20 itens), seguidos por Alemanha (18), Brasil (12), Reino Unido (10) e Itália (8). A métrica central desta análise é o score composto de endurecimento (variando teoricamente de 0 a 3), que agrega os dez indicadores ordinais de purificação corporal. No conjunto global do corpus, a média de endurecimento situa-se em 1.44 (com dispersão de 0.10 a 3.10). Contudo, esse valor médio oculta variações cruciais quando os artefatos são agrupados por regime iconocrático. O corpus distribui-se de maneira desigual entre os quatro regimes identificados: o regime fundacional é o mais populoso (71 itens), refletindo a proliferação de imagens no calor das rupturas constitucionais ou revolucionárias; segue-se o regime normativo (40 itens), característico da consolidação e rotinização do poder estatal; o regime militar ou imperial (27 itens); e, marginalmente, as contra-alegorias (7 itens), que funcionam como o reverso subversivo da iconografia oficial. A análise das correlações internas ($\\rho$ de Spearman) entre os dez indicadores revela que o processo de \"purificação\" estatal não opera de forma isolada sobre partes do corpo, mas como um \"pacote\" integrado de disciplinamento. As correlações mais fortes ocorrem entre a rigidez postural e a uniformização facial ($\\rho = 0.750$), bem como entre a dessexualização e a uniformização facial ($\\rho = 0.738$). Isso demonstra que a captura do corpo feminino pela linguagem do Estado exige, simultaneamente, o congelamento da espinha dorsal e o apagamento das particularidades do rosto e do sexo. A carne que se faz lei perde, antes de tudo, sua mobilidade e seu desejo. 6.2 — Regimes iconocráticos e morfologia corporal: Análise de variância (Kruskal-Wallis) Para testar estatisticamente a hipótese de que diferentes momentos da cultura jurídica produzem diferentes morfologias corporais, aplicou-se o teste não-paramétrico de Kruskal-Wallis. Os resultados são contundentes: para 9 dos 10 indicadores de purificação, a hipótese nula de igualdade entre as distribuições foi rejeitada com altíssima significância estatística ($p < 0.05$). A única exceção foi o indicador de enquadramento arquitetônico ($H = 4.48, p = 0.106$), sugerindo que o uso de nichos, pedestais ou molduras não discrimina adequadamente o regime político, consistindo em uma técnica transversal da gramática arquitetônica oficial. Os testes post-hoc de Dunn (com correção de Bonferroni) revelaram o exato ponto de fratura na iconocracia. Há uma cisão clara: os regimes militar e normativo operam em um patamar de endurecimento corporal severamente superior ao do regime fundacional . No momento fundacional da lei (como as imagens da primeira República francesa ou os esboços da República brasileira), o corpo alegórico retém traços de fluidez, movimento e corporalidade — o caos originário ainda pulsa na imagem. No entanto, quando a ordem jurídica se consolida (regime normativo, média de endurecimento = 1.82) ou se impõe pela força armada (regime militar, média = 1.80), o corpo sofre uma mineralização. Os testes confirmam que a diferença entre o regime normativo e o fundacional é estatisticamente significativa para indicadores vitais como a dessexualização ($p = 0.0004$) e o apagamento narrativo ($p = 0.0003$). A lei estabilizada exige, visualmente, um corpo inerte. 6.3 — Preditores do endurecimento: Regressão e o papel do suporte material A fim de isolar o efeito do regime iconocrático em relação a outros fatores, construiu-se um modelo de regressão (Ordinary Least Squares - OLS) tendo o score composto de endurecimento como variável dependente ($R^2$ ajustado = 0.451). O modelo confirmou as intuições visuais: a materialidade do suporte exerce um poder ditatorial sobre a forma do corpo jurídico. A mídia da numismática (moedas e medalhas) atua como um fortíssimo preditor do endurecimento corporal (coeficiente $\\beta = 0.797, p < 0.001$). A moeda não apenas miniaturiza a alegoria; sua ontologia circulante e metálica exige um grau extremo de dessexualização e heraldicização para garantir a legitimação serial do valor do Estado. Em contrapartida, as mídias da pintura e do desenho predizem um relaxamento dos indicadores de purificação ($\\beta = -0.529, p < 0.01$). O óleo sobre tela abriga a carne; a numismática exige o brasão. Ainda controlando pelo suporte material, a regressão demonstra que o tipo de regime permanece como um preditor altamente significativo. Em comparação com as contra-alegorias (usadas como baseline ), a passagem para o regime normativo impulsiona drasticamente o congelamento do corpo ($\\beta = 0.818, p < 0.001$). Quando se analisa qual indicador possui maior peso preditivo para o score composto geral, a uniformização facial ($\\rho = 0.855$) e a rigidez postural ($\\rho = 0.820$) emergem como os vetores primários. O Estado moderno, ao converter corpos femininos em avatares da Justiça e da República, realiza sua operação ideológica mais violenta não apenas ao cobrir a figura, mas ao petrificar seu rosto em uma simetria inexpressiva e alinhar sua coluna a um eixo estritamente ortogonal. 6.4 — Circulação transatlântica e o espaço das correspondências A Análise de Correspondência Múltipla (MCA) permitiu mapear as distâncias multivariadas entre os itens do corpus, integrando período histórico, país, suporte, regime e nível de endurecimento. A inércia explicada pelas primeiras dimensões, embora limitada matematicamente (típico de MCA com variáveis densas), desenha uma topologia clara do imaginário jurídico transatlântico. No espaço Euclidiano projetado pelo algoritmo, itens periféricos ou de expansão ultramarina muitas vezes adotam um grau superlativo de endurecimento para compensar sua posição subordinada ou justificar a dominação. Entre os artefatos com maior distância da origem no mapa de correspondências, encontra-se a alegoria colonial belga (BE-CONGO-1912), perfeitamente alinhada ao quadrante militar de alto endurecimento, assim como a Britannia da expansão imperial comercial britânica do final do século XIX (UK-TRADE-1895). Ao mesmo tempo, no extremo oposto do gráfico, agrupam-se as caricaturas e contra-alegorias francesas (como FR-031 e FR-032), que subvertem a gramática visual desincorporando a alegoria de seu pedestal estatal ou devolvendo-lhe as paixões narrativas. 6.5 — Limites da quantificação: o que os números não dizem A iconometria, embora desvele padrões morfológicos ocultos sob a poeira dos arquivos, esbarra em um limite epistemológico essencial. O número captura a rigidez postural, mas não captura a raça; ele quantifica o enquadramento arquitetônico, mas não a branquitude como pré-requisito da universalidade. A estatística revela que o Estado dessexualiza a alegoria para torná-la lei, mas a operação excludente que converte apenas corpos caucasianos e classicizados em metáforas válidas da jurisdição opera muitas vezes abaixo do radar da abstração quantitativa. Para essa dimensão do contrato visual, a contagem deve necessariamente ceder espaço à crítica teórica: é a colonialidade do ver (objeto do Capítulo 3) que ilumina por que o endurecimento afeta de maneira diferencial os corpos que podem — ou não — ascender ao Panteão normativo do Estado moderno.",
+  "excerpt": "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos Este capítulo tem como objetivo apresentar os resultados da aplicação do protocolo IconoCode ao corpus da pesquisa, traduzindo as categorias iconográficas desenvolvidas nos capítulos anteriores em variáveis mensuráveis.",
+  "chunks": [
+    {
+      "id": "capitulo-6::0",
+      "heading": "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos",
+      "index": 0,
+      "text": "Este capítulo tem como objetivo apresentar os resultados da aplicação do protocolo IconoCode ao corpus da pesquisa, traduzindo as categorias iconográficas desenvolvidas nos capítulos anteriores em variáveis mensuráveis. Longe de pretender uma exatidão matemática sobre objetos visuais historicamente contingentes, a iconometria aqui proposta funciona como uma ferramenta heurística: ela permite visualizar padrões de longa duração e continuidades transatlânticas que escapariam à análise qualitativa de imagens isoladas.",
+      "wordCount": 66
+    },
+    {
+      "id": "capitulo-6::0",
+      "heading": "6.1 — Panorama descritivo do corpus e do grau de purificação",
+      "index": 0,
+      "text": "O corpus analisado é composto por 145 artefatos visuais codificados integralmente, englobando suportes que transitam desde a grande estatuária oficial até a numismática e o meio impresso. O recorte geográfico reflete o circuito hegemônico de produção da cultura jurídica ocidental moderna, com predominância da França (42 itens) e dos Estados Unidos (20 itens), seguidos por Alemanha (18), Brasil (12), Reino Unido (10) e Itália (8). A métrica central desta análise é o score composto de endurecimento (variando teoricamente de 0 a 3), que agrega os dez indicadores ordinais de purificação corporal. No conjunto global do corpus, a média de endurecimento situa se em 1.44 (com dispersão de 0.10 a 3.10). Contudo, esse valor médio oculta variações cruciais quando os artefatos são agrupados por regime iconocrático. O corpus distribui se de maneira desigual entre os quatro regimes identificados: o regime fundacional é o mais populoso (71 itens), refletindo a proliferação de imagens no calor das rupturas constitucionais ou revolucionárias; segue se o regime normativo (40 itens), característico da consolidação e rotinização do poder estatal; o regime militar ou imperial (27 itens); e, marginalmente, as contra alegorias (7 itens), que funcionam como o reverso subversivo da iconografia oficial. A análise das correlações internas ($\\rho$ de Spearman) entre os dez indicadores revela que o processo de \"purificação\" estatal não opera de forma isolada sobre partes do corpo, mas como um \"pacote\" integrado de disciplinamento. As correlações mais fortes ocorrem entre a rigidez postural e a uniformização facial ($\\rho = 0.750$), bem como entre a dessexualização e a uniformização facial ($\\rho = 0.738$). Isso demonstra que a captura do corpo feminino pela linguagem do Estado exige, simultaneamente, o congelamento da espinha dorsal e o apagamento das particularidades do rosto e do sexo. A carne que se faz lei perde, antes de tudo, sua mobilidade e seu desejo.",
+      "wordCount": 303
+    },
+    {
+      "id": "capitulo-6::0",
+      "heading": "6.2 — Regimes iconocráticos e morfologia corporal: Análise de variância (Kruskal Wallis)",
+      "index": 0,
+      "text": "Para testar estatisticamente a hipótese de que diferentes momentos da cultura jurídica produzem diferentes morfologias corporais, aplicou se o teste não paramétrico de Kruskal Wallis. Os resultados são contundentes: para 9 dos 10 indicadores de purificação, a hipótese nula de igualdade entre as distribuições foi rejeitada com altíssima significância estatística ($p < 0.05$). A única exceção foi o indicador de enquadramento arquitetônico ($H = 4.48, p = 0.106$), sugerindo que o uso de nichos, pedestais ou molduras não discrimina adequadamente o regime político, consistindo em uma técnica transversal da gramática arquitetônica oficial. Os testes post hoc de Dunn (com correção de Bonferroni) revelaram o exato ponto de fratura na iconocracia. Há uma cisão clara: os regimes militar e normativo operam em um patamar de endurecimento corporal severamente superior ao do regime fundacional . No momento fundacional da lei (como as imagens da primeira República francesa ou os esboços da República brasileira), o corpo alegórico retém traços de fluidez, movimento e corporalidade — o caos originário ainda pulsa na imagem. No entanto, quando a ordem jurídica se consolida (regime normativo, média de endurecimento = 1.82) ou se impõe pela força armada (regime militar, média = 1.80), o corpo sofre uma mineralização. Os testes confirmam que a diferença entre o regime normativo e o fundacional é estatisticamente significativa para indicadores vitais como a dessexualização ($p = 0.0004$) e o apagamento narrativo ($p = 0.0003$). A lei estabilizada exige, visualmente, um corpo inerte.",
+      "wordCount": 240
+    },
+    {
+      "id": "capitulo-6::0",
+      "heading": "6.3 — Preditores do endurecimento: Regressão e o papel do suporte material",
+      "index": 0,
+      "text": "A fim de isolar o efeito do regime iconocrático em relação a outros fatores, construiu se um modelo de regressão (Ordinary Least Squares OLS) tendo o score composto de endurecimento como variável dependente ($R^2$ ajustado = 0.451). O modelo confirmou as intuições visuais: a materialidade do suporte exerce um poder ditatorial sobre a forma do corpo jurídico. A mídia da numismática (moedas e medalhas) atua como um fortíssimo preditor do endurecimento corporal (coeficiente $\\beta = 0.797, p < 0.001$). A moeda não apenas miniaturiza a alegoria; sua ontologia circulante e metálica exige um grau extremo de dessexualização e heraldicização para garantir a legitimação serial do valor do Estado. Em contrapartida, as mídias da pintura e do desenho predizem um relaxamento dos indicadores de purificação ($\\beta = 0.529, p < 0.01$). O óleo sobre tela abriga a carne; a numismática exige o brasão. Ainda controlando pelo suporte material, a regressão demonstra que o tipo de regime permanece como um preditor altamente significativo. Em comparação com as contra alegorias (usadas como baseline ), a passagem para o regime normativo impulsiona drasticamente o congelamento do corpo ($\\beta = 0.818, p < 0.001$). Quando se analisa qual indicador possui maior peso preditivo para o score composto geral, a uniformização facial ($\\rho = 0.855$) e a rigidez postural ($\\rho = 0.820$) emergem como os vetores primários. O Estado moderno, ao converter corpos femininos em avatares da Justiça e da República, realiza sua operação ideológica mais violenta não apenas ao cobrir a figura, mas ao petrificar seu rosto em uma simetria inexpressiva e alinhar sua coluna a um eixo estritamente ortogonal.",
+      "wordCount": 265
+    },
+    {
+      "id": "capitulo-6::0",
+      "heading": "6.4 — Circulação transatlântica e o espaço das correspondências",
+      "index": 0,
+      "text": "A Análise de Correspondência Múltipla (MCA) permitiu mapear as distâncias multivariadas entre os itens do corpus, integrando período histórico, país, suporte, regime e nível de endurecimento. A inércia explicada pelas primeiras dimensões, embora limitada matematicamente (típico de MCA com variáveis densas), desenha uma topologia clara do imaginário jurídico transatlântico. No espaço Euclidiano projetado pelo algoritmo, itens periféricos ou de expansão ultramarina muitas vezes adotam um grau superlativo de endurecimento para compensar sua posição subordinada ou justificar a dominação. Entre os artefatos com maior distância da origem no mapa de correspondências, encontra se a alegoria colonial belga (BE CONGO 1912), perfeitamente alinhada ao quadrante militar de alto endurecimento, assim como a Britannia da expansão imperial comercial britânica do final do século XIX (UK TRADE 1895). Ao mesmo tempo, no extremo oposto do gráfico, agrupam se as caricaturas e contra alegorias francesas (como FR 031 e FR 032), que subvertem a gramática visual desincorporando a alegoria de seu pedestal estatal ou devolvendo lhe as paixões narrativas.",
+      "wordCount": 164
+    },
+    {
+      "id": "capitulo-6::0",
+      "heading": "6.5 — Limites da quantificação: o que os números não dizem",
+      "index": 0,
+      "text": "A iconometria, embora desvele padrões morfológicos ocultos sob a poeira dos arquivos, esbarra em um limite epistemológico essencial. O número captura a rigidez postural, mas não captura a raça; ele quantifica o enquadramento arquitetônico, mas não a branquitude como pré requisito da universalidade. A estatística revela que o Estado dessexualiza a alegoria para torná la lei, mas a operação excludente que converte apenas corpos caucasianos e classicizados em metáforas válidas da jurisdição opera muitas vezes abaixo do radar da abstração quantitativa. Para essa dimensão do contrato visual, a contagem deve necessariamente ceder espaço à crítica teórica: é a colonialidade do ver (objeto do Capítulo 3) que ilumina por que o endurecimento afeta de maneira diferencial os corpos que podem — ou não — ascender ao Panteão normativo do Estado moderno.",
+      "wordCount": 130
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-4",
+      "title": "Desenho Metodológico: Métodos Mistos Sequenciais",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "capitulo-5",
+      "title": "O Corpus: Construção, Codificação e Infraestrutura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "capitulo-7",
+      "title": "Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "silence-index-article",
+      "title": "The Silence Index — Potential Article",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    }
+  ]
+}

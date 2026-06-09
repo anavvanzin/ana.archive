@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "id": "o-contrato-visual-mapa",
+    "slug": "o-contrato-visual-mapa",
+    "kind": "concept-map",
+    "title": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual)",
+    "section": "articles",
+    "sectionLabel": "Artigos",
+    "status": "em-progresso",
+    "summary": "Esboca o mapa conceitual do Contrato Sexual Visual e dos circuitos de endurecimento associados a ele.",
+    "featured": false,
+    "tags": [
+      "mapa-conceitual",
+      "contrato-sexual-visual",
+      "endurecimento"
+    ],
+    "sourcePath": "rascunhos-artigos/O contrato visual — mapa conceitual.md",
+    "updatedAt": "2026-04-18",
+    "excerpt": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual) [Contr.",
+    "wordCount": 268,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "regimes": [
+        "FUNDACIONAL",
+        "NORMATIVO"
+      ],
+      "countries": [
+        "FR",
+        "UK",
+        "US",
+        "BR"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "o-contrato-visual",
+        "capitulo-1",
+        "capitulo-8"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "artigo-a-contrato-sexual-visual-endurecimento-mapa-conceitual",
+      "level": 1,
+      "text": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual)"
+    },
+    {
+      "id": "topicos-por-secao",
+      "level": 2,
+      "text": "Tópicos por seção"
+    },
+    {
+      "id": "dados-tabelas-a-extrair",
+      "level": 2,
+      "text": "Dados/Tabelas a extrair"
+    },
+    {
+      "id": "referencias-chave",
+      "level": 2,
+      "text": "Referências-chave"
+    },
+    {
+      "id": "proximas-acoes",
+      "level": 2,
+      "text": "Próximas ações"
+    }
+  ],
+  "html": "<h1 id=\"artigo-a-contrato-sexual-visual-endurecimento-mapa-conceitual\" tabindex=\"-1\">Artigo A — Contrato Sexual Visual &amp; endurecimento (Mapa Conceitual)</h1>\n<pre><code>             [Contr. Sexual Visual]\n                       |\n            +----------+-----------+\n            |                      |\n    [Economia Icônica]     [endurecimento]\n            |                      |\n   (Mondzain 2002)         (Indicadores IconoCode)\n            |                      |\n    +-------+------+     +---------+---------+\n    |              |     |                   |\n[Feminilidade   [Acoplamento   [Fundacional vs Militar]\n de Estado]      imagem-norma] (dados Cap.6)\n    |              |     |                   |\n (Legendre)    (Field 11) [Tabela Kruskal] [Casos qualitativos]\n\nCross-links:\n- Contrato Sexual Visual ↔ Feminilidade de Estado (reconhecimento sem cidadania)\n- Endurecimento ↔ Acoplamento imagem-norma (quando a imagem vira norma, o corpo endurece)\n- Economia Icônica ↔ Regimes iconocráticos (destacar atualização no Brasil)\n</code></pre>\n<h2 id=\"topicos-por-secao\" tabindex=\"-1\">Tópicos por seção</h2>\n<ol>\n<li><strong>Cena comparada</strong> — Marianne (selo tipo Blanc) vs. Justiça de Ceschiatti (foco em Pathosformel). Notas: coletar dados IconoCode específicos.</li>\n<li><strong>Contrato Sexual Visual</strong> — Pateman 1988 + crítica visual (falta da dimensão imagética).</li>\n<li><strong>Economia Icônica</strong> — Mondzain 2002, Goodrich 2017, Legendre 2004.</li>\n<li><strong>endurecimento como operador</strong> — indicadores (desincorporação, rigidez, acoplamento, serialidade) com estatísticas (Cap. 6) + gráfico.</li>\n<li><strong>Casos paradigmáticos</strong> — BR 1889 gravura, Columbia 1899, Palais de Justice; conectar com regimes.</li>\n<li><strong>Implicações</strong> — dogmática penal, letramento visual.</li>\n</ol>\n<h2 id=\"dados-tabelas-a-extrair\" tabindex=\"-1\">Dados/Tabelas a extrair</h2>\n<ul>\n<li>Média de endurecimento por regime (fundacional 1.x, normativo 1.x, militar 2.x).</li>\n<li>Campo 11 (acoplamento) vs. Endurecimento.</li>\n<li>Lista de itens com maiores scores (para figura).</li>\n</ul>\n<h2 id=\"referencias-chave\" tabindex=\"-1\">Referências-chave</h2>\n<ul>\n<li>PATEMAN, Carole. <em>The Sexual Contract</em>. 1988.</li>\n<li>MONDZAIN, Marie-José. <em>Image, icône, économie</em>. 2002.</li>\n<li>LEGENDRE, Pierre. <em>Leçons VII</em>. 2004.</li>\n<li>GOODRICH, Peter. <em>Imago Decidendi</em>. 2017.</li>\n<li>WARBURG, Aby. <em>Der Bilderatlas Mnemosyne</em>. 2020 ed.</li>\n</ul>\n<h2 id=\"proximas-acoes\" tabindex=\"-1\">Próximas ações</h2>\n<ul>\n<li>[ ] Exportar gráfico endurecimento × regimes do notebook <code>03_regression</code>.</li>\n<li>[ ] Selecionar 3 trechos visuais para abrir cada seção (BR, US, BE).</li>\n<li>[ ] Definir título provisório (ex.: &quot;O direito como promessa vazia&quot;).</li>\n</ul>\n",
+  "plainText": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual) [Contr. Sexual Visual] | +----------+-----------+ | | [Economia Icônica] [endurecimento] | | (Mondzain 2002) (Indicadores IconoCode) | | +-------+------+ +---------+---------+ | | | | [Feminilidade [Acoplamento [Fundacional vs Militar] de Estado] imagem-norma] (dados Cap.6) | | | | (Legendre) (Field 11) [Tabela Kruskal] [Casos qualitativos] Cross-links: - Contrato Sexual Visual ↔ Feminilidade de Estado (reconhecimento sem cidadania) - Endurecimento ↔ Acoplamento imagem-norma (quando a imagem vira norma, o corpo endurece) - Economia Icônica ↔ Regimes iconocráticos (destacar atualização no Brasil) Tópicos por seção Cena comparada — Marianne (selo tipo Blanc) vs. Justiça de Ceschiatti (foco em Pathosformel). Notas: coletar dados IconoCode específicos. Contrato Sexual Visual — Pateman 1988 + crítica visual (falta da dimensão imagética). Economia Icônica — Mondzain 2002, Goodrich 2017, Legendre 2004. endurecimento como operador — indicadores (desincorporação, rigidez, acoplamento, serialidade) com estatísticas (Cap. 6) + gráfico. Casos paradigmáticos — BR 1889 gravura, Columbia 1899, Palais de Justice; conectar com regimes. Implicações — dogmática penal, letramento visual. Dados/Tabelas a extrair Média de endurecimento por regime (fundacional 1.x, normativo 1.x, militar 2.x). Campo 11 (acoplamento) vs. Endurecimento. Lista de itens com maiores scores (para figura). Referências-chave PATEMAN, Carole. The Sexual Contract . 1988. MONDZAIN, Marie-José. Image, icône, économie . 2002. LEGENDRE, Pierre. Leçons VII . 2004. GOODRICH, Peter. Imago Decidendi . 2017. WARBURG, Aby. Der Bilderatlas Mnemosyne . 2020 ed. Próximas ações [ ] Exportar gráfico endurecimento × regimes do notebook 03_regression . [ ] Selecionar 3 trechos visuais para abrir cada seção (BR, US, BE). [ ] Definir título provisório (ex.: \"O direito como promessa vazia\").",
+  "excerpt": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual) [Contr.",
+  "chunks": [
+    {
+      "id": "o-contrato-visual-mapa::0",
+      "heading": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual)",
+      "index": 0,
+      "text": "[Contr. Sexual Visual] | + + + | | [Economia Icônica] [endurecimento] | | (Mondzain 2002) (Indicadores IconoCode) | | + + + + + + | | | | [Feminilidade [Acoplamento [Fundacional vs Militar] de Estado] imagem norma] (dados Cap.6) | | | | (Legendre) (Field 11) [Tabela Kruskal] [Casos qualitativos] Cross links: Contrato Sexual Visual ↔ Feminilidade de Estado (reconhecimento sem cidadania) Endurecimento ↔ Acoplamento imagem norma (quando a imagem vira norma, o corpo endurece) Economia Icônica ↔ Regimes iconocráticos (destacar atualização no Brasil)",
+      "wordCount": 86
+    },
+    {
+      "id": "o-contrato-visual-mapa::0",
+      "heading": "Tópicos por seção",
+      "index": 0,
+      "text": "1. Cena comparada — Marianne (selo tipo Blanc) vs. Justiça de Ceschiatti (foco em Pathosformel). Notas: coletar dados IconoCode específicos. 2. Contrato Sexual Visual — Pateman 1988 + crítica visual (falta da dimensão imagética). 3. Economia Icônica — Mondzain 2002, Goodrich 2017, Legendre 2004. 4. endurecimento como operador — indicadores (desincorporação, rigidez, acoplamento, serialidade) com estatísticas (Cap. 6) + gráfico. 5. Casos paradigmáticos — BR 1889 gravura, Columbia 1899, Palais de Justice; conectar com regimes. 6. Implicações — dogmática penal, letramento visual.",
+      "wordCount": 82
+    },
+    {
+      "id": "o-contrato-visual-mapa::0",
+      "heading": "Dados/Tabelas a extrair",
+      "index": 0,
+      "text": "Média de endurecimento por regime (fundacional 1.x, normativo 1.x, militar 2.x). Campo 11 (acoplamento) vs. Endurecimento. Lista de itens com maiores scores (para figura).",
+      "wordCount": 24
+    },
+    {
+      "id": "o-contrato-visual-mapa::0",
+      "heading": "Referências chave",
+      "index": 0,
+      "text": "PATEMAN, Carole. The Sexual Contract . 1988. MONDZAIN, Marie José. Image, icône, économie . 2002. LEGENDRE, Pierre. Leçons VII . 2004. GOODRICH, Peter. Imago Decidendi . 2017. WARBURG, Aby. Der Bilderatlas Mnemosyne . 2020 ed.",
+      "wordCount": 35
+    },
+    {
+      "id": "o-contrato-visual-mapa::0",
+      "heading": "Próximas ações",
+      "index": 0,
+      "text": "[ ] Exportar gráfico endurecimento × regimes do notebook 03 regression . [ ] Selecionar 3 trechos visuais para abrir cada seção (BR, US, BE). [ ] Definir título provisório (ex.: \"O direito como promessa vazia\").",
+      "wordCount": 36
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-8",
+      "title": "O Atlas Iconocrático: Princípios e Arquitetura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "o-contrato-visual",
+      "title": "O contrato visual: alegoria feminina e contrato sexual na história da cultura jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    }
+  ]
+}

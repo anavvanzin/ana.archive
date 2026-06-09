@@ -1,0 +1,147 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+    
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+    function isValidUserProfile() {
+      return hasRequiredFields(['uid', 'email', 'xp', 'level', 'createdAt']) &&
+             request.resource.data.uid is string &&
+             request.resource.data.email is string &&
+             request.resource.data.xp is number && request.resource.data.xp >= 0 &&
+             request.resource.data.level is number && request.resource.data.level >= 1 &&
+             (request.resource.data.createdAt is timestamp || request.resource.data.createdAt is string) &&
+             (!('displayName' in request.resource.data) || request.resource.data.displayName is string) &&
+             (!('badges' in request.resource.data) || request.resource.data.badges is list);
+    }
+
+    function isValidDocument() {
+      return hasRequiredFields(['userId', 'title', 'content', 'createdAt']) &&
+             request.resource.data.userId is string &&
+             request.resource.data.title is string && request.resource.data.title.size() <= 200 &&
+             request.resource.data.content is string && request.resource.data.content.size() <= 100000 &&
+             request.resource.data.createdAt is timestamp;
+    }
+
+    function isValidDiary() {
+      return hasRequiredFields(['userId', 'title', 'content', 'createdAt', 'type']) &&
+             request.resource.data.userId is string &&
+             request.resource.data.title is string && request.resource.data.title.size() <= 200 &&
+             request.resource.data.content is string && request.resource.data.content.size() <= 100000 &&
+             request.resource.data.type in ['campo', 'conceitual', 'leitura', 'metodologia', 'outros'];
+    }
+
+    function isValidMilestone() {
+      return hasRequiredFields(['userId', 'title', 'date', 'completed', 'createdAt']) &&
+             request.resource.data.userId is string &&
+             request.resource.data.title is string && request.resource.data.title.size() <= 200 &&
+             request.resource.data.date is string &&
+             request.resource.data.completed is bool &&
+             request.resource.data.createdAt is timestamp &&
+             (!('subtasks' in request.resource.data) || request.resource.data.subtasks is list);
+    }
+
+    function isValidTodo() {
+      return hasRequiredFields(['userId', 'title', 'completed', 'createdAt']) &&
+             request.resource.data.userId is string &&
+             request.resource.data.title is string && request.resource.data.title.size() <= 200 &&
+             request.resource.data.completed is bool &&
+             request.resource.data.createdAt is timestamp;
+    }
+
+    function isValidSession() {
+      return hasRequiredFields(['userId', 'type', 'duration', 'timestamp', 'createdAt']) &&
+             request.resource.data.userId is string &&
+             request.resource.data.type in ['work', 'break'] &&
+             request.resource.data.duration is number && request.resource.data.duration > 0 &&
+             request.resource.data.timestamp is string &&
+             request.resource.data.createdAt is timestamp;
+    }
+
+    function isValidEureka() {
+      return hasRequiredFields(['text', 'timestamp']) &&
+             request.resource.data.text is string && request.resource.data.text.size() <= 1000 &&
+             request.resource.data.timestamp is timestamp;
+    }
+
+    function isValidDefenseSession() {
+      return hasRequiredFields(['id', 'role', 'content', 'timestamp']) &&
+             request.resource.data.id is string &&
+             request.resource.data.role is string &&
+             request.resource.data.content is string && request.resource.data.content.size() <= 50000 &&
+             request.resource.data.timestamp is timestamp &&
+             (!('persona' in request.resource.data) || request.resource.data.persona is string);
+    }
+
+    // ===============================================================
+    // Rules
+    // ===============================================================
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidUserProfile() && request.resource.data.uid == userId;
+      allow update: if isOwner(userId) && isValidUserProfile() && request.resource.data.uid == resource.data.uid;
+      
+      match /documents/{documentId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidDocument() && request.resource.data.userId == userId;
+        allow update: if isOwner(userId) && isValidDocument() && request.resource.data.userId == resource.data.userId;
+      }
+      
+      match /diary/{noteId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidDiary() && request.resource.data.userId == userId;
+        allow update: if isOwner(userId) && isValidDiary() && request.resource.data.userId == resource.data.userId;
+      }
+      
+      match /milestones/{milestoneId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidMilestone() && request.resource.data.userId == userId;
+        allow update: if isOwner(userId) && isValidMilestone() && request.resource.data.userId == resource.data.userId;
+      }
+
+      match /todos/{todoId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidTodo() && request.resource.data.userId == userId;
+        allow update: if isOwner(userId) && isValidTodo() && request.resource.data.userId == resource.data.userId;
+      }
+
+      match /sessions/{sessionId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidSession() && request.resource.data.userId == userId;
+        allow update: if isOwner(userId) && isValidSession() && request.resource.data.userId == resource.data.userId;
+      }
+
+      match /eurekas/{eurekaId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidEureka();
+        allow update: if isOwner(userId) && isValidEureka();
+      }
+
+      match /defense_sessions/{sessionId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidDefenseSession();
+        allow update: if isOwner(userId) && isValidDefenseSession();
+      }
+    }
+  }
+}

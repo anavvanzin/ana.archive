@@ -1,0 +1,1945 @@
+{
+  "generatedAt": "2026-04-18T05:29:17.527Z",
+  "vaultPath": "/Users/ana/Research/hub/iconocracy-corpus/vault/tese",
+  "corpusSourcePath": "/Users/ana/Research/hub/iconocracy-corpus/corpus/corpus-data.json",
+  "sections": {
+    "chapters": {
+      "label": "Capítulos",
+      "description": "Arquitetura principal da tese",
+      "count": 12
+    },
+    "articles": {
+      "label": "Artigos",
+      "description": "Rascunhos e desdobramentos editoriais",
+      "count": 9
+    },
+    "ideas": {
+      "label": "Ideias",
+      "description": "Hipóteses, notas conceituais e problemas abertos",
+      "count": 11
+    },
+    "readings": {
+      "label": "Leituras",
+      "description": "Fichamentos e leituras de apoio",
+      "count": 1
+    },
+    "methodology": {
+      "label": "Metodologia",
+      "description": "NLP, retrieval e infraestrutura de pesquisa",
+      "count": 7
+    }
+  },
+  "docs": [
+    {
+      "id": "introducao",
+      "slug": "introducao",
+      "kind": "introduction",
+      "title": "Introdução — Feminilidade de Estado e a Constituição Estética da Autoridade",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "revisao",
+      "summary": "Introduz a feminilidade de Estado como problema central da tese e enquadra a autoridade jurídica como forma estética e visual.",
+      "featured": true,
+      "tags": [
+        "introducao",
+        "feminilidade-de-estado",
+        "autoridade-visual"
+      ],
+      "headings": [
+        "Introdução — Feminilidade de Estado e a Constituição Estética da Autoridade",
+        "I.1 — O Direito como cultura visual",
+        "I.2 — O paradoxo central",
+        "I.3 — Hipótese e tese central: o Contrato Sexual Visual",
+        "I.4 — Perguntas e objetivos",
+        "I.5 — Justificativa",
+        "I.6 — Delimitação",
+        "I.7 — Mapa de leitura"
+      ],
+      "excerpt": "Introdução — Feminilidade de Estado e a Constituição Estética da Autoridade Fonte revisada: tese/manuscrito/Introducao_rev.md Pendências: âncoras a inserir (arquitetura forense; Weber; \"pintura de alma\"); data de Mondzain a verificar.",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          3
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "FR",
+          "BR",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-1",
+          "capitulo-2",
+          "capitulo-8"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-1",
+      "slug": "capitulo-1",
+      "kind": "chapter",
+      "title": "O Contrato Sexual e a Imagem: de Pateman à Visiocracia",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "revisao",
+      "summary": "Formula o Contrato Sexual Visual e aproxima Pateman, Goodrich e Mondzain para pensar a imagem jurídica soberana.",
+      "featured": true,
+      "tags": [
+        "contrato-sexual-visual",
+        "visiocracia",
+        "teoria"
+      ],
+      "headings": [
+        "Capítulo 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia",
+        "1.1 — O contrato sexual como fundação silenciada",
+        "1.2 — O ponto cego visual: o que Pateman não viu",
+        "1.3 — A visiocracia de Goodrich: o direito como regime de imagens",
+        "1.4 — Proposição: o Contrato Sexual Visual"
+      ],
+      "excerpt": "Capítulo 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia Fonte revisada: tese/manuscrito/Capitulo1_rev.md Pendências: transição §1.2→§1.3; âncora perucas/bancos/cerimônias; verificar Goodrich-Mondzain \"Imago Decidendi\" 2017.",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          3
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "FR",
+          "UK",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "introducao",
+          "capitulo-2",
+          "o-contrato-visual"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-2",
+      "slug": "capitulo-2",
+      "kind": "chapter",
+      "title": "Iconocracia: a Economia Política da Imagem Soberana",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "rascunho",
+      "summary": "Desenvolve a iconocracia como economia politica da imagem soberana e situa a alegoria feminina no centro da autoridade visual moderna.",
+      "featured": true,
+      "tags": [
+        "iconocracia",
+        "economia-da-imagem",
+        "soberania"
+      ],
+      "headings": [
+        "Capítulo 2 — Iconocracia: a Economia Política da Imagem Soberana",
+        "2.1 — Mondzain e a economia do ícone: de Bizâncio ao Estado moderno",
+        "2.2 — A Feminilidade de Estado: o corpo feminino como recipiente vazio",
+        "2.3 — Regimes iconocráticos: Fundacional, Normativo, Militar",
+        "2.4 — O Pathosformel jurídico: Warburg, Agamben e a sobrevivência das fórmulas"
+      ],
+      "excerpt": "Capítulo 2 — Iconocracia: a Economia Política da Imagem Soberana O capítulo abre com uma travessia sensorial: o mármore frio da Hagia Sophia devolve a luz azulada que se desprende dos mosaicos e chega filtrada até o leitor como se fosse poeira litúrgica.",
+      "updatedAt": "2026-04-10",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          5
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "FR",
+          "US",
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "introducao",
+          "capitulo-1",
+          "iconocracia-tropical"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-3",
+      "slug": "capitulo-3",
+      "kind": "chapter",
+      "title": "A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Trata da colonialidade do ver e da transferencia visual transatlantica que organiza raca, genero e universalidade juridica.",
+      "featured": false,
+      "tags": [
+        "colonialidade-do-ver",
+        "transferencia-visual",
+        "raca"
+      ],
+      "headings": [
+        "Capítulo 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica",
+        "3.1 — Iconografia como tecnologia colonial: exportação do cânone clássico",
+        "3.2 — O contrato racial visual: branquitude e classicismo nas alegorias brasileiras",
+        "3.3 — Paternalismo jurídico-visual: o caso belga (Huygebaert)",
+        "3.4 — Rupturas e contra-alegorias: quando o corpo alegórico é disputado"
+      ],
+      "excerpt": "Capítulo 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica 3.1 — Iconografia como tecnologia colonial: exportação do cânone clássico 3.2 — O contrato racial visual: branquitude e classicismo nas alegorias brasileiras 3.3 — Paternalismo jurídico-visual",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          6,
+          7
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO",
+          "MILITAR"
+        ],
+        "countries": [
+          "BR",
+          "BE",
+          "FR",
+          "UK"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-2",
+          "imagens-da-nacao",
+          "absence-corpus"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-4",
+      "slug": "capitulo-4",
+      "kind": "chapter",
+      "title": "Desenho Metodológico: Métodos Mistos Sequenciais",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Explica o desenho metodologico em metodos mistos sequenciais e liga Warburg, iconometria e analise qualitativa.",
+      "featured": false,
+      "tags": [
+        "metodologia",
+        "metodos-mistos",
+        "warburg"
+      ],
+      "headings": [
+        "Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais",
+        "4.1 — Epistemologia: crítica, histórico-comparada e decolonial",
+        "4.2 — O desenho QUAN → QUAL sequencial explanatório",
+        "4.3 — Panofsky adaptado: os três níveis da iconologia jurídica",
+        "4.4 — A montagem warburguiana como método de síntese"
+      ],
+      "excerpt": "Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais 4.1 — Epistemologia: crítica, histórico-comparada e decolonial 4.2 — O desenho QUAN → QUAL sequencial explanatório 4.3 — Panofsky adaptado: os três níveis da iconologia jurídica 4.4 — A montagem warburguiana como métod",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          2,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-5",
+          "capitulo-6",
+          "capitulo-8",
+          "sessao-nlp-2026-04-08"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-5",
+      "slug": "capitulo-5",
+      "kind": "chapter",
+      "title": "O Corpus: Construção, Codificação e Infraestrutura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Documenta a construcao do corpus, os criterios de escopo, a codificacao e a infraestrutura que sustentam a tese.",
+      "featured": false,
+      "tags": [
+        "corpus",
+        "codificacao",
+        "infraestrutura"
+      ],
+      "headings": [
+        "Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura",
+        "5.1 — Amostragem estratificada: critérios de seleção e representação",
+        "5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais",
+        "5.2.1 — Definição",
+        "5.2.2 — Matriz primária jurídica",
+        "5.2.3 — Extensão ferramental",
+        "5.2.4 — Operacionalização: os 10 indicadores ordinais",
+        "5.2.5 — Articulação com os outros três conceitos originais",
+        "5.3 — Sistema de codificação IconoCode e integração ICONCLASS",
+        "5.4 — Infraestrutura digital: GitHub, Drive, Notion"
+      ],
+      "excerpt": "Capítulo 5 — O Corpus: Construção, Codificação e Infraestrutura 5.1 — Amostragem estratificada: critérios de seleção e representação 5.2 — Purificação Clássica: o quarto conceito original e seus 10 indicadores ordinais 5.2.1 — Definição Designa-se por Purificação Clássica a opera",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          5,
+          7
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO",
+          "MILITAR"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "UK",
+          "DE",
+          "BE",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-4",
+          "capitulo-6",
+          "absence-corpus"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-6",
+      "slug": "capitulo-6",
+      "kind": "chapter",
+      "title": "Análise Quantitativa: Padrões Iconométricos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "rascunho",
+      "summary": "Organiza os padroes iconometricos do corpus e transforma series, decadas e scores em argumento historico.",
+      "featured": false,
+      "tags": [
+        "iconometria",
+        "series",
+        "endurecimento"
+      ],
+      "headings": [
+        "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos",
+        "6.1 — Panorama descritivo do corpus e do grau de purificação",
+        "6.2 — Regimes iconocráticos e morfologia corporal: Análise de variância (Kruskal-Wallis)",
+        "6.3 — Preditores do endurecimento: Regressão e o papel do suporte material",
+        "6.4 — Circulação transatlântica e o espaço das correspondências",
+        "6.5 — Limites da quantificação: o que os números não dizem"
+      ],
+      "excerpt": "Capítulo 6 — Análise Quantitativa: Padrões Iconométricos Este capítulo tem como objetivo apresentar os resultados da aplicação do protocolo IconoCode ao corpus da pesquisa, traduzindo as categorias iconográficas desenvolvidas nos capítulos anteriores em variáveis mensuráveis.",
+      "updatedAt": "2026-04-15",
+      "relations": {
+        "panels": [
+          3,
+          4,
+          7
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO",
+          "MILITAR"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "UK",
+          "DE"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-5",
+          "capitulo-7",
+          "silence-index-article"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-7",
+      "slug": "capitulo-7",
+      "kind": "chapter",
+      "title": "Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Reune estudos de caso para a leitura iconologica e acompanha como o corpo alegorico e purificado opera em situacoes paradigmaticas.",
+      "featured": false,
+      "tags": [
+        "iconologia",
+        "casos",
+        "purificacao"
+      ],
+      "headings": [
+        "Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+        "7.1 — Marianne: da barricada ao selo",
+        "7.2 — Britannia e Thatcher: quando a alegoria ganha rosto",
+        "7.3 — Columbia e Justice no Capitólio",
+        "7.4 — A Justiça de Ceschiatti e a República sobre coluna",
+        "7.5 — O Palais de Justice de Bruxelas",
+        "7.6 — A \"Balança da Justiça\" como arma geopolítica"
+      ],
+      "excerpt": "Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos 7.1 — Marianne: da barricada ao selo 7.2 — Britannia e Thatcher: quando a alegoria ganha rosto 7.3 — Columbia e Justice no Capitólio 7.4 — A Justiça de Ceschiatti e a República sobre coluna 7.5 — O Palais de Jus",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          2,
+          3,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "NL"
+        ],
+        "corpusIds": [
+          "BR-009"
+        ],
+        "docs": [
+          "capitulo-6",
+          "o-silencio-da-justica",
+          "january-8-epilogue"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-8",
+      "slug": "capitulo-8",
+      "kind": "chapter",
+      "title": "O Atlas Iconocrático: Princípios e Arquitetura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Define os principios do Atlas Iconocratico e o Zwischenraum como forma de composicao argumentativa e nao apenas expositiva.",
+      "featured": true,
+      "tags": [
+        "atlas",
+        "zwischenraum",
+        "warburg"
+      ],
+      "headings": [
+        "Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura",
+        "8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação",
+        "8.2 — Critérios de composição dos painéis",
+        "8.3 — O Zwischenraum como princípio estruturante"
+      ],
+      "excerpt": "Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura 8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação 8.2 — Critérios de composição dos painéis 8.3 — O Zwischenraum como princípio estruturante",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO",
+          "MILITAR",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "UK",
+          "US",
+          "DE",
+          "BE"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-9",
+          "pipeline-artigos-2026",
+          "o-contrato-visual-mapa"
+        ]
+      }
+    },
+    {
+      "id": "capitulo-9",
+      "slug": "capitulo-9",
+      "kind": "chapter",
+      "title": "Os 8 Painéis do Atlas Iconocrático",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Desdobra os oito paineis do atlas como sequencia comparativa para a sobrevivencia das formas juridicas femininas.",
+      "featured": true,
+      "tags": [
+        "atlas-iconocratico",
+        "paineis",
+        "comparacao"
+      ],
+      "headings": [
+        "Capítulo 9 — Os 8 Painéis do Atlas Iconocrático",
+        "9.1 — Painel I: GÊNESE",
+        "9.2 — Painel II: JUSTITIA",
+        "9.3 — Painel III: DOMESTICAÇÃO",
+        "9.4 — Painel IV: endurecimento",
+        "9.5 — Painel V: PEDRA E BRONZE",
+        "9.6 — Painel VI: BALANÇA E IMPÉRIO",
+        "9.7 — Painel VII: BRANQUITUDE",
+        "9.8 — Painel VIII: FISSURAS"
+      ],
+      "excerpt": "Capítulo 9 — Os 8 Painéis do Atlas Iconocrático 9.1 — Painel I: GÊNESE 9.2 — Painel II: JUSTITIA 9.3 — Painel III: DOMESTICAÇÃO 9.4 — Painel IV: endurecimento 9.5 — Painel V: PEDRA E BRONZE 9.6 — Painel VI: BALANÇA E IMPÉRIO 9.7 — Painel VII: BRANQUITUDE 9.8 — Painel VIII: FISSUR",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO",
+          "MILITAR",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "UK",
+          "US",
+          "DE",
+          "BE"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-8",
+          "imagens-da-nacao",
+          "vrouwe-justitia-nao-e-uma-mulher"
+        ]
+      }
+    },
+    {
+      "id": "conclusao",
+      "slug": "conclusao",
+      "kind": "conclusion",
+      "title": "Conclusão",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "esqueleto",
+      "summary": "Fecha a tese retomando a iconocracia como tecnologia visual do Estado e avaliando as fissuras abertas pelo corpus e pelo atlas.",
+      "featured": false,
+      "tags": [
+        "conclusao",
+        "sintese",
+        "iconocracia"
+      ],
+      "headings": [
+        "Conclusão",
+        "C.1 — Síntese dos achados: confirmação, nuances e surpresas",
+        "C.2 — O Contrato Sexual Visual como chave de leitura",
+        "C.3 — Implicações para a teoria jurídica e o letramento visual no Direito",
+        "C.4 — Os limites deste Atlas e os atlas que ficam por fazer"
+      ],
+      "excerpt": "Conclusão C.1 — Síntese dos achados: confirmação, nuances e surpresas A travessia dos nove capítulos consolida a arquitetura de quatro conceitos originais que estrutura a contribuição teórica desta tese.",
+      "updatedAt": "2026-03-23",
+      "relations": {
+        "panels": [
+          7,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-8",
+          "capitulo-9",
+          "january-8-epilogue"
+        ]
+      }
+    },
+    {
+      "id": "plano-redacao",
+      "slug": "plano-redacao",
+      "kind": "plan",
+      "title": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo",
+      "section": "chapters",
+      "sectionLabel": "Capítulos",
+      "status": "ativo",
+      "summary": "Organiza a macroestrutura de escrita da tese, com funcoes capitulares, ritmo de redacao e prioridades editoriais.",
+      "featured": false,
+      "tags": [
+        "planejamento",
+        "redacao",
+        "estrutura"
+      ],
+      "headings": [
+        "ICONOCRACIA — Plano de Redação Capítulo a Capítulo",
+        "STEP 0 — RESEARCH READINESS",
+        "STEP 1 — THESIS CRYSTALLIZATION",
+        "Tese central",
+        "Conceitos originais (4) — arquitetura revisada 2026-04-17",
+        "Pergunta central",
+        "Mudança de perspectiva esperada no leitor",
+        "STEP 2 — CHAPTER-BY-CHAPTER PLAN",
+        "Estrutura geral",
+        "INTRODUÇÃO",
+        "CAPÍTULO 1 — O Contrato Sexual e a Imagem: de Pateman à Visiocracia",
+        "CAPÍTULO 2 — Iconocracia: a Economia Política da Imagem Soberana",
+        "CAPÍTULO 3 — A Colonialidade do Ver: Gênero, Raça e Transferência Visual Transatlântica",
+        "CAPÍTULO 4 — Desenho Metodológico: Métodos Mistos Sequenciais",
+        "CAPÍTULO 5 — O Corpus: Construção, Codificação e Infraestrutura",
+        "CAPÍTULO 6 — Análise Quantitativa: Padrões Iconométricos",
+        "CAPÍTULO 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+        "CAPÍTULO 8 — O Atlas Iconocrático: Princípios e Arquitetura",
+        "CAPÍTULO 9 — Os 8 Painéis do Atlas Iconocrático",
+        "CONCLUSÃO",
+        "STEP 3 — STRESS TEST E RISCOS",
+        "Pontos fracos identificados",
+        "CRONOGRAMA DE REDAÇÃO — ABORDAGEM \"DOIS TRILHOS\"",
+        "Trilho A (teórico) e Trilho B (empírico-técnico) em paralelo",
+        "Meta para qualificação (nov 2027)",
+        "MAPA DE RECICLAGEM DOS ARTIGOS",
+        "MAPA DOS NOTEBOOKS → CAP. 6"
+      ],
+      "excerpt": "ICONOCRACIA — Plano de Redação Capítulo a Capítulo Tese de doutorado : Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX) Programa : PPGD/UFSC — Linha: Historicismo, Conhecimento Crítico e Controle Social Orientador : Prof.",
+      "updatedAt": "2026-04-18",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "introducao",
+          "capitulo-8",
+          "pipeline-artigos-2026"
+        ]
+      }
+    },
+    {
+      "id": "a-materialidade-do-indeterminado",
+      "slug": "a-materialidade-do-indeterminado",
+      "kind": "article",
+      "title": "A Materialidade do Indeterminado: Da Exegese à Iconografia Jurídica da Cegueira",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "peer-review-incorporado",
+      "summary": "Investiga a cegueira juridica como forma material do indeterminado e como operador visual de imparcialidade.",
+      "featured": false,
+      "tags": [
+        "cegueira",
+        "justitia",
+        "indeterminacao"
+      ],
+      "headings": [
+        "A MATERIALIDADE DO INDETERMINADO: DA EXEGESE À ICONOGRAFIA JURÍDICA DA CEGUEIRA"
+      ],
+      "excerpt": "A MATERIALIDADE DO INDETERMINADO: DA EXEGESE À ICONOGRAFIA JURÍDICA DA CEGUEIRA Ana Vitória Vanzin Mendes Resumo: Este artigo investiga a tensão entre a indeterminação textual e a fixação visual na cultura ocidental, utilizando como ponto de partida a iconografia do Gênesis e de",
+      "updatedAt": "2026-03-28",
+      "relations": {
+        "panels": [
+          2,
+          3
+        ],
+        "regimes": [
+          "NORMATIVO"
+        ],
+        "countries": [
+          "FR",
+          "UK",
+          "DE"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-7",
+          "o-silencio-da-justica",
+          "vrouwe-justitia-nao-e-uma-mulher"
+        ]
+      }
+    },
+    {
+      "id": "iconocracia-tropical",
+      "slug": "iconocracia-tropical",
+      "kind": "article",
+      "title": "Iconocracia Tropical: regime visual, letramento jurídico e a crise simbólica de 8 de janeiro de 2023",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "peer-review-incorporado",
+      "summary": "Le o 8 de janeiro como crise simbolica e iconoclastica do regime visual juridico brasileiro.",
+      "featured": true,
+      "tags": [
+        "brasil",
+        "iconoclastia",
+        "crise-simbolica"
+      ],
+      "headings": [
+        "ICONOCRACIA TROPICAL: REGIME VISUAL, LETRAMENTO JURÍDICO E A CRISE SIMBÓLICA DE 8 DE JANEIRO DE 2023",
+        "Resumo",
+        "Abstract",
+        "1. Introdução",
+        "1.1 Letramento jurídico visual: definição e componentes",
+        "2. Estrutura conceitual",
+        "2.1 A oikonomia do visível",
+        "2.2 Iconocracia Tropical",
+        "2.3 O Contrato Sexual Visual",
+        "3. Déficit simbólico e República brasileira (1889–2023)",
+        "3.1 A formação das almas e a iconocracia positivista",
+        "3.2 Brasília como gramática visual",
+        "3.3 O simulacro teológico-político na era digital",
+        "4. O 8 de janeiro como evento de letramento jurídico",
+        "4.1 Dois gestos empíricos",
+        "4.2 O desdobramento de novembro de 2024",
+        "5. Considerações finais",
+        "Referências"
+      ],
+      "excerpt": "ICONOCRACIA TROPICAL: REGIME VISUAL, LETRAMENTO JURÍDICO E A CRISE SIMBÓLICA DE 8 DE JANEIRO DE 2023 Ana Vitória Vanzin Mendes* Resumo O artigo propõe o conceito de Iconocracia Tropical para interpretar a volatilidade do imaginário jurídico brasileiro, com ancoragem empírica nos",
+      "updatedAt": "2026-03-28",
+      "relations": {
+        "panels": [
+          5,
+          7,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR"
+        ],
+        "corpusIds": [
+          "BR-009"
+        ],
+        "docs": [
+          "january-8-epilogue",
+          "capitulo-3",
+          "conclusao"
+        ]
+      }
+    },
+    {
+      "id": "imagens-da-nacao",
+      "slug": "imagens-da-nacao",
+      "kind": "article",
+      "title": "Imagens da 'Nação' na Iconografia Jurídica Moderna: Germania, Britannia, Marianne e o Uso Simbólico do Feminino na Legitimação do Poder",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "peer-review-incorporado",
+      "summary": "Compara Germania, Britannia, Marianne e outras figuras nacionais para pensar a legitimacao do poder por meio do feminino alegorico.",
+      "featured": true,
+      "tags": [
+        "nacao",
+        "alegoria",
+        "legitimacao"
+      ],
+      "headings": [
+        "IMAGENS DA \"NAÇÃO\" NA ICONOGRAFIA JURÍDICA MODERNA: GERMANIA, BRITANNIA, MARIANNE E O USO SIMBÓLICO DO FEMININO NA LEGITIMAÇÃO DO PODER"
+      ],
+      "excerpt": "IMAGENS DA \"NAÇÃO\" NA ICONOGRAFIA JURÍDICA MODERNA: GERMANIA, BRITANNIA, MARIANNE E O USO SIMBÓLICO DO FEMININO NA LEGITIMAÇÃO DO PODER Arno Dal Ri Jr.",
+      "updatedAt": "2026-03-28",
+      "relations": {
+        "panels": [
+          1,
+          4,
+          7
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "MILITAR"
+        ],
+        "countries": [
+          "DE",
+          "UK",
+          "FR",
+          "BE"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-3",
+          "capitulo-9",
+          "maria-marianne-e-a-republica"
+        ]
+      }
+    },
+    {
+      "id": "maria-marianne-e-a-republica",
+      "slug": "maria-marianne-e-a-republica",
+      "kind": "article",
+      "title": "Maria, Marianne e a República: Disputa de Soberania Afetiva na Primeira República (1889–1922)",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "peer-review-incorporado",
+      "summary": "Explora a disputa entre imaginarios religiosos e republicanos da soberania afetiva na Primeira Republica.",
+      "featured": false,
+      "tags": [
+        "marianne",
+        "republica",
+        "soberania-afetiva"
+      ],
+      "headings": [
+        "MARIA, MARIANNE E A REPÚBLICA: DISPUTA DE SOBERANIA AFETIVA NA PRIMEIRA REPÚBLICA (1889–1922)",
+        "**Problema jurídico**        laicidade e liberdade de culto          soberania popular e cidadania          exclusão feminina sob alegoria feminina"
+      ],
+      "excerpt": "MARIA, MARIANNE E A REPÚBLICA: DISPUTA DE SOBERANIA AFETIVA NA PRIMEIRA REPÚBLICA (1889–1922) Ana Vitória Vanzin Mendes* Resumo Examina-se a Primeira República (1889--1922) a partir do triângulo alegórico Maria--Marianne--República.",
+      "updatedAt": "2026-03-28",
+      "relations": {
+        "panels": [
+          1,
+          5,
+          8
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "BR",
+          "FR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "imagens-da-nacao",
+          "o-contrato-visual",
+          "january-8-epilogue"
+        ]
+      }
+    },
+    {
+      "id": "o-contrato-visual-mapa",
+      "slug": "o-contrato-visual-mapa",
+      "kind": "concept-map",
+      "title": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual)",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "em-progresso",
+      "summary": "Esboca o mapa conceitual do Contrato Sexual Visual e dos circuitos de endurecimento associados a ele.",
+      "featured": false,
+      "tags": [
+        "mapa-conceitual",
+        "contrato-sexual-visual",
+        "endurecimento"
+      ],
+      "headings": [
+        "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual)",
+        "Tópicos por seção",
+        "Dados/Tabelas a extrair",
+        "Referências-chave",
+        "Próximas ações"
+      ],
+      "excerpt": "Artigo A — Contrato Sexual Visual & endurecimento (Mapa Conceitual) [Contr.",
+      "updatedAt": "2026-04-18",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "FR",
+          "UK",
+          "US",
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "o-contrato-visual",
+          "capitulo-1",
+          "capitulo-8"
+        ]
+      }
+    },
+    {
+      "id": "o-contrato-visual",
+      "slug": "o-contrato-visual",
+      "kind": "article",
+      "title": "O contrato visual: alegoria feminina e contrato sexual na história da cultura jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "revisado",
+      "summary": "Apresenta o Contrato Sexual Visual como operador central para ler a alegoria feminina na cultura juridica moderna.",
+      "featured": true,
+      "tags": [
+        "contrato-sexual-visual",
+        "teoria",
+        "alegoria-feminina"
+      ],
+      "headings": [
+        "O contrato visual: alegoria feminina e contrato sexual na história da cultura jurídica",
+        "Resumo",
+        "1. A cultura jurídica como cultura visual",
+        "1.1. Nota metodológica",
+        "2. O problema de gênero que a iconologia não vê",
+        "3. Do contrato sexual ao contrato visual",
+        "3.1. O contrato sexual como estrutura oculta",
+        "3.2. A hipótese do contrato visual: definição e mecanismo",
+        "4. A genealogia da venda: do riso à naturalização",
+        "4.1. 1494: a venda como sátira — uma leitura em três níveis",
+        "4.2. 1543–1603: a inversão semântica",
+        "4.3. O contrato visual e a exclusão doutrinária",
+        "5. A cultura jurídica repensada",
+        "5.1. O que muda com o contrato visual?",
+        "5.2. Limites e extensões",
+        "5.3. A dimensão racial do contrato visual",
+        "5.4. O contrato visual fora da Europa: a República brasileira como caso",
+        "6. Conclusão",
+        "Referências"
+      ],
+      "excerpt": "O contrato visual: alegoria feminina e contrato sexual na história da cultura jurídica Ana Vanzin [1] Resumo Este artigo investiga por que as grandes abstrações jurídicas — Justiça, República, Liberdade, Lei — são sistematicamente representadas por corpos femininos na tradição ic",
+      "updatedAt": "2026-03-28",
+      "relations": {
+        "panels": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "FR",
+          "UK",
+          "US",
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-1",
+          "o-contrato-visual-mapa",
+          "o-silencio-da-justica"
+        ]
+      }
+    },
+    {
+      "id": "o-silencio-da-justica",
+      "slug": "o-silencio-da-justica",
+      "kind": "article",
+      "title": "O Silêncio da Justiça: Voz, Mutismo e a Purificação do Corpo Alegórico Feminino na Iconografia Jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "rascunho-avancado",
+      "summary": "Analisa voz, mutismo e purificacao do corpo alegorico feminino na iconografia juridica.",
+      "featured": true,
+      "tags": [
+        "silencio",
+        "mutismo",
+        "justitia"
+      ],
+      "headings": [
+        "O Silêncio da Justiça: Voz, Mutismo e a Purificação do Corpo Alegórico Feminino na Iconografia Jurídica",
+        "The Silence of Justice: Voice, Muteness, and the Purification of the Female Allegorical Body in Legal Iconography",
+        "1. Introdução: quando a Justiça perde a voz",
+        "2. Enquadramento teórico: voz, silêncio e a economia do ícone",
+        "2.1 A economia silenciosa da imagem soberana",
+        "2.2 Pathosformel e voz: o que Warburg não ouviu",
+        "3. Tipologia: cinco modos de vocalidade alegórica",
+        "3.1 A prosopopeia: a alegoria que fala",
+        "3.2 O grito: a alegoria que vocifera",
+        "3.3 A interpelação: quando mulheres reais falam pela alegoria",
+        "3.4 O decoro: a alegoria de boca fechada",
+        "3.5 A petrificação: a alegoria que não pode falar",
+        "4. A correlação silêncio–endurecimento",
+        "5. Proposta: o silenciamento como 11.º indicador",
+        "6. O Contrato Sexual Visual como contrato de silêncio",
+        "7. Considerações finais",
+        "Referências"
+      ],
+      "excerpt": "O Silêncio da Justiça: Voz, Mutismo e a Purificação do Corpo Alegórico Feminino na Iconografia Jurídica The Silence of Justice: Voice, Muteness, and the Purification of the Female Allegorical Body in Legal Iconography Ana Vanzin Programa de Pós-Graduação em Direito — Universidade",
+      "updatedAt": "2026-04-18",
+      "relations": {
+        "panels": [
+          2,
+          3,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "NL"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-7",
+          "a-materialidade-do-indeterminado",
+          "silence-index-article"
+        ]
+      }
+    },
+    {
+      "id": "pipeline-artigos-2026",
+      "slug": "pipeline-artigos-2026",
+      "kind": "plan",
+      "title": "Pipeline de Artigos — Abril a Junho 2026",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "ativo",
+      "summary": "Consolida a fila editorial dos artigos de 2026 e serve como ponte entre tese, atlas e publicacoes derivadas.",
+      "featured": false,
+      "tags": [
+        "pipeline",
+        "publicacao",
+        "planejamento"
+      ],
+      "headings": [
+        "Pipeline de Artigos — Abril a Junho 2026",
+        "Artigo A — Contrato Sexual Visual & endurecimento",
+        "Artigo B — Iconometria Jurídica Comparada",
+        "Artigo C — Nota Didática DIR410346",
+        "Ações Imediatas"
+      ],
+      "excerpt": "Pipeline de Artigos — Abril a Junho 2026 Semana 1 Semana 2 Semana 3 Semana 4 Semana 5 Semana 6 Semana 7 Semana 8 Artigo A Ideia ║ Outline Draft I Draft II Revisão Submissão —— —— Artigo B —— Ideia ║ Pesquisa Outline Draft I Draft II Revisão Submissão Artigo C Dados ║ Dados Síntes",
+      "updatedAt": "2026-04-18",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "plano-redacao",
+          "capitulo-8",
+          "o-contrato-visual"
+        ]
+      }
+    },
+    {
+      "id": "vrouwe-justitia-nao-e-uma-mulher",
+      "slug": "vrouwe-justitia-nao-e-uma-mulher",
+      "kind": "article",
+      "title": "Vrouwe Justitia não é uma mulher: purificação iconológica e crítica feminista da alegoria jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos",
+      "status": "peer-review-incorporado",
+      "summary": "Questiona a naturalizacao de Vrouwe Justitia como mulher e religa a alegoria juridica a processos de purificacao iconologica.",
+      "featured": true,
+      "tags": [
+        "justitia",
+        "purificacao",
+        "critica-feminista"
+      ],
+      "headings": [
+        "*Vrouwe Justitia* não é uma mulher: purificação iconológica e crítica feminista da alegoria jurídica",
+        "Resumo",
+        "1  Introdução: o problema do corpo de Justitia",
+        "2  A iconologia jurídica histórica: método e limites",
+        "2.1  Panofsky adaptado ao direito",
+        "2.2  O limite da legitimação",
+        "3  A venda: genealogia iconográfica de um dispositivo",
+        "3.1  Da sátira à convenção",
+        "3.2  A venda como tecnologia do corpo",
+        "4  Purificação iconológica: Latour, Haraway e o apagamento do feminino",
+        "4.1  Purificação à maneira de Latour",
+        "4.2  A deusa como anti-ciborgue",
+        "4.3  O contrato visual",
+        "5  Três imagens, três níveis: leituras do corpus ICONOCRACY",
+        "5.1  Imagem 1: A Justitia do Palais de Justice de Bruxelas (séc. XIX)",
+        "5.2  Imagem 2: A Justitia de Alfredo Ceschiatti, STF, Brasília (1961)",
+        "5.3  Imagem 3: Marianne-República com barrete frígio (França, séc. XIX)",
+        "5.4  Contraponto: onde a purificação falha",
+        "6  Conclusão: para uma iconologia jurídica feminista",
+        "Referências"
+      ],
+      "excerpt": "Vrouwe Justitia não é uma mulher: purificação iconológica e crítica feminista da alegoria jurídica Ana Vanzin [1] Resumo Este artigo propõe o conceito de purificação iconológica para designar a operação pela qual a iconografia jurídica moderna transforma o corpo feminino particul",
+      "updatedAt": "2026-03-30",
+      "relations": {
+        "panels": [
+          2,
+          3,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "NL",
+          "BE",
+          "FR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "a-materialidade-do-indeterminado",
+          "o-silencio-da-justica",
+          "capitulo-9"
+        ]
+      }
+    },
+    {
+      "id": "dialectica-iconocracia-corpo-universalidade",
+      "slug": "dialectica-iconocracia-corpo-universalidade",
+      "kind": "note",
+      "title": "Dialética ICONOCRACY — corpo feminino, purificação iconológica e universalidade jurídica",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Formula a contradicao entre corporeidade feminina e universalidade juridica a partir de uma dialetica da purificacao.",
+      "featured": true,
+      "tags": [
+        "dialetica",
+        "universalidade",
+        "purificacao"
+      ],
+      "headings": [
+        "Dialética ICONOCRACY — corpo feminino, purificação iconológica e universalidade jurídica",
+        "Escopo e materiais consultados",
+        "Phase 1 — Elenctic interview + research (inferida do manuscrito)",
+        "Contradição central identificada",
+        "Posição A inferida",
+        "Posição B inferida",
+        "Hidden question provisória",
+        "Phase 2 — Geração dos prompts dos Electric Monks",
+        "Framing correction de Monk A",
+        "Framing correction de Monk B",
+        "Phase 3 — Spawn dos Electric Monks",
+        "Monk A — tese central",
+        "Monk B — tese central",
+        "Resultado da fase 3",
+        "Phase 4 — Determinate Negation",
+        "4.0 Tensões internas dos monks",
+        "Monk A",
+        "Monk B",
+        "4.1 Contradição de superfície",
+        "4.2 Pressupostos compartilhados",
+        "4.3 Negação determinada",
+        "4.4 Hidden question refinada",
+        "4.6 Decomposição boydiana — insight emergente",
+        "Phase 5 — Sublation",
+        "Síntese original",
+        "O que essa síntese cancelava",
+        "O que preservava",
+        "O que elevava",
+        "Phase 6 — Validation by the Electric Monks + hostile auditor",
+        "Validação de Monk A",
+        "Validação de Monk B",
+        "Hostile auditor — achados principais",
+        "Efeito da validação",
+        "Síntese refinada pós-validação",
+        "O ganho desta formulação refinada",
+        "Phase 7 — Recursion",
+        "Melhor direção para Round 2",
+        "Outras direções já enfileiradas",
+        "Resultado final em uma frase",
+        "Utilidade desta dialética para a tese",
+        "Próximo passo sugerido"
+      ],
+      "excerpt": "Dialética ICONOCRACY — corpo feminino, purificação iconológica e universalidade jurídica Este documento registra uma execução completa da skill dialectic sobre uma tensão inferida diretamente dos materiais da tese em vault/tese/ .",
+      "updatedAt": "2026-04-10",
+      "relations": {
+        "panels": [
+          3,
+          7
+        ],
+        "regimes": [
+          "NORMATIVO"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "determinate-negation-corpo-universalizacao",
+          "sublation-corpo-universalizacao",
+          "capitulo-2"
+        ]
+      }
+    },
+    {
+      "id": "determinate-negation-corpo-universalizacao",
+      "slug": "determinate-negation-corpo-universalizacao",
+      "kind": "note",
+      "title": "Phase 4 — Determinate Negation",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Trabalha a negacao determinada entre corpo feminino concreto e sua abstracao universalizante no repertorio juridico.",
+      "featured": false,
+      "tags": [
+        "negacao-determinada",
+        "corpo",
+        "universalizacao"
+      ],
+      "headings": [
+        "Phase 4 — Determinate Negation",
+        "Síntese intuitiva inicial do orquestrador",
+        "4.0 Tensões internas — autossublimação de cada monk",
+        "Monk A — contradições internas",
+        "Monk B — contradições internas",
+        "4.1 Contradição de superfície",
+        "4.2 Pressupostos compartilhados",
+        "4.3 Negação determinada",
+        "Falha determinada de Monk A",
+        "Falha determinada de Monk B",
+        "Complementaridade das falhas",
+        "4.4 Hidden question",
+        "4.5 Intervenções laterais",
+        "4.6 Decomposição boydiana",
+        "Espaço genérico",
+        "Partes atômicas libertadas dos dois lados",
+        "Conexões emergentes",
+        "Insight emergente",
+        "4.7 Critérios da sublação",
+        "4.8 Nota metodológica sobre o hard stop do protocolo"
+      ],
+      "excerpt": "Phase 4 — Determinate Negation Data: 2026-04-10 Tema: corpo feminino, universalização jurídica e purificação iconológica Síntese intuitiva inicial do orquestrador A intuição preliminar, antes da análise formal, é que a iconocracia jurídica opera por um regime de conversibilidade",
+      "updatedAt": "2026-04-10",
+      "relations": {
+        "panels": [
+          3,
+          7
+        ],
+        "regimes": [
+          "NORMATIVO"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "dialectica-iconocracia-corpo-universalidade",
+          "sublation-corpo-universalizacao"
+        ]
+      }
+    },
+    {
+      "id": "dialectic-context-briefing",
+      "slug": "dialectic-context-briefing",
+      "kind": "brief",
+      "title": "Context Briefing — Dialética ICONOCRACY",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Resume o contexto da contradicao entre corporeidade constitutiva e purificacao abstrativa para orientar desdobramentos teoricos.",
+      "featured": false,
+      "tags": [
+        "briefing",
+        "dialetica",
+        "teoria"
+      ],
+      "headings": [
+        "Context Briefing — Dialética ICONOCRACY",
+        "1. Pergunta de fundo",
+        "2. Materiais consultados",
+        "3. Posição A — Corporeidade constitutiva",
+        "4. Posição B — Purificação abstrativa",
+        "5. Casos-limite que pressionam ambas as posições",
+        "5.1 Living Allegory Problem",
+        "5.2 Absence Corpus",
+        "6. Hipótese sobre a contradição profunda",
+        "7. Hidden question provisória",
+        "8. Elementos teóricos obrigatórios",
+        "9. Casos / exemplos de alta relevância",
+        "10. Diretriz para os Electric Monks",
+        "11. Critério de uma boa síntese",
+        "12. Intuição provisória do orquestrador"
+      ],
+      "excerpt": "Context Briefing — Dialética ICONOCRACY Data: 2026-04-10 Tema inferido: a contradição entre corporeidade constitutiva e purificação abstrativa na alegoria jurídica feminina.",
+      "updatedAt": "2026-04-10",
+      "relations": {
+        "panels": [
+          3
+        ],
+        "regimes": [
+          "NORMATIVO"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "dialectic-queue-iconocracy",
+          "dialectica-iconocracia-corpo-universalidade"
+        ]
+      }
+    },
+    {
+      "id": "dialectic-queue-iconocracy",
+      "slug": "dialectic-queue-iconocracy",
+      "kind": "note",
+      "title": "Dialectic Queue — ICONOCRACY",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Fila de problemas e tensoes conceituais ainda abertas no eixo corpo feminino, purificacao e universalidade juridica.",
+      "featured": false,
+      "tags": [
+        "fila",
+        "dialetica",
+        "problemas"
+      ],
+      "headings": [
+        "Dialectic Queue — ICONOCRACY",
+        "Explorado",
+        "Round 1",
+        "Fila de próximas contradições",
+        "1. Managed nonresolution",
+        "2. Stratified inclusion",
+        "3. Mechanisms of selection",
+        "4. Media specificity",
+        "5. Racialization of universality",
+        "6. Living allegory as stress test"
+      ],
+      "excerpt": "Dialectic Queue — ICONOCRACY Data: 2026-04-10 Tema inicial explorado: corpo feminino, purificação iconológica e universalidade jurídica Explorado Round 1 Status: explorado Contradição: O corpo feminino é constitutivo da autoridade jurídica moderna vs.",
+      "updatedAt": "2026-04-10",
+      "relations": {
+        "panels": [
+          3
+        ],
+        "regimes": [
+          "NORMATIVO"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "dialectic-context-briefing",
+          "sublation-corpo-universalizacao"
+        ]
+      }
+    },
+    {
+      "id": "sublation-corpo-universalizacao",
+      "slug": "sublation-corpo-universalizacao",
+      "kind": "note",
+      "title": "Phase 5 — Sublation (Aufhebung)",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Tenta superar a oposicao entre corpo e abstracao propondo uma leitura de Aufhebung para a alegoria juridica.",
+      "featured": false,
+      "tags": [
+        "sublacao",
+        "aufhebung",
+        "universalizacao"
+      ],
+      "headings": [
+        "Phase 5 — Sublation (Aufhebung)",
+        "A síntese",
+        "1. O conceito proposto",
+        "2. O que é cancelado",
+        "O que é cancelado em Monk A",
+        "O que é cancelado em Monk B",
+        "3. O que é preservado",
+        "De Monk A",
+        "De Monk B",
+        "4. O que é elevado",
+        "5. Como isso transforma a pergunta",
+        "6. Teste de reversibilidade (Boyd)",
+        "7. Same-arrangement test",
+        "8. Falsification / abduction test",
+        "9. Fecho do modelo atualizado",
+        "10. Novas contradições geradas",
+        "11. Avaliação frente à intuição inicial",
+        "12. Observação processual"
+      ],
+      "excerpt": "Phase 5 — Sublation (Aufhebung) Data: 2026-04-10 Tema: corpo feminino, purificação e universalidade jurídica A síntese A contradição entre os dois monks não se resolve dizendo que “o corpo importa” e “a purificação também importa”.",
+      "updatedAt": "2026-04-10",
+      "relations": {
+        "panels": [
+          3,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "dialectica-iconocracia-corpo-universalidade",
+          "determinate-negation-corpo-universalizacao"
+        ]
+      }
+    },
+    {
+      "id": "absence-corpus",
+      "slug": "absence-corpus",
+      "kind": "note",
+      "title": "The Absence Corpus — Structured Negatives",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Propõe um corpus das ausencias para tornar visiveis negativos estruturais do repertorio iconografico.",
+      "featured": true,
+      "tags": [
+        "ausencia",
+        "corpus",
+        "negativos"
+      ],
+      "headings": [
+        "The Absence Corpus — Structured Negatives",
+        "Core idea",
+        "Structured absences by category",
+        "Table format for thesis",
+        "Connection to BE-CONGO-1912"
+      ],
+      "excerpt": "The Absence Corpus — Structured Negatives Core idea Systematic study of what's NOT in the corpus: 106 items, zero Black allegories of Justice, zero Indigenous Mariannes, zero male Justices.",
+      "updatedAt": "2026-04-03",
+      "relations": {
+        "panels": [
+          7,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-3",
+          "capitulo-5",
+          "living-allegory-problem"
+        ]
+      }
+    },
+    {
+      "id": "haptic-dimension",
+      "slug": "haptic-dimension",
+      "kind": "note",
+      "title": "The Haptic Dimension — Touched Allegories",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Explora a dimensao tatil da alegoria em moedas e a circulacao corporal do feminino soberano.",
+      "featured": false,
+      "tags": [
+        "haptico",
+        "moeda",
+        "circulacao"
+      ],
+      "headings": [
+        "The Haptic Dimension — Touched Allegories",
+        "Core idea",
+        "Cases",
+        "Theoretical potential"
+      ],
+      "excerpt": "The Haptic Dimension — Touched Allegories Core idea Coins are TOUCHED.",
+      "updatedAt": "2026-04-03",
+      "relations": {
+        "panels": [
+          5
+        ],
+        "regimes": [
+          "FUNDACIONAL",
+          "NORMATIVO"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "capitulo-5",
+          "imagens-da-nacao"
+        ]
+      }
+    },
+    {
+      "id": "january-8-epilogue",
+      "slug": "january-8-epilogue",
+      "kind": "note",
+      "title": "January 8 Epilogue — Iconoclasm of the Justiça",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Lê o ataque de 8 de janeiro a Justica de Ceschiatti como epilogo iconoclasta da tese.",
+      "featured": true,
+      "tags": [
+        "8-de-janeiro",
+        "iconoclastia",
+        "brasilia"
+      ],
+      "headings": [
+        "January 8 Epilogue — Iconoclasm of the Justiça",
+        "Core idea",
+        "Symmetry",
+        "Thesis closing"
+      ],
+      "excerpt": "January 8 Epilogue — Iconoclasm of the Justiça Core idea BR-009 (Ceschiatti's Justiça, STF Brasília) was attacked and damaged on January 8, 2023.",
+      "updatedAt": "2026-04-03",
+      "relations": {
+        "panels": [
+          8
+        ],
+        "regimes": [
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR"
+        ],
+        "corpusIds": [
+          "BR-009"
+        ],
+        "docs": [
+          "iconocracia-tropical",
+          "capitulo-7",
+          "conclusao"
+        ]
+      }
+    },
+    {
+      "id": "living-allegory-problem",
+      "slug": "living-allegory-problem",
+      "kind": "note",
+      "title": "The Living Allegory Problem",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Identifica os casos em que mulheres reais passam a funcionar como alegorias vivas e desestabilizam o modelo classico.",
+      "featured": true,
+      "tags": [
+        "alegoria-viva",
+        "corpo-real",
+        "desestabilizacao"
+      ],
+      "headings": [
+        "The Living Allegory Problem",
+        "Core idea",
+        "Cases",
+        "Theoretical question",
+        "Possible title"
+      ],
+      "excerpt": "The Living Allegory Problem Core idea Three items broke the allegory/reality barrier: real women functioning AS allegories.",
+      "updatedAt": "2026-04-03",
+      "relations": {
+        "panels": [
+          8
+        ],
+        "regimes": [
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "US"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "absence-corpus",
+          "meta-reflexive-layer",
+          "capitulo-7"
+        ]
+      }
+    },
+    {
+      "id": "meta-reflexive-layer",
+      "slug": "meta-reflexive-layer",
+      "kind": "note",
+      "title": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "ativo",
+      "summary": "Abre uma camada meta-reflexiva sobre o proprio olhar algoritmico que atravessa a escrita e a analise visual da tese.",
+      "featured": false,
+      "tags": [
+        "ia",
+        "olhar",
+        "meta-reflexao"
+      ],
+      "headings": [
+        "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies",
+        "Core idea",
+        "Questions",
+        "Methodological note for Cap. 2"
+      ],
+      "excerpt": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies Core idea This thesis about the gaze on allegorical female bodies is being written with an AI that performed 60 visual analyses of those same bodies in a single day.",
+      "updatedAt": "2026-04-03",
+      "relations": {
+        "panels": [
+          8
+        ],
+        "regimes": [
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "living-allegory-problem",
+          "sessao-nlp-2026-04-08"
+        ]
+      }
+    },
+    {
+      "id": "silence-index-article",
+      "slug": "silence-index-article",
+      "kind": "proposal",
+      "title": "The Silence Index — Potential Article",
+      "section": "ideas",
+      "sectionLabel": "Ideias",
+      "status": "proposta",
+      "summary": "Esboca um artigo possivel sobre quais alegorias falam e quais permanecem silenciosas no corpus.",
+      "featured": true,
+      "tags": [
+        "silence-index",
+        "artigo",
+        "voz"
+      ],
+      "headings": [
+        "The Silence Index — Potential Article",
+        "Core idea",
+        "Evidence from the corpus",
+        "Thesis argument",
+        "Potential 11th indicator?",
+        "Possible title",
+        "Connection to existing theory"
+      ],
+      "excerpt": "The Silence Index — Potential Article Core idea Map which allegories SPEAK vs.",
+      "updatedAt": "2026-04-03",
+      "relations": {
+        "panels": [
+          2,
+          8
+        ],
+        "regimes": [
+          "NORMATIVO",
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [
+          "BR",
+          "FR",
+          "UK"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "o-silencio-da-justica",
+          "capitulo-6",
+          "capitulo-7"
+        ]
+      }
+    },
+    {
+      "id": "leitura-antropologia-do-ciborgue",
+      "slug": "leitura-antropologia-do-ciborgue",
+      "kind": "reading",
+      "title": "Antropologia do Ciborgue: As vertigens do pós-humano",
+      "section": "readings",
+      "sectionLabel": "Leituras",
+      "status": "fichamento",
+      "summary": "Fichamento sobre o pos-humano e o ciborgue como horizonte teorico para deslocar corpo, tecnica e representacao.",
+      "featured": true,
+      "tags": [
+        "leitura",
+        "pos-humano",
+        "ciborgue"
+      ],
+      "headings": [
+        "Antropologia do Ciborgue: As vertigens do pós-humano",
+        "Por que ler",
+        "Textos da coletânea",
+        "Conceitos-chave",
+        "Haraway × Latour: o operador \"purificação\"",
+        "Passagens a marcar",
+        "Conexões com a tese ICONOCRACIA",
+        "Diálogos teóricos a desenvolver",
+        "** Crítica a MacKinnon - p. 46 - \"reducionismo radical\", Donna Haraway afirma que a teoria de MacKinnon não é, de fato, o feminismo radical, per se, nem que assim se pretende, porém afirma que a \"fábula\" de MacKinnon elimina a concepção humanista do sujeito revolucionário em prol de sua finalidade (a unidade política das mulheres.)  \nEnquanto o feminismo marxista/socialista posiciona a categoria trabalho ao centro do debate, MacKinnon centra a discussão nas categorias sexo/gênero. Para Donna Haraway, essa estratégia analítica cria ontologicamente \"um não-ser\". \nHaraway afirma que a teoria de consciência pautada na experiência \"das mulheres\" firmada por MacKinnon cria uma um modelo em que o desejo do outro e não o trabalho de produção do eu torna-se a origem da mulher. \n\"A prática feminista é, nessa perspectiva [de MacKinnon] a construção dessa forma de cosnciência, isto é, o autoconhecimento de um eu-que-não-é.\". \n\tHaraway afirma que este racícionio faz com que a violência sexual (entre outras experiências \"das mulheres\") reduza o feminismo. A apropriação sexual tem um status epistemológico tal qual o do trabalho para o feminismo marxista.",
+        "Citação ABNT",
+        "Próximos passos"
+      ],
+      "excerpt": "Antropologia do Ciborgue: As vertigens do pós-humano Organização e tradução: Tomaz Tadeu da Silva Editora: Autêntica (2ª ed.) · Série Textos Singulares Por que ler Fornece o vocabulário crítico para nomear o que a iconologia de Panofsky não pergunta: o que acontece com o corpo fe",
+      "updatedAt": "2026-04-02",
+      "relations": {
+        "panels": [
+          8
+        ],
+        "regimes": [
+          "CONTRA_ALEGORIA"
+        ],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "meta-reflexive-layer",
+          "living-allegory-problem"
+        ]
+      }
+    },
+    {
+      "id": "legal-bert-chalkidis",
+      "slug": "legal-bert-chalkidis",
+      "kind": "paper",
+      "title": "LEGAL-BERT: The Muppets straight out of Law School",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "fichamento",
+      "summary": "Resume o Legal-BERT e ajuda a situar modelos de linguagem juridicos dentro da estrategia metodologica da tese.",
+      "featured": false,
+      "tags": [
+        "legal-bert",
+        "nlp",
+        "linguagem-juridica"
+      ],
+      "headings": [
+        "Referência ABNT NBR 6023:2025",
+        "Síntese",
+        "Análise crítica",
+        "Citações relevantes",
+        "Conexões com a tese"
+      ],
+      "excerpt": "Referência ABNT NBR 6023:2025 CHALKIDIS, Ilias; FERGADIOTIS, Manos; MALAKASIOTIS, Prodromos; ALETRAS, Nikolaos; ANDROUTSOPOULOS, Ion.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "justino-semantic-retrieval",
+          "bertimbau",
+          "sessao-nlp-2026-04-08"
+        ]
+      }
+    },
+    {
+      "id": "justino-semantic-retrieval",
+      "slug": "justino-semantic-retrieval",
+      "kind": "paper",
+      "title": "Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "fichamento",
+      "summary": "Avalia modelos BERT para recuperacao semantica em documentos juridicos longos em portugues brasileiro.",
+      "featured": true,
+      "tags": [
+        "recuperacao-semantica",
+        "bert",
+        "documentos-juridicos"
+      ],
+      "headings": [
+        "Referência ABNT NBR 6023:2025",
+        "Síntese",
+        "Análise crítica",
+        "Citações relevantes",
+        "Conexões com a tese"
+      ],
+      "excerpt": "Referência ABNT NBR 6023:2025 JUSTINO, A.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "legal-bert-chalkidis",
+          "bertimbau",
+          "sessao-nlp-2026-04-08"
+        ]
+      }
+    },
+    {
+      "id": "helbert-lima",
+      "slug": "helbert-lima",
+      "kind": "paper",
+      "title": "HelBERT: A BERT-Based Pretraining Model for Public Procurement Tasks in Portuguese",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "fichamento",
+      "summary": "Fichamento de HelBERT como referencia recente de pretraining juridico em portugues.",
+      "featured": false,
+      "tags": [
+        "helbert",
+        "pretraining",
+        "portugues"
+      ],
+      "headings": [
+        "Referência ABNT NBR 6023:2025",
+        "Síntese",
+        "Análise crítica",
+        "Citações relevantes",
+        "Conexões com a tese"
+      ],
+      "excerpt": "Referência ABNT NBR 6023:2025 LIMA, Weslley; SILVA, Victor; SILVA, Jasson; RABELO, R.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "bertimbau",
+          "justino-semantic-retrieval"
+        ]
+      }
+    },
+    {
+      "id": "oliveira-nascimento-similarities",
+      "slug": "oliveira-nascimento-similarities",
+      "kind": "paper",
+      "title": "Analysing similarities between legal court documents using natural language processing approaches based on Transformers",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "fichamento",
+      "summary": "Mapeia abordagens de similaridade entre documentos juridicos brasileiros com Transformers e serve de ponte para a busca editorial.",
+      "featured": false,
+      "tags": [
+        "similaridade",
+        "transformers",
+        "brasil"
+      ],
+      "headings": [
+        "Referência ABNT NBR 6023:2025",
+        "Síntese",
+        "Análise crítica",
+        "Citações relevantes",
+        "Conexões com a tese"
+      ],
+      "excerpt": "Referência ABNT NBR 6023:2025 OLIVEIRA, Raphael Souza de; NASCIMENTO, Erick Giovani Sperandio.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "justino-semantic-retrieval",
+          "legal-bert-chalkidis"
+        ]
+      }
+    },
+    {
+      "id": "qi-stanza",
+      "slug": "qi-stanza",
+      "kind": "paper",
+      "title": "Stanza: A Python Natural Language Processing Toolkit for Many Human Languages",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "fichamento",
+      "summary": "Referencia Stanza como toolkit linguistico de apoio para anotacao e processamento textual multilingue.",
+      "featured": false,
+      "tags": [
+        "stanza",
+        "toolkit",
+        "processamento-textual"
+      ],
+      "headings": [
+        "Referência ABNT NBR 6023:2025",
+        "Síntese",
+        "Análise crítica",
+        "Citações relevantes",
+        "Conexões com a tese"
+      ],
+      "excerpt": "Referência ABNT NBR 6023:2025 QI, Peng; ZHANG, Yuhao; ZHANG, Yuhui; BOLTON, Jason; MANNING, Christopher D.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "sessao-nlp-2026-04-08"
+        ]
+      }
+    },
+    {
+      "id": "sessao-nlp-2026-04-08",
+      "slug": "sessao-nlp-2026-04-08",
+      "kind": "session",
+      "title": "sessao-nlp-2026-04-08",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "ativo",
+      "summary": "Reune a sessao de fichamentos sobre metodologia digital do corpus e organiza o estado da arte instrumental.",
+      "featured": true,
+      "tags": [
+        "sessao-nlp",
+        "metodologia-digital",
+        "corpus"
+      ],
+      "headings": [
+        "Resumo da sessão",
+        "Fichamentos produzidos",
+        "Linha do tempo dos modelos PT-BR",
+        "Pipeline recomendado para o `iconocracy-corpus`",
+        "Conceito-chave transversal: domain shift",
+        "Lacunas identificadas",
+        "Próximas buscas sugeridas"
+      ],
+      "excerpt": "Resumo da sessão Esta sessão fichei a literatura acadêmica central sobre frameworks de processamento de linguagem natural (PLN) aplicados a corpus jurídico em português brasileiro.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [],
+        "corpusIds": [],
+        "docs": [
+          "legal-bert-chalkidis",
+          "justino-semantic-retrieval",
+          "meta-reflexive-layer"
+        ]
+      }
+    },
+    {
+      "id": "bertimbau",
+      "slug": "bertimbau",
+      "kind": "paper",
+      "title": "BERTimbau: Pretrained BERT Models for Brazilian Portuguese",
+      "section": "methodology",
+      "sectionLabel": "Metodologia",
+      "status": "fichamento",
+      "summary": "Situa o BERTimbau como base para tarefas em portugues brasileiro relevantes ao pipeline editorial e analitico.",
+      "featured": false,
+      "tags": [
+        "bertimbau",
+        "portugues-brasileiro",
+        "embeddings"
+      ],
+      "headings": [
+        "Referência ABNT NBR 6023:2025",
+        "Síntese",
+        "Análise crítica",
+        "Citações relevantes",
+        "Conexões com a tese"
+      ],
+      "excerpt": "Referência ABNT NBR 6023:2025 SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto.",
+      "updatedAt": "2026-04-08",
+      "relations": {
+        "panels": [],
+        "regimes": [],
+        "countries": [
+          "BR"
+        ],
+        "corpusIds": [],
+        "docs": [
+          "justino-semantic-retrieval",
+          "helbert-lima"
+        ]
+      }
+    }
+  ]
+}

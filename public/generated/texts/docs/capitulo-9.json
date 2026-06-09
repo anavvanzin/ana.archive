@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "id": "capitulo-9",
+    "slug": "capitulo-9",
+    "kind": "chapter",
+    "title": "Os 8 Painéis do Atlas Iconocrático",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "esqueleto",
+    "summary": "Desdobra os oito paineis do atlas como sequencia comparativa para a sobrevivencia das formas juridicas femininas.",
+    "featured": true,
+    "tags": [
+      "atlas-iconocratico",
+      "paineis",
+      "comparacao"
+    ],
+    "sourcePath": "capitulo-9.md",
+    "updatedAt": "2026-03-23",
+    "excerpt": "Capítulo 9 — Os 8 Painéis do Atlas Iconocrático 9.1 — Painel I: GÊNESE 9.2 — Painel II: JUSTITIA 9.3 — Painel III: DOMESTICAÇÃO 9.4 — Painel IV: endurecimento 9.5 — Painel V: PEDRA E BRONZE 9.6 — Painel VI: BALANÇA E IMPÉRIO 9.7 — Painel VII: BRANQUITUDE 9.8 — Painel VIII: FISSUR",
+    "wordCount": 53,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regimes": [
+        "FUNDACIONAL",
+        "NORMATIVO",
+        "MILITAR",
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "UK",
+        "US",
+        "DE",
+        "BE"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-8",
+        "imagens-da-nacao",
+        "vrouwe-justitia-nao-e-uma-mulher"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "capitulo-9-os-8-paineis-do-atlas-iconocratico",
+      "level": 1,
+      "text": "Capítulo 9 — Os 8 Painéis do Atlas Iconocrático"
+    },
+    {
+      "id": "9-1-painel-i-genese",
+      "level": 2,
+      "text": "9.1 — Painel I: GÊNESE"
+    },
+    {
+      "id": "9-2-painel-ii-justitia",
+      "level": 2,
+      "text": "9.2 — Painel II: JUSTITIA"
+    },
+    {
+      "id": "9-3-painel-iii-domesticacao",
+      "level": 2,
+      "text": "9.3 — Painel III: DOMESTICAÇÃO"
+    },
+    {
+      "id": "9-4-painel-iv-endurecimento",
+      "level": 2,
+      "text": "9.4 — Painel IV: endurecimento"
+    },
+    {
+      "id": "9-5-painel-v-pedra-e-bronze",
+      "level": 2,
+      "text": "9.5 — Painel V: PEDRA E BRONZE"
+    },
+    {
+      "id": "9-6-painel-vi-balanca-e-imperio",
+      "level": 2,
+      "text": "9.6 — Painel VI: BALANÇA E IMPÉRIO"
+    },
+    {
+      "id": "9-7-painel-vii-branquitude",
+      "level": 2,
+      "text": "9.7 — Painel VII: BRANQUITUDE"
+    },
+    {
+      "id": "9-8-painel-viii-fissuras",
+      "level": 2,
+      "text": "9.8 — Painel VIII: FISSURAS"
+    }
+  ],
+  "html": "<h1 id=\"capitulo-9-os-8-paineis-do-atlas-iconocratico\" tabindex=\"-1\">Capítulo 9 — Os 8 Painéis do Atlas Iconocrático</h1>\n<h2 id=\"9-1-painel-i-genese\" tabindex=\"-1\">9.1 — Painel I: GÊNESE</h2>\n<h2 id=\"9-2-painel-ii-justitia\" tabindex=\"-1\">9.2 — Painel II: JUSTITIA</h2>\n<h2 id=\"9-3-painel-iii-domesticacao\" tabindex=\"-1\">9.3 — Painel III: DOMESTICAÇÃO</h2>\n<h2 id=\"9-4-painel-iv-endurecimento\" tabindex=\"-1\">9.4 — Painel IV: endurecimento</h2>\n<h2 id=\"9-5-painel-v-pedra-e-bronze\" tabindex=\"-1\">9.5 — Painel V: PEDRA E BRONZE</h2>\n<h2 id=\"9-6-painel-vi-balanca-e-imperio\" tabindex=\"-1\">9.6 — Painel VI: BALANÇA E IMPÉRIO</h2>\n<h2 id=\"9-7-painel-vii-branquitude\" tabindex=\"-1\">9.7 — Painel VII: BRANQUITUDE</h2>\n<h2 id=\"9-8-painel-viii-fissuras\" tabindex=\"-1\">9.8 — Painel VIII: FISSURAS</h2>\n",
+  "plainText": "Capítulo 9 — Os 8 Painéis do Atlas Iconocrático 9.1 — Painel I: GÊNESE 9.2 — Painel II: JUSTITIA 9.3 — Painel III: DOMESTICAÇÃO 9.4 — Painel IV: endurecimento 9.5 — Painel V: PEDRA E BRONZE 9.6 — Painel VI: BALANÇA E IMPÉRIO 9.7 — Painel VII: BRANQUITUDE 9.8 — Painel VIII: FISSURAS",
+  "excerpt": "Capítulo 9 — Os 8 Painéis do Atlas Iconocrático 9.1 — Painel I: GÊNESE 9.2 — Painel II: JUSTITIA 9.3 — Painel III: DOMESTICAÇÃO 9.4 — Painel IV: endurecimento 9.5 — Painel V: PEDRA E BRONZE 9.6 — Painel VI: BALANÇA E IMPÉRIO 9.7 — Painel VII: BRANQUITUDE 9.8 — Painel VIII: FISSUR",
+  "chunks": [],
+  "backlinks": [
+    {
+      "slug": "capitulo-8",
+      "title": "O Atlas Iconocrático: Princípios e Arquitetura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "conclusao",
+      "title": "Conclusão",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "imagens-da-nacao",
+      "title": "Imagens da 'Nação' na Iconografia Jurídica Moderna: Germania, Britannia, Marianne e o Uso Simbólico do Feminino na Legitimação do Poder",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    },
+    {
+      "slug": "vrouwe-justitia-nao-e-uma-mulher",
+      "title": "Vrouwe Justitia não é uma mulher: purificação iconológica e crítica feminista da alegoria jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "id": "legal-bert-chalkidis",
+    "slug": "legal-bert-chalkidis",
+    "kind": "paper",
+    "title": "LEGAL-BERT: The Muppets straight out of Law School",
+    "section": "methodology",
+    "sectionLabel": "Metodologia",
+    "status": "fichamento",
+    "summary": "Resume o Legal-BERT e ajuda a situar modelos de linguagem juridicos dentro da estrategia metodologica da tese.",
+    "featured": false,
+    "tags": [
+      "legal-bert",
+      "nlp",
+      "linguagem-juridica"
+    ],
+    "sourcePath": "metodologia-nlp/CHALKIDIS et al — Legal-BERT Preparing the Muppets for Court (2020).md",
+    "updatedAt": "2026-04-08",
+    "excerpt": "Referência ABNT NBR 6023:2025 CHALKIDIS, Ilias; FERGADIOTIS, Manos; MALAKASIOTIS, Prodromos; ALETRAS, Nikolaos; ANDROUTSOPOULOS, Ion.",
+    "wordCount": 670,
+    "readingMinutes": 3,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [],
+      "corpusIds": [],
+      "docs": [
+        "justino-semantic-retrieval",
+        "bertimbau",
+        "sessao-nlp-2026-04-08"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "referencia-abnt-nbr-6023-2025",
+      "level": 2,
+      "text": "Referência ABNT NBR 6023:2025"
+    },
+    {
+      "id": "sintese",
+      "level": 2,
+      "text": "Síntese"
+    },
+    {
+      "id": "analise-critica",
+      "level": 2,
+      "text": "Análise crítica"
+    },
+    {
+      "id": "citacoes-relevantes",
+      "level": 2,
+      "text": "Citações relevantes"
+    },
+    {
+      "id": "conexoes-com-a-tese",
+      "level": 2,
+      "text": "Conexões com a tese"
+    }
+  ],
+  "html": "<h2 id=\"referencia-abnt-nbr-6023-2025\" tabindex=\"-1\">Referência ABNT NBR 6023:2025</h2>\n<p>CHALKIDIS, Ilias; FERGADIOTIS, Manos; MALAKASIOTIS, Prodromos; ALETRAS, Nikolaos; ANDROUTSOPOULOS, Ion. LEGAL-BERT: The Muppets straight out of Law School. In: <strong>Findings of the Association for Computational Linguistics: EMNLP 2020</strong>. [S. l.]: Association for Computational Linguistics, 2020. p. 2898-2904. DOI: 10.18653/v1/2020.findings-emnlp.261. Disponível em: <a href=\"https://aclanthology.org/2020.findings-emnlp.261\" target=\"_blank\" rel=\"noopener noreferrer\">https://aclanthology.org/2020.findings-emnlp.261</a>. Acesso em: 8 abr. 2026.</p>\n<hr>\n<h2 id=\"sintese\" tabindex=\"-1\">Síntese</h2>\n<p>O artigo introduz o LEGAL-BERT, uma família de modelos BERT especializados em texto jurídico em língua inglesa. O argumento central é que o BERT genérico, pré-treinado sobre Wikipedia e BookCorpus, carece das representações linguísticas necessárias para processar eficientemente documentos legais, cuja linguagem é altamente formalizada, repleta de terminologia especializada e estruturalmente distinta da prosa geral. Os autores exploram três estratégias de especialização: (a) uso direto do BERT original (baseline); (b) adaptação por pré-treinamento adicional em corpus jurídico (<em>domain-adaptive pretraining</em>); e (c) pré-treinamento completo desde o início em corpus jurídico (<em>pretraining from scratch</em>).</p>\n<p>O corpus de treinamento legal compilado pelos autores abrange aproximadamente 12 GB de texto, incluindo legislação europeia (EUR-Lex), decisões do Tribunal Europeu dos Direitos Humanos (ECHR) e contratos comerciais americanos (SEC filings). Os modelos são avaliados em três tarefas de downstream: classificação multi-label de legislação da UE (EURLEX57K), análise de obrigações contratuais (ContractNLI) e detecção de violações de direitos humanos (ECHR). Em todas as tarefas, os modelos LEGAL-BERT superam o BERT genérico e o RoBERTa, com ganhos que chegam a 5 pontos percentuais em F1.</p>\n<p>O conceito operacional mais relevante do artigo é o de <em>domain shift</em>: a hipótese, confirmada experimentalmente, de que a distância entre o texto de pré-treinamento de um modelo de linguagem e o texto de inferência determina diretamente a qualidade das representações produzidas. Quanto mais o domínio do corpus de aplicação se afasta do corpus de treinamento, pior o desempenho.</p>\n<hr>\n<h2 id=\"analise-critica\" tabindex=\"-1\">Análise crítica</h2>\n<p>O LEGAL-BERT é o antecedente direto do Legal-BERTimbau e do HelBERT, suas variantes para o português jurídico. Para o <code>iconocracy-corpus</code>, o artigo importa menos como ferramenta direta — é treinado em inglês — e mais como enquadramento metodológico: ele justifica teoricamente por que a escolha do modelo de linguagem é uma decisão metodológica de primeira ordem, não um detalhe técnico substituível.</p>\n<p>O argumento do <em>domain shift</em> tem um corolário importante para a tese: textos jurídicos históricos do século XIX constituem um domínio duplamente deslocado em relação ao treinamento de qualquer modelo contemporâneo, tanto pelo idioma histórico quanto pela distância temporal. O corpus de documentação do <code>iconocracy-corpus</code> envolve legislação imperial, jurisprudência oitocentista e iconografia acompanhada de legenda; nenhum dos modelos disponíveis foi pré-treinado sobre este tipo específico de texto. Isso não inviabiliza o uso de modelos BERT, mas exige cautela na interpretação dos resultados e possivelmente a construção de um conjunto de avaliação anotado manualmente para validar as predições do modelo sobre o corpus histórico.</p>\n<p>Uma contribuição metodológica secundária do artigo é a proposta de avaliar modelos em múltiplas tarefas de NLP jurídico em vez de em tarefa única, o que sugere uma bateria de avaliação para validar o pipeline do <code>iconocracy-corpus</code>: não apenas NER de entidades alegóricas, mas também classificação de documentos por suporte (moeda, selo, monumento) e similaridade semântica entre legendas iconográficas de períodos distintos.</p>\n<hr>\n<h2 id=\"citacoes-relevantes\" tabindex=\"-1\">Citações relevantes</h2>\n<blockquote>\n<p>&quot;We present LEGAL-BERT, a family of BERT models for the legal domain, intended to assist legal NLP research, computational law, and legal technology applications.&quot; (p. 2898)</p>\n</blockquote>\n<blockquote>\n<p>&quot;Legal texts are written in a particular style and contain many domain-specific terms that are not covered by BERT's vocabulary.&quot; (p. 2899)</p>\n</blockquote>\n<blockquote>\n<p>&quot;Domain-specific pretraining leads to significant improvements over the general-purpose BERT model across all tasks.&quot; (p. 2902)</p>\n</blockquote>\n<hr>\n<h2 id=\"conexoes-com-a-tese\" tabindex=\"-1\">Conexões com a tese</h2>\n<ul>\n<li>Referência metodológica para justificar a escolha do Legal-BERTimbau em detrimento do BERTimbau genérico ao processar textos doutrinários do corpus</li>\n<li>O conceito de <em>domain shift</em> nomeia o principal risco metodológico do uso de NLP em corpus histórico-jurídico do século XIX</li>\n<li>Para textos em inglês (documentos britânicos sobre Britannia, contratos coloniais americanos), o próprio LEGAL-BERT é aplicável diretamente</li>\n<li>Ver discussão paralela em LIMA et al — HelBERT (2026) e JUSTINO et al — BERT semantic retrieval (2025)</li>\n</ul>\n",
+  "plainText": "Referência ABNT NBR 6023:2025 CHALKIDIS, Ilias; FERGADIOTIS, Manos; MALAKASIOTIS, Prodromos; ALETRAS, Nikolaos; ANDROUTSOPOULOS, Ion. LEGAL-BERT: The Muppets straight out of Law School. In: Findings of the Association for Computational Linguistics: EMNLP 2020 . [S. l.]: Association for Computational Linguistics, 2020. p. 2898-2904. DOI: 10.18653/v1/2020.findings-emnlp.261. Disponível em: https://aclanthology.org/2020.findings-emnlp.261 . Acesso em: 8 abr. 2026. Síntese O artigo introduz o LEGAL-BERT, uma família de modelos BERT especializados em texto jurídico em língua inglesa. O argumento central é que o BERT genérico, pré-treinado sobre Wikipedia e BookCorpus, carece das representações linguísticas necessárias para processar eficientemente documentos legais, cuja linguagem é altamente formalizada, repleta de terminologia especializada e estruturalmente distinta da prosa geral. Os autores exploram três estratégias de especialização: (a) uso direto do BERT original (baseline); (b) adaptação por pré-treinamento adicional em corpus jurídico ( domain-adaptive pretraining ); e (c) pré-treinamento completo desde o início em corpus jurídico ( pretraining from scratch ). O corpus de treinamento legal compilado pelos autores abrange aproximadamente 12 GB de texto, incluindo legislação europeia (EUR-Lex), decisões do Tribunal Europeu dos Direitos Humanos (ECHR) e contratos comerciais americanos (SEC filings). Os modelos são avaliados em três tarefas de downstream: classificação multi-label de legislação da UE (EURLEX57K), análise de obrigações contratuais (ContractNLI) e detecção de violações de direitos humanos (ECHR). Em todas as tarefas, os modelos LEGAL-BERT superam o BERT genérico e o RoBERTa, com ganhos que chegam a 5 pontos percentuais em F1. O conceito operacional mais relevante do artigo é o de domain shift : a hipótese, confirmada experimentalmente, de que a distância entre o texto de pré-treinamento de um modelo de linguagem e o texto de inferência determina diretamente a qualidade das representações produzidas. Quanto mais o domínio do corpus de aplicação se afasta do corpus de treinamento, pior o desempenho. Análise crítica O LEGAL-BERT é o antecedente direto do Legal-BERTimbau e do HelBERT, suas variantes para o português jurídico. Para o iconocracy-corpus , o artigo importa menos como ferramenta direta — é treinado em inglês — e mais como enquadramento metodológico: ele justifica teoricamente por que a escolha do modelo de linguagem é uma decisão metodológica de primeira ordem, não um detalhe técnico substituível. O argumento do domain shift tem um corolário importante para a tese: textos jurídicos históricos do século XIX constituem um domínio duplamente deslocado em relação ao treinamento de qualquer modelo contemporâneo, tanto pelo idioma histórico quanto pela distância temporal. O corpus de documentação do iconocracy-corpus envolve legislação imperial, jurisprudência oitocentista e iconografia acompanhada de legenda; nenhum dos modelos disponíveis foi pré-treinado sobre este tipo específico de texto. Isso não inviabiliza o uso de modelos BERT, mas exige cautela na interpretação dos resultados e possivelmente a construção de um conjunto de avaliação anotado manualmente para validar as predições do modelo sobre o corpus histórico. Uma contribuição metodológica secundária do artigo é a proposta de avaliar modelos em múltiplas tarefas de NLP jurídico em vez de em tarefa única, o que sugere uma bateria de avaliação para validar o pipeline do iconocracy-corpus : não apenas NER de entidades alegóricas, mas também classificação de documentos por suporte (moeda, selo, monumento) e similaridade semântica entre legendas iconográficas de períodos distintos. Citações relevantes \"We present LEGAL-BERT, a family of BERT models for the legal domain, intended to assist legal NLP research, computational law, and legal technology applications.\" (p. 2898) \"Legal texts are written in a particular style and contain many domain-specific terms that are not covered by BERT's vocabulary.\" (p. 2899) \"Domain-specific pretraining leads to significant improvements over the general-purpose BERT model across all tasks.\" (p. 2902) Conexões com a tese Referência metodológica para justificar a escolha do Legal-BERTimbau em detrimento do BERTimbau genérico ao processar textos doutrinários do corpus O conceito de domain shift nomeia o principal risco metodológico do uso de NLP em corpus histórico-jurídico do século XIX Para textos em inglês (documentos britânicos sobre Britannia, contratos coloniais americanos), o próprio LEGAL-BERT é aplicável diretamente Ver discussão paralela em LIMA et al — HelBERT (2026) e JUSTINO et al — BERT semantic retrieval (2025)",
+  "excerpt": "Referência ABNT NBR 6023:2025 CHALKIDIS, Ilias; FERGADIOTIS, Manos; MALAKASIOTIS, Prodromos; ALETRAS, Nikolaos; ANDROUTSOPOULOS, Ion.",
+  "chunks": [
+    {
+      "id": "legal-bert-chalkidis::0",
+      "heading": "Referência ABNT NBR 6023:2025",
+      "index": 0,
+      "text": "CHALKIDIS, Ilias; FERGADIOTIS, Manos; MALAKASIOTIS, Prodromos; ALETRAS, Nikolaos; ANDROUTSOPOULOS, Ion. LEGAL BERT: The Muppets straight out of Law School. In: Findings of the Association for Computational Linguistics: EMNLP 2020 . [S. l.]: Association for Computational Linguistics, 2020. p. 2898 2904. DOI: 10.18653/v1/2020.findings emnlp.261. Disponível em: https://aclanthology.org/2020.findings emnlp.261. Acesso em: 8 abr. 2026.",
+      "wordCount": 52
+    },
+    {
+      "id": "legal-bert-chalkidis::0",
+      "heading": "Síntese",
+      "index": 0,
+      "text": "O artigo introduz o LEGAL BERT, uma família de modelos BERT especializados em texto jurídico em língua inglesa. O argumento central é que o BERT genérico, pré treinado sobre Wikipedia e BookCorpus, carece das representações linguísticas necessárias para processar eficientemente documentos legais, cuja linguagem é altamente formalizada, repleta de terminologia especializada e estruturalmente distinta da prosa geral. Os autores exploram três estratégias de especialização: (a) uso direto do BERT original (baseline); (b) adaptação por pré treinamento adicional em corpus jurídico ( domain adaptive pretraining ); e (c) pré treinamento completo desde o início em corpus jurídico ( pretraining from scratch ). O corpus de treinamento legal compilado pelos autores abrange aproximadamente 12 GB de texto, incluindo legislação europeia (EUR Lex), decisões do Tribunal Europeu dos Direitos Humanos (ECHR) e contratos comerciais americanos (SEC filings). Os modelos são avaliados em três tarefas de downstream: classificação multi label de legislação da UE (EURLEX57K), análise de obrigações contratuais (ContractNLI) e detecção de violações de direitos humanos (ECHR). Em todas as tarefas, os modelos LEGAL BERT superam o BERT genérico e o RoBERTa, com ganhos que chegam a 5 pontos percentuais em F1. O conceito operacional mais relevante do artigo é o de domain shift : a hipótese, confirmada experimentalmente, de que a distância entre o texto de pré treinamento de um modelo de linguagem e o texto de inferência determina diretamente a qualidade das representações produzidas. Quanto mais o domínio do corpus de aplicação se afasta do corpus de treinamento, pior o desempenho.",
+      "wordCount": 250
+    },
+    {
+      "id": "legal-bert-chalkidis::0",
+      "heading": "Análise crítica",
+      "index": 0,
+      "text": "O LEGAL BERT é o antecedente direto do Legal BERTimbau e do HelBERT, suas variantes para o português jurídico. Para o iconocracy corpus , o artigo importa menos como ferramenta direta — é treinado em inglês — e mais como enquadramento metodológico: ele justifica teoricamente por que a escolha do modelo de linguagem é uma decisão metodológica de primeira ordem, não um detalhe técnico substituível. O argumento do domain shift tem um corolário importante para a tese: textos jurídicos históricos do século XIX constituem um domínio duplamente deslocado em relação ao treinamento de qualquer modelo contemporâneo, tanto pelo idioma histórico quanto pela distância temporal. O corpus de documentação do iconocracy corpus envolve legislação imperial, jurisprudência oitocentista e iconografia acompanhada de legenda; nenhum dos modelos disponíveis foi pré treinado sobre este tipo específico de texto. Isso não inviabiliza o uso de modelos BERT, mas exige cautela na interpretação dos resultados e possivelmente a construção de um conjunto de avaliação anotado manualmente para validar as predições do modelo sobre o corpus histórico. Uma contribuição metodológica secundária do artigo é a proposta de avaliar modelos em múltiplas tarefas de NLP jurídico em vez de em tarefa única, o que sugere uma bateria de avaliação para validar o pipeline do iconocracy corpus : não apenas NER de entidades alegóricas, mas também classificação de documentos por suporte (moeda, selo, monumento) e similaridade semântica entre legendas iconográficas de períodos distintos.",
+      "wordCount": 234
+    },
+    {
+      "id": "legal-bert-chalkidis::0",
+      "heading": "Citações relevantes",
+      "index": 0,
+      "text": "\"We present LEGAL BERT, a family of BERT models for the legal domain, intended to assist legal NLP research, computational law, and legal technology applications.\" (p. 2898) \"Legal texts are written in a particular style and contain many domain specific terms that are not covered by BERT's vocabulary.\" (p. 2899) \"Domain specific pretraining leads to significant improvements over the general purpose BERT model across all tasks.\" (p. 2902)",
+      "wordCount": 68
+    },
+    {
+      "id": "legal-bert-chalkidis::0",
+      "heading": "Conexões com a tese",
+      "index": 0,
+      "text": "Referência metodológica para justificar a escolha do Legal BERTimbau em detrimento do BERTimbau genérico ao processar textos doutrinários do corpus O conceito de domain shift nomeia o principal risco metodológico do uso de NLP em corpus histórico jurídico do século XIX Para textos em inglês (documentos britânicos sobre Britannia, contratos coloniais americanos), o próprio LEGAL BERT é aplicável diretamente Ver discussão paralela em LIMA et al — HelBERT (2026) e JUSTINO et al — BERT semantic retrieval (2025)",
+      "wordCount": 78
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "justino-semantic-retrieval",
+      "title": "Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "oliveira-nascimento-similarities",
+      "title": "Analysing similarities between legal court documents using natural language processing approaches based on Transformers",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "sessao-nlp-2026-04-08",
+      "title": "sessao-nlp-2026-04-08",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    }
+  ]
+}

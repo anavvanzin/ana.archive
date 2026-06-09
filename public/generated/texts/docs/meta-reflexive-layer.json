@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "meta-reflexive-layer",
+    "slug": "meta-reflexive-layer",
+    "kind": "note",
+    "title": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies",
+    "section": "ideas",
+    "sectionLabel": "Ideias",
+    "status": "ativo",
+    "summary": "Abre uma camada meta-reflexiva sobre o proprio olhar algoritmico que atravessa a escrita e a analise visual da tese.",
+    "featured": false,
+    "tags": [
+      "ia",
+      "olhar",
+      "meta-reflexao"
+    ],
+    "sourcePath": "ideias/Meta_Reflexive_Layer.md",
+    "updatedAt": "2026-04-03",
+    "excerpt": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies Core idea This thesis about the gaze on allegorical female bodies is being written with an AI that performed 60 visual analyses of those same bodies in a single day.",
+    "wordCount": 161,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        8
+      ],
+      "regimes": [
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [],
+      "corpusIds": [],
+      "docs": [
+        "living-allegory-problem",
+        "sessao-nlp-2026-04-08"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "the-meta-reflexive-layer-ai-gaze-on-allegorical-bodies",
+      "level": 1,
+      "text": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies"
+    },
+    {
+      "id": "core-idea",
+      "level": 2,
+      "text": "Core idea"
+    },
+    {
+      "id": "questions",
+      "level": 2,
+      "text": "Questions"
+    },
+    {
+      "id": "methodological-note-for-cap-2",
+      "level": 2,
+      "text": "Methodological note for Cap. 2"
+    }
+  ],
+  "html": "<h1 id=\"the-meta-reflexive-layer-ai-gaze-on-allegorical-bodies\" tabindex=\"-1\">The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies</h1>\n<h2 id=\"core-idea\" tabindex=\"-1\">Core idea</h2>\n<p>This thesis about the gaze on allegorical female bodies is being written with an AI that performed 60 visual analyses of those same bodies in a single day. What is Claude's &quot;gaze&quot;? Is it reproducing the Contrato Sexual Visual by describing/classifying these bodies, or exposing it?</p>\n<h2 id=\"questions\" tabindex=\"-1\">Questions</h2>\n<ul>\n<li>The IconoCode protocol asks the AI to score &quot;dessexualização&quot; — is this itself a form of the male gaze (evaluating how sexual a female body appears)?</li>\n<li>The 10 indicators were designed by a woman (Ana) and applied by an AI — does this change the dynamics of the Contrato Sexual Visual?</li>\n<li>When the AI describes BR-009 as &quot;stripped of all markers of femininity except the most basic bodily form,&quot; is it performing the same reduction it diagnoses?</li>\n</ul>\n<h2 id=\"methodological-note-for-cap-2\" tabindex=\"-1\">Methodological note for Cap. 2</h2>\n<p>Brief reflexive paragraph: the tool that reveals the contract might also participate in it. Acknowledging this is methodological honesty, not self-undermining.</p>\n",
+  "plainText": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies Core idea This thesis about the gaze on allegorical female bodies is being written with an AI that performed 60 visual analyses of those same bodies in a single day. What is Claude's \"gaze\"? Is it reproducing the Contrato Sexual Visual by describing/classifying these bodies, or exposing it? Questions The IconoCode protocol asks the AI to score \"dessexualização\" — is this itself a form of the male gaze (evaluating how sexual a female body appears)? The 10 indicators were designed by a woman (Ana) and applied by an AI — does this change the dynamics of the Contrato Sexual Visual? When the AI describes BR-009 as \"stripped of all markers of femininity except the most basic bodily form,\" is it performing the same reduction it diagnoses? Methodological note for Cap. 2 Brief reflexive paragraph: the tool that reveals the contract might also participate in it. Acknowledging this is methodological honesty, not self-undermining.",
+  "excerpt": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies Core idea This thesis about the gaze on allegorical female bodies is being written with an AI that performed 60 visual analyses of those same bodies in a single day.",
+  "chunks": [
+    {
+      "id": "meta-reflexive-layer::0",
+      "heading": "Core idea",
+      "index": 0,
+      "text": "This thesis about the gaze on allegorical female bodies is being written with an AI that performed 60 visual analyses of those same bodies in a single day. What is Claude's \"gaze\"? Is it reproducing the Contrato Sexual Visual by describing/classifying these bodies, or exposing it?",
+      "wordCount": 46
+    },
+    {
+      "id": "meta-reflexive-layer::0",
+      "heading": "Questions",
+      "index": 0,
+      "text": "The IconoCode protocol asks the AI to score \"dessexualização\" — is this itself a form of the male gaze (evaluating how sexual a female body appears)? The 10 indicators were designed by a woman (Ana) and applied by an AI — does this change the dynamics of the Contrato Sexual Visual? When the AI describes BR 009 as \"stripped of all markers of femininity except the most basic bodily form,\" is it performing the same reduction it diagnoses?",
+      "wordCount": 78
+    },
+    {
+      "id": "meta-reflexive-layer::0",
+      "heading": "Methodological note for Cap. 2",
+      "index": 0,
+      "text": "Brief reflexive paragraph: the tool that reveals the contract might also participate in it. Acknowledging this is methodological honesty, not self undermining.",
+      "wordCount": 22
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "living-allegory-problem",
+      "title": "The Living Allegory Problem",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "leitura-antropologia-do-ciborgue",
+      "title": "Antropologia do Ciborgue: As vertigens do pós-humano",
+      "section": "readings",
+      "sectionLabel": "Leituras"
+    },
+    {
+      "slug": "sessao-nlp-2026-04-08",
+      "title": "sessao-nlp-2026-04-08",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    }
+  ]
+}

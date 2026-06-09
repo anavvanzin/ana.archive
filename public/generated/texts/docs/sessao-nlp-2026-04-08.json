@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "id": "sessao-nlp-2026-04-08",
+    "slug": "sessao-nlp-2026-04-08",
+    "kind": "session",
+    "title": "sessao-nlp-2026-04-08",
+    "section": "methodology",
+    "sectionLabel": "Metodologia",
+    "status": "ativo",
+    "summary": "Reune a sessao de fichamentos sobre metodologia digital do corpus e organiza o estado da arte instrumental.",
+    "featured": true,
+    "tags": [
+      "sessao-nlp",
+      "metodologia-digital",
+      "corpus"
+    ],
+    "sourcePath": "metodologia-nlp/SESSAO-NLP-2026-04-08 Fichamentos Metodologia Digital do Corpus.md",
+    "updatedAt": "2026-04-08",
+    "excerpt": "Resumo da sessão Esta sessão fichei a literatura acadêmica central sobre frameworks de processamento de linguagem natural (PLN) aplicados a corpus jurídico em português brasileiro.",
+    "wordCount": 556,
+    "readingMinutes": 3,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [],
+      "corpusIds": [],
+      "docs": [
+        "legal-bert-chalkidis",
+        "justino-semantic-retrieval",
+        "meta-reflexive-layer"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "resumo-da-sessao",
+      "level": 2,
+      "text": "Resumo da sessão"
+    },
+    {
+      "id": "fichamentos-produzidos",
+      "level": 2,
+      "text": "Fichamentos produzidos"
+    },
+    {
+      "id": "linha-do-tempo-dos-modelos-pt-br",
+      "level": 2,
+      "text": "Linha do tempo dos modelos PT-BR"
+    },
+    {
+      "id": "pipeline-recomendado-para-o-iconocracy-corpus",
+      "level": 2,
+      "text": "Pipeline recomendado para o `iconocracy-corpus`"
+    },
+    {
+      "id": "conceito-chave-transversal-domain-shift",
+      "level": 2,
+      "text": "Conceito-chave transversal: domain shift"
+    },
+    {
+      "id": "lacunas-identificadas",
+      "level": 2,
+      "text": "Lacunas identificadas"
+    },
+    {
+      "id": "proximas-buscas-sugeridas",
+      "level": 2,
+      "text": "Próximas buscas sugeridas"
+    }
+  ],
+  "html": "<h2 id=\"resumo-da-sessao\" tabindex=\"-1\">Resumo da sessão</h2>\n<p>Esta sessão fichei a literatura acadêmica central sobre frameworks de processamento de linguagem natural (PLN) aplicados a corpus jurídico em português brasileiro. Os artigos foram selecionados a partir de uma pesquisa comparativa de frameworks NLP conduzida em abril de 2026, com foco nos critérios: suporte a PT-BR, aplicabilidade a textos jurídicos históricos, integração com Python/Jupyter e comunidade ativa de desenvolvimento.</p>\n<hr>\n<h2 id=\"fichamentos-produzidos\" tabindex=\"-1\">Fichamentos produzidos</h2>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Fichamento</th>\n<th>Ano</th>\n<th>Relevância para o corpus</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><a href=\"#thesis/bertimbau\" class=\"thesis-inline-link\" data-doc-slug=\"bertimbau\">SOUZA NOGUEIRA LOTUFO — BERTimbau Pretrained BERT Models for Brazilian Portuguese (2020)</a></td>\n<td>2020</td>\n<td>Modelo base para todos os pipelines em PT-BR</td>\n</tr>\n<tr>\n<td>2</td>\n<td><a href=\"#thesis/legal-bert-chalkidis\" class=\"thesis-inline-link\" data-doc-slug=\"legal-bert-chalkidis\">CHALKIDIS et al — Legal BERT Preparing the Muppets for Court (2020)</a></td>\n<td>2020</td>\n<td>Enquadramento metodológico: domain shift e especialização jurídica</td>\n</tr>\n<tr>\n<td>3</td>\n<td><a href=\"#thesis/qi-stanza\" class=\"thesis-inline-link\" data-doc-slug=\"qi-stanza\">QI et al — Stanza Python NLP Toolkit Many Human Languages (2020)</a></td>\n<td>2020</td>\n<td>Anotação morfossintática, corpus em francês e multilíngue</td>\n</tr>\n<tr>\n<td>4</td>\n<td><a href=\"#thesis/justino-semantic-retrieval\" class=\"thesis-inline-link\" data-doc-slug=\"justino-semantic-retrieval\">JUSTINO et al — BERT Models Semantic Retrieval Brazilian Legal Documents (2025)</a></td>\n<td>2025</td>\n<td>Pipeline de recuperação semântica em corpus jurídico BR contemporâneo</td>\n</tr>\n<tr>\n<td>5</td>\n<td><a href=\"#thesis/oliveira-nascimento-similarities\" class=\"thesis-inline-link\" data-doc-slug=\"oliveira-nascimento-similarities\">OLIVEIRA NASCIMENTO — Similarities Brazilian Legal Documents Transformers (2023)</a></td>\n<td>2023</td>\n<td>Similaridade semântica; escala para fine-tuning (210k documentos)</td>\n</tr>\n<tr>\n<td>6</td>\n<td><a href=\"#thesis/helbert-lima\" class=\"thesis-inline-link\" data-doc-slug=\"helbert-lima\">LIMA et al — HelBERT BERT Pretraining Public Procurement Portuguese (2026)</a></td>\n<td>2026</td>\n<td>Estado atual (2026) da ecologia de modelos BERT jurídicos em PT-BR</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2 id=\"linha-do-tempo-dos-modelos-pt-br\" tabindex=\"-1\">Linha do tempo dos modelos PT-BR</h2>\n<pre><code>2020 — BERTimbau (Souza et al.) ─── fundação do ecossistema PT-BR\n2020 — LEGAL-BERT (Chalkidis et al.) ─── especialização jurídica em inglês\n2021 — Legal-BERTimbau (STJIRIS) ─── especialização jurídica em PT (30k documentos)\n2023 — Oliveira &amp; Nascimento ─── fine-tuning em 210k processos BR\n2024 — BumbaBERT ─── jurisprudência BR (recuperação semântica zero-shot)\n2025 — Justino et al. ─── benchmark de recuperação semântica jurídica PT-BR\n2026 — HelBERT (Lima et al.) ─── procurement público BR\n</code></pre>\n<hr>\n<h2 id=\"pipeline-recomendado-para-o-iconocracy-corpus\" tabindex=\"-1\">Pipeline recomendado para o <code>iconocracy-corpus</code></h2>\n<pre><code>Textos históricos PT-BR\n  → spaCy pt_core_news_lg (pré-processamento, tokenização, lematização)\n    → BERTimbau / Legal-BERTimbau (embeddings semânticos)\n      → BumbaBERT ou HelBERT (para subdomínios específicos)\n        → Elasticsearch / FAISS (recuperação vetorial, clustering)\n\nTextos em francês (Marianne, Troisième République)\n  → Stanza `fr` (anotação morfossintática UD)\n    → CamemBERT / XLM-RoBERTa (embeddings semânticos)\n\nAnálise temática do corpus\n  → Gensim LDA (modelagem de tópicos sobre corpus completo)\n</code></pre>\n<hr>\n<h2 id=\"conceito-chave-transversal-domain-shift\" tabindex=\"-1\">Conceito-chave transversal: domain shift</h2>\n<p>Todos os artigos fichados convergem para o mesmo problema metodológico central: <em>domain shift</em>, a degradação do desempenho de modelos de linguagem quando aplicados a textos de domínio distinto do corpus de treinamento. Para o <code>iconocracy-corpus</code>, o <em>domain shift</em> opera em duas dimensões simultâneas:</p>\n<ol>\n<li><strong>Domínio temático:</strong> textos jurídico-iconográficos históricos versus corpus web/jornalístico contemporâneo (BERTimbau, LEGAL-BERT)</li>\n<li><strong>Dimensão temporal:</strong> linguagem jurídica do século XIX versus linguagem contemporânea (todos os modelos disponíveis)</li>\n</ol>\n<p>A estratégia de mitigação recomendada pela literatura é o fine-tuning incremental, mesmo com corpus reduzido, combinado com avaliação manual sobre um conjunto de validação anotado especificamente para o domínio histórico.</p>\n<hr>\n<h2 id=\"lacunas-identificadas\" tabindex=\"-1\">Lacunas identificadas</h2>\n<ul>\n<li>Ausência de modelos de linguagem treinados sobre corpus jurídico histórico em PT-BR (oportunidade de pesquisa futura)</li>\n<li>Nenhum benchmark disponível para texto jurídico do século XIX em qualquer língua</li>\n<li>Escassez de corpus anotados de iconografia jurídica textualmente descrita</li>\n<li>Legal-BERTimbau (STJIRIS) é treinado sobre jurisprudência portuguesa (Portugal), não brasileira — diferença lexical e sintática relevante</li>\n</ul>\n<hr>\n<h2 id=\"proximas-buscas-sugeridas\" tabindex=\"-1\">Próximas buscas sugeridas</h2>\n<ol>\n<li><code>CamemBERT French legal pretraining</code> — para corpus em francês</li>\n<li><code>historical legal text NLP 19th century</code> — para metodologia em corpus histórico</li>\n<li><code>CLIP visual text alignment iconography</code> — para alinhamento imagem-texto no corpus iconográfico</li>\n<li><code>BrWaC Brazilian web corpus 19th century historical</code> — verificar se há corpus histórico disponível</li>\n</ol>\n",
+  "plainText": "Resumo da sessão Esta sessão fichei a literatura acadêmica central sobre frameworks de processamento de linguagem natural (PLN) aplicados a corpus jurídico em português brasileiro. Os artigos foram selecionados a partir de uma pesquisa comparativa de frameworks NLP conduzida em abril de 2026, com foco nos critérios: suporte a PT-BR, aplicabilidade a textos jurídicos históricos, integração com Python/Jupyter e comunidade ativa de desenvolvimento. Fichamentos produzidos # Fichamento Ano Relevância para o corpus 1 SOUZA NOGUEIRA LOTUFO — BERTimbau Pretrained BERT Models for Brazilian Portuguese (2020) 2020 Modelo base para todos os pipelines em PT-BR 2 CHALKIDIS et al — Legal BERT Preparing the Muppets for Court (2020) 2020 Enquadramento metodológico: domain shift e especialização jurídica 3 QI et al — Stanza Python NLP Toolkit Many Human Languages (2020) 2020 Anotação morfossintática, corpus em francês e multilíngue 4 JUSTINO et al — BERT Models Semantic Retrieval Brazilian Legal Documents (2025) 2025 Pipeline de recuperação semântica em corpus jurídico BR contemporâneo 5 OLIVEIRA NASCIMENTO — Similarities Brazilian Legal Documents Transformers (2023) 2023 Similaridade semântica; escala para fine-tuning (210k documentos) 6 LIMA et al — HelBERT BERT Pretraining Public Procurement Portuguese (2026) 2026 Estado atual (2026) da ecologia de modelos BERT jurídicos em PT-BR Linha do tempo dos modelos PT-BR 2020 — BERTimbau (Souza et al.) ─── fundação do ecossistema PT-BR 2020 — LEGAL-BERT (Chalkidis et al.) ─── especialização jurídica em inglês 2021 — Legal-BERTimbau (STJIRIS) ─── especialização jurídica em PT (30k documentos) 2023 — Oliveira & Nascimento ─── fine-tuning em 210k processos BR 2024 — BumbaBERT ─── jurisprudência BR (recuperação semântica zero-shot) 2025 — Justino et al. ─── benchmark de recuperação semântica jurídica PT-BR 2026 — HelBERT (Lima et al.) ─── procurement público BR Pipeline recomendado para o iconocracy-corpus Textos históricos PT-BR → spaCy pt_core_news_lg (pré-processamento, tokenização, lematização) → BERTimbau / Legal-BERTimbau (embeddings semânticos) → BumbaBERT ou HelBERT (para subdomínios específicos) → Elasticsearch / FAISS (recuperação vetorial, clustering) Textos em francês (Marianne, Troisième République) → Stanza `fr` (anotação morfossintática UD) → CamemBERT / XLM-RoBERTa (embeddings semânticos) Análise temática do corpus → Gensim LDA (modelagem de tópicos sobre corpus completo) Conceito-chave transversal: domain shift Todos os artigos fichados convergem para o mesmo problema metodológico central: domain shift , a degradação do desempenho de modelos de linguagem quando aplicados a textos de domínio distinto do corpus de treinamento. Para o iconocracy-corpus , o domain shift opera em duas dimensões simultâneas: Domínio temático: textos jurídico-iconográficos históricos versus corpus web/jornalístico contemporâneo (BERTimbau, LEGAL-BERT) Dimensão temporal: linguagem jurídica do século XIX versus linguagem contemporânea (todos os modelos disponíveis) A estratégia de mitigação recomendada pela literatura é o fine-tuning incremental, mesmo com corpus reduzido, combinado com avaliação manual sobre um conjunto de validação anotado especificamente para o domínio histórico. Lacunas identificadas Ausência de modelos de linguagem treinados sobre corpus jurídico histórico em PT-BR (oportunidade de pesquisa futura) Nenhum benchmark disponível para texto jurídico do século XIX em qualquer língua Escassez de corpus anotados de iconografia jurídica textualmente descrita Legal-BERTimbau (STJIRIS) é treinado sobre jurisprudência portuguesa (Portugal), não brasileira — diferença lexical e sintática relevante Próximas buscas sugeridas CamemBERT French legal pretraining — para corpus em francês historical legal text NLP 19th century — para metodologia em corpus histórico CLIP visual text alignment iconography — para alinhamento imagem-texto no corpus iconográfico BrWaC Brazilian web corpus 19th century historical — verificar se há corpus histórico disponível",
+  "excerpt": "Resumo da sessão Esta sessão fichei a literatura acadêmica central sobre frameworks de processamento de linguagem natural (PLN) aplicados a corpus jurídico em português brasileiro.",
+  "chunks": [
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Resumo da sessão",
+      "index": 0,
+      "text": "Esta sessão fichei a literatura acadêmica central sobre frameworks de processamento de linguagem natural (PLN) aplicados a corpus jurídico em português brasileiro. Os artigos foram selecionados a partir de uma pesquisa comparativa de frameworks NLP conduzida em abril de 2026, com foco nos critérios: suporte a PT BR, aplicabilidade a textos jurídicos históricos, integração com Python/Jupyter e comunidade ativa de desenvolvimento.",
+      "wordCount": 61
+    },
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Fichamentos produzidos",
+      "index": 0,
+      "text": "| | Fichamento | Ano | Relevância para o corpus | | | | | | | 1 | <a href=\" thesis/bertimbau\" class=\"thesis inline link\" data doc slug=\"bertimbau\" SOUZA NOGUEIRA LOTUFO — BERTimbau Pretrained BERT Models for Brazilian Portuguese (2020)</a | 2020 | Modelo base para todos os pipelines em PT BR | | 2 | <a href=\" thesis/legal bert chalkidis\" class=\"thesis inline link\" data doc slug=\"legal bert chalkidis\" CHALKIDIS et al — Legal BERT Preparing the Muppets for Court (2020)</a | 2020 | Enquadramento metodológico: domain shift e especialização jurídica | | 3 | <a href=\" thesis/qi stanza\" class=\"thesis inline link\" data doc slug=\"qi stanza\" QI et al — Stanza Python NLP Toolkit Many Human Languages (2020)</a | 2020 | Anotação morfossintática, corpus em francês e multilíngue | | 4 | <a href=\" thesis/justino semantic retrieval\" class=\"thesis inline link\" data doc slug=\"justino semantic retrieval\" JUSTINO et al — BERT Models Semantic Retrieval Brazilian Legal Documents (2025)</a | 2025 | Pipeline de recuperação semântica em corpus jurídico BR contemporâneo | | 5 | <a href=\" thesis/oliveira nascimento similarities\" class=\"thesis inline link\" data doc slug=\"oliveira nascimento similarities\" OLIVEIRA NASCIMENTO — Similarities Brazilian Legal Documents Transformers (2023)</a | 2023 | Similaridade semântica; escala para fine tuning (210k documentos) | | 6 | <a href=\" thesis/helbert lima\" class=\"thesis inline link\" data doc slug=\"helbert lima\" LIMA et al — HelBERT BERT Pretraining Public Procurement Portuguese (2026)</a | 2026 | Estado atual (2026) da ecologia de modelos BERT jurídicos em PT BR |",
+      "wordCount": 248
+    },
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Linha do tempo dos modelos PT BR",
+      "index": 0,
+      "text": "2020 — BERTimbau (Souza et al.) ─── fundação do ecossistema PT BR 2020 — LEGAL BERT (Chalkidis et al.) ─── especialização jurídica em inglês 2021 — Legal BERTimbau (STJIRIS) ─── especialização jurídica em PT (30k documentos) 2023 — Oliveira & Nascimento ─── fine tuning em 210k processos BR 2024 — BumbaBERT ─── jurisprudência BR (recuperação semântica zero shot) 2025 — Justino et al. ─── benchmark de recuperação semântica jurídica PT BR 2026 — HelBERT (Lima et al.) ─── procurement público BR",
+      "wordCount": 81
+    },
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Pipeline recomendado para o iconocracy corpus",
+      "index": 0,
+      "text": "Textos históricos PT BR → spaCy pt core news lg (pré processamento, tokenização, lematização) → BERTimbau / Legal BERTimbau (embeddings semânticos) → BumbaBERT ou HelBERT (para subdomínios específicos) → Elasticsearch / FAISS (recuperação vetorial, clustering) Textos em francês (Marianne, Troisième République) → Stanza fr (anotação morfossintática UD) → CamemBERT / XLM RoBERTa (embeddings semânticos) Análise temática do corpus → Gensim LDA (modelagem de tópicos sobre corpus completo)",
+      "wordCount": 67
+    },
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Conceito chave transversal: domain shift",
+      "index": 0,
+      "text": "Todos os artigos fichados convergem para o mesmo problema metodológico central: domain shift , a degradação do desempenho de modelos de linguagem quando aplicados a textos de domínio distinto do corpus de treinamento. Para o iconocracy corpus , o domain shift opera em duas dimensões simultâneas: 1. Domínio temático: textos jurídico iconográficos históricos versus corpus web/jornalístico contemporâneo (BERTimbau, LEGAL BERT) 2. Dimensão temporal: linguagem jurídica do século XIX versus linguagem contemporânea (todos os modelos disponíveis) A estratégia de mitigação recomendada pela literatura é o fine tuning incremental, mesmo com corpus reduzido, combinado com avaliação manual sobre um conjunto de validação anotado especificamente para o domínio histórico.",
+      "wordCount": 106
+    },
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Lacunas identificadas",
+      "index": 0,
+      "text": "Ausência de modelos de linguagem treinados sobre corpus jurídico histórico em PT BR (oportunidade de pesquisa futura) Nenhum benchmark disponível para texto jurídico do século XIX em qualquer língua Escassez de corpus anotados de iconografia jurídica textualmente descrita Legal BERTimbau (STJIRIS) é treinado sobre jurisprudência portuguesa (Portugal), não brasileira — diferença lexical e sintática relevante",
+      "wordCount": 55
+    },
+    {
+      "id": "sessao-nlp-2026-04-08::0",
+      "heading": "Próximas buscas sugeridas",
+      "index": 0,
+      "text": "1. CamemBERT French legal pretraining — para corpus em francês 2. historical legal text NLP 19th century — para metodologia em corpus histórico 3. CLIP visual text alignment iconography — para alinhamento imagem texto no corpus iconográfico 4. BrWaC Brazilian web corpus 19th century historical — verificar se há corpus histórico disponível",
+      "wordCount": 52
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "capitulo-4",
+      "title": "Desenho Metodológico: Métodos Mistos Sequenciais",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "meta-reflexive-layer",
+      "title": "The Meta-Reflexive Layer — AI Gaze on Allegorical Bodies",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "legal-bert-chalkidis",
+      "title": "LEGAL-BERT: The Muppets straight out of Law School",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "justino-semantic-retrieval",
+      "title": "Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "qi-stanza",
+      "title": "Stanza: A Python Natural Language Processing Toolkit for Many Human Languages",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    }
+  ]
+}

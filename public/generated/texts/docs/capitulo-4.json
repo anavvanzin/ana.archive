@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "capitulo-4",
+    "slug": "capitulo-4",
+    "kind": "chapter",
+    "title": "Desenho Metodológico: Métodos Mistos Sequenciais",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "esqueleto",
+    "summary": "Explica o desenho metodologico em metodos mistos sequenciais e liga Warburg, iconometria e analise qualitativa.",
+    "featured": false,
+    "tags": [
+      "metodologia",
+      "metodos-mistos",
+      "warburg"
+    ],
+    "sourcePath": "capitulo-4.md",
+    "updatedAt": "2026-03-23",
+    "excerpt": "Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais 4.1 — Epistemologia: crítica, histórico-comparada e decolonial 4.2 — O desenho QUAN → QUAL sequencial explanatório 4.3 — Panofsky adaptado: os três níveis da iconologia jurídica 4.4 — A montagem warburguiana como métod",
+    "wordCount": 43,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        2,
+        8
+      ],
+      "regimes": [
+        "NORMATIVO"
+      ],
+      "countries": [],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-5",
+        "capitulo-6",
+        "capitulo-8",
+        "sessao-nlp-2026-04-08"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "capitulo-4-desenho-metodologico-metodos-mistos-sequenciais",
+      "level": 1,
+      "text": "Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais"
+    },
+    {
+      "id": "4-1-epistemologia-critica-historico-comparada-e-decolonial",
+      "level": 2,
+      "text": "4.1 — Epistemologia: crítica, histórico-comparada e decolonial"
+    },
+    {
+      "id": "4-2-o-desenho-quan-qual-sequencial-explanatorio",
+      "level": 2,
+      "text": "4.2 — O desenho QUAN → QUAL sequencial explanatório"
+    },
+    {
+      "id": "4-3-panofsky-adaptado-os-tres-niveis-da-iconologia-juridica",
+      "level": 2,
+      "text": "4.3 — Panofsky adaptado: os três níveis da iconologia jurídica"
+    },
+    {
+      "id": "4-4-a-montagem-warburguiana-como-metodo-de-sintese",
+      "level": 2,
+      "text": "4.4 — A montagem warburguiana como método de síntese"
+    }
+  ],
+  "html": "<h1 id=\"capitulo-4-desenho-metodologico-metodos-mistos-sequenciais\" tabindex=\"-1\">Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais</h1>\n<h2 id=\"4-1-epistemologia-critica-historico-comparada-e-decolonial\" tabindex=\"-1\">4.1 — Epistemologia: crítica, histórico-comparada e decolonial</h2>\n<h2 id=\"4-2-o-desenho-quan-qual-sequencial-explanatorio\" tabindex=\"-1\">4.2 — O desenho QUAN → QUAL sequencial explanatório</h2>\n<h2 id=\"4-3-panofsky-adaptado-os-tres-niveis-da-iconologia-juridica\" tabindex=\"-1\">4.3 — Panofsky adaptado: os três níveis da iconologia jurídica</h2>\n<h2 id=\"4-4-a-montagem-warburguiana-como-metodo-de-sintese\" tabindex=\"-1\">4.4 — A montagem warburguiana como método de síntese</h2>\n",
+  "plainText": "Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais 4.1 — Epistemologia: crítica, histórico-comparada e decolonial 4.2 — O desenho QUAN → QUAL sequencial explanatório 4.3 — Panofsky adaptado: os três níveis da iconologia jurídica 4.4 — A montagem warburguiana como método de síntese",
+  "excerpt": "Capítulo 4 — Desenho Metodológico: Métodos Mistos Sequenciais 4.1 — Epistemologia: crítica, histórico-comparada e decolonial 4.2 — O desenho QUAN → QUAL sequencial explanatório 4.3 — Panofsky adaptado: os três níveis da iconologia jurídica 4.4 — A montagem warburguiana como métod",
+  "chunks": [],
+  "backlinks": [
+    {
+      "slug": "capitulo-5",
+      "title": "O Corpus: Construção, Codificação e Infraestrutura",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    }
+  ]
+}

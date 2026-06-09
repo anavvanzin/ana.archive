@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "id": "capitulo-7",
+    "slug": "capitulo-7",
+    "kind": "chapter",
+    "title": "Análise Qualitativa: Iconologia de Casos Paradigmáticos",
+    "section": "chapters",
+    "sectionLabel": "Capítulos",
+    "status": "esqueleto",
+    "summary": "Reune estudos de caso para a leitura iconologica e acompanha como o corpo alegorico e purificado opera em situacoes paradigmaticas.",
+    "featured": false,
+    "tags": [
+      "iconologia",
+      "casos",
+      "purificacao"
+    ],
+    "sourcePath": "capitulo-7.md",
+    "updatedAt": "2026-03-23",
+    "excerpt": "Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos 7.1 — Marianne: da barricada ao selo 7.2 — Britannia e Thatcher: quando a alegoria ganha rosto 7.3 — Columbia e Justice no Capitólio 7.4 — A Justiça de Ceschiatti e a República sobre coluna 7.5 — O Palais de Jus",
+    "wordCount": 61,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        2,
+        3,
+        8
+      ],
+      "regimes": [
+        "NORMATIVO",
+        "CONTRA_ALEGORIA"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "NL"
+      ],
+      "corpusIds": [
+        "BR-009"
+      ],
+      "docs": [
+        "capitulo-6",
+        "o-silencio-da-justica",
+        "january-8-epilogue"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "capitulo-7-analise-qualitativa-iconologia-de-casos-paradigmaticos",
+      "level": 1,
+      "text": "Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos"
+    },
+    {
+      "id": "7-1-marianne-da-barricada-ao-selo",
+      "level": 2,
+      "text": "7.1 — Marianne: da barricada ao selo"
+    },
+    {
+      "id": "7-2-britannia-e-thatcher-quando-a-alegoria-ganha-rosto",
+      "level": 2,
+      "text": "7.2 — Britannia e Thatcher: quando a alegoria ganha rosto"
+    },
+    {
+      "id": "7-3-columbia-e-justice-no-capitolio",
+      "level": 2,
+      "text": "7.3 — Columbia e Justice no Capitólio"
+    },
+    {
+      "id": "7-4-a-justica-de-ceschiatti-e-a-republica-sobre-coluna",
+      "level": 2,
+      "text": "7.4 — A Justiça de Ceschiatti e a República sobre coluna"
+    },
+    {
+      "id": "7-5-o-palais-de-justice-de-bruxelas",
+      "level": 2,
+      "text": "7.5 — O Palais de Justice de Bruxelas"
+    },
+    {
+      "id": "7-6-a-balanca-da-justica-como-arma-geopolitica",
+      "level": 2,
+      "text": "7.6 — A \"Balança da Justiça\" como arma geopolítica"
+    }
+  ],
+  "html": "<h1 id=\"capitulo-7-analise-qualitativa-iconologia-de-casos-paradigmaticos\" tabindex=\"-1\">Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos</h1>\n<h2 id=\"7-1-marianne-da-barricada-ao-selo\" tabindex=\"-1\">7.1 — Marianne: da barricada ao selo</h2>\n<h2 id=\"7-2-britannia-e-thatcher-quando-a-alegoria-ganha-rosto\" tabindex=\"-1\">7.2 — Britannia e Thatcher: quando a alegoria ganha rosto</h2>\n<h2 id=\"7-3-columbia-e-justice-no-capitolio\" tabindex=\"-1\">7.3 — Columbia e Justice no Capitólio</h2>\n<h2 id=\"7-4-a-justica-de-ceschiatti-e-a-republica-sobre-coluna\" tabindex=\"-1\">7.4 — A Justiça de Ceschiatti e a República sobre coluna</h2>\n<h2 id=\"7-5-o-palais-de-justice-de-bruxelas\" tabindex=\"-1\">7.5 — O Palais de Justice de Bruxelas</h2>\n<h2 id=\"7-6-a-balanca-da-justica-como-arma-geopolitica\" tabindex=\"-1\">7.6 — A &quot;Balança da Justiça&quot; como arma geopolítica</h2>\n",
+  "plainText": "Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos 7.1 — Marianne: da barricada ao selo 7.2 — Britannia e Thatcher: quando a alegoria ganha rosto 7.3 — Columbia e Justice no Capitólio 7.4 — A Justiça de Ceschiatti e a República sobre coluna 7.5 — O Palais de Justice de Bruxelas 7.6 — A \"Balança da Justiça\" como arma geopolítica",
+  "excerpt": "Capítulo 7 — Análise Qualitativa: Iconologia de Casos Paradigmáticos 7.1 — Marianne: da barricada ao selo 7.2 — Britannia e Thatcher: quando a alegoria ganha rosto 7.3 — Columbia e Justice no Capitólio 7.4 — A Justiça de Ceschiatti e a República sobre coluna 7.5 — O Palais de Jus",
+  "chunks": [],
+  "backlinks": [
+    {
+      "slug": "capitulo-6",
+      "title": "Análise Quantitativa: Padrões Iconométricos",
+      "section": "chapters",
+      "sectionLabel": "Capítulos"
+    },
+    {
+      "slug": "a-materialidade-do-indeterminado",
+      "title": "A Materialidade do Indeterminado: Da Exegese à Iconografia Jurídica da Cegueira",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    },
+    {
+      "slug": "o-silencio-da-justica",
+      "title": "O Silêncio da Justiça: Voz, Mutismo e a Purificação do Corpo Alegórico Feminino na Iconografia Jurídica",
+      "section": "articles",
+      "sectionLabel": "Artigos"
+    },
+    {
+      "slug": "january-8-epilogue",
+      "title": "January 8 Epilogue — Iconoclasm of the Justiça",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "living-allegory-problem",
+      "title": "The Living Allegory Problem",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    },
+    {
+      "slug": "silence-index-article",
+      "title": "The Silence Index — Potential Article",
+      "section": "ideas",
+      "sectionLabel": "Ideias"
+    }
+  ]
+}

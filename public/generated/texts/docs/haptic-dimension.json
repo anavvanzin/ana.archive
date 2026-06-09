@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "haptic-dimension",
+    "slug": "haptic-dimension",
+    "kind": "note",
+    "title": "The Haptic Dimension — Touched Allegories",
+    "section": "ideas",
+    "sectionLabel": "Ideias",
+    "status": "ativo",
+    "summary": "Explora a dimensao tatil da alegoria em moedas e a circulacao corporal do feminino soberano.",
+    "featured": false,
+    "tags": [
+      "haptico",
+      "moeda",
+      "circulacao"
+    ],
+    "sourcePath": "ideias/Haptic_Dimension.md",
+    "updatedAt": "2026-04-03",
+    "excerpt": "The Haptic Dimension — Touched Allegories Core idea Coins are TOUCHED.",
+    "wordCount": 129,
+    "readingMinutes": 1,
+    "relations": {
+      "panels": [
+        5
+      ],
+      "regimes": [
+        "FUNDACIONAL",
+        "NORMATIVO"
+      ],
+      "countries": [
+        "BR",
+        "FR",
+        "US"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "capitulo-5",
+        "imagens-da-nacao"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "the-haptic-dimension-touched-allegories",
+      "level": 1,
+      "text": "The Haptic Dimension — Touched Allegories"
+    },
+    {
+      "id": "core-idea",
+      "level": 2,
+      "text": "Core idea"
+    },
+    {
+      "id": "cases",
+      "level": 2,
+      "text": "Cases"
+    },
+    {
+      "id": "theoretical-potential",
+      "level": 2,
+      "text": "Theoretical potential"
+    }
+  ],
+  "html": "<h1 id=\"the-haptic-dimension-touched-allegories\" tabindex=\"-1\">The Haptic Dimension — Touched Allegories</h1>\n<h2 id=\"core-idea\" tabindex=\"-1\">Core idea</h2>\n<p>Coins are TOUCHED. The female allegorical body on currency is not just seen but HANDLED — held, folded, pocketed, accumulated. This is the most intimate state-body contact, and purely visual analysis misses it.</p>\n<h2 id=\"cases\" tabindex=\"-1\">Cases</h2>\n<ul>\n<li><strong>UK-PENNY-1860</strong>: hundreds of millions in daily circulation. Britannia touched more than any painting in history.</li>\n<li><strong>BR-2000R-1907</strong>: white European face passing between Afro-Brazilian hands</li>\n<li><strong>US-EDUC-1896-05</strong>: sensuous semi-nude Electricity that people HELD and FOLDED</li>\n<li><strong>BE-IND-1880</strong>: La Belgique with Constitution — the social contract literally in your pocket</li>\n</ul>\n<h2 id=\"theoretical-potential\" tabindex=\"-1\">Theoretical potential</h2>\n<ul>\n<li>Haptic vs. optic: Riegl's distinction applied to state iconography</li>\n<li>The coin as the most democratic and most intimate medium of Feminilidade de Estado</li>\n<li>Touch as a form of the Contrato Sexual Visual that bypasses the gaze</li>\n</ul>\n",
+  "plainText": "The Haptic Dimension — Touched Allegories Core idea Coins are TOUCHED. The female allegorical body on currency is not just seen but HANDLED — held, folded, pocketed, accumulated. This is the most intimate state-body contact, and purely visual analysis misses it. Cases UK-PENNY-1860 : hundreds of millions in daily circulation. Britannia touched more than any painting in history. BR-2000R-1907 : white European face passing between Afro-Brazilian hands US-EDUC-1896-05 : sensuous semi-nude Electricity that people HELD and FOLDED BE-IND-1880 : La Belgique with Constitution — the social contract literally in your pocket Theoretical potential Haptic vs. optic: Riegl's distinction applied to state iconography The coin as the most democratic and most intimate medium of Feminilidade de Estado Touch as a form of the Contrato Sexual Visual that bypasses the gaze",
+  "excerpt": "The Haptic Dimension — Touched Allegories Core idea Coins are TOUCHED.",
+  "chunks": [
+    {
+      "id": "haptic-dimension::0",
+      "heading": "Core idea",
+      "index": 0,
+      "text": "Coins are TOUCHED. The female allegorical body on currency is not just seen but HANDLED — held, folded, pocketed, accumulated. This is the most intimate state body contact, and purely visual analysis misses it.",
+      "wordCount": 34
+    },
+    {
+      "id": "haptic-dimension::0",
+      "heading": "Cases",
+      "index": 0,
+      "text": "UK PENNY 1860 : hundreds of millions in daily circulation. Britannia touched more than any painting in history. BR 2000R 1907 : white European face passing between Afro Brazilian hands US EDUC 1896 05 : sensuous semi nude Electricity that people HELD and FOLDED BE IND 1880 : La Belgique with Constitution — the social contract literally in your pocket",
+      "wordCount": 60
+    },
+    {
+      "id": "haptic-dimension::0",
+      "heading": "Theoretical potential",
+      "index": 0,
+      "text": "Haptic vs. optic: Riegl's distinction applied to state iconography The coin as the most democratic and most intimate medium of Feminilidade de Estado Touch as a form of the Contrato Sexual Visual that bypasses the gaze",
+      "wordCount": 36
+    }
+  ],
+  "backlinks": []
+}

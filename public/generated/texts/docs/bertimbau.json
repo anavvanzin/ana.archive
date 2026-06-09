@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "id": "bertimbau",
+    "slug": "bertimbau",
+    "kind": "paper",
+    "title": "BERTimbau: Pretrained BERT Models for Brazilian Portuguese",
+    "section": "methodology",
+    "sectionLabel": "Metodologia",
+    "status": "fichamento",
+    "summary": "Situa o BERTimbau como base para tarefas em portugues brasileiro relevantes ao pipeline editorial e analitico.",
+    "featured": false,
+    "tags": [
+      "bertimbau",
+      "portugues-brasileiro",
+      "embeddings"
+    ],
+    "sourcePath": "metodologia-nlp/SOUZA_NOGUEIRA_LOTUFO — BERTimbau Pretrained BERT Models for Brazilian Portuguese (2020).md",
+    "updatedAt": "2026-04-08",
+    "excerpt": "Referência ABNT NBR 6023:2025 SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto.",
+    "wordCount": 605,
+    "readingMinutes": 3,
+    "relations": {
+      "panels": [],
+      "regimes": [],
+      "countries": [
+        "BR"
+      ],
+      "corpusIds": [],
+      "docs": [
+        "justino-semantic-retrieval",
+        "helbert-lima"
+      ]
+    }
+  },
+  "toc": [
+    {
+      "id": "referencia-abnt-nbr-6023-2025",
+      "level": 2,
+      "text": "Referência ABNT NBR 6023:2025"
+    },
+    {
+      "id": "sintese",
+      "level": 2,
+      "text": "Síntese"
+    },
+    {
+      "id": "analise-critica",
+      "level": 2,
+      "text": "Análise crítica"
+    },
+    {
+      "id": "citacoes-relevantes",
+      "level": 2,
+      "text": "Citações relevantes"
+    },
+    {
+      "id": "conexoes-com-a-tese",
+      "level": 2,
+      "text": "Conexões com a tese"
+    }
+  ],
+  "html": "<h2 id=\"referencia-abnt-nbr-6023-2025\" tabindex=\"-1\">Referência ABNT NBR 6023:2025</h2>\n<p>SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto. BERTimbau: Pretrained BERT Models for Brazilian Portuguese. In: CERRI, Ricardo; PRATI, Ronaldo C. (ed.). <strong>Intelligent Systems: 9th Brazilian Conference, BRACIS 2020</strong>. Lecture Notes in Computer Science, v. 12542. Cham: Springer, 2020. p. 403-417. DOI: 10.1007/978-3-030-61377-8_28. Disponível em: <a href=\"https://link.springer.com/chapter/10.1007/978-3-030-61377-8_28\" target=\"_blank\" rel=\"noopener noreferrer\">https://link.springer.com/chapter/10.1007/978-3-030-61377-8_28</a>. Acesso em: 8 abr. 2026.</p>\n<hr>\n<h2 id=\"sintese\" tabindex=\"-1\">Síntese</h2>\n<p>O artigo apresenta o BERTimbau, o primeiro modelo BERT pré-treinado exclusivamente em português brasileiro em larga escala. A tese central é simples e de grande alcance operacional: modelos de linguagem treinados monolingualmente em português superam sistematicamente tanto modelos multilíngues (como o mBERT do Google) quanto modelos treinados para português europeu em tarefas de processamento de linguagem natural (PLN) no domínio brasileiro. Os autores treinaram dois modelos de tamanhos distintos (base e large) sobre o corpus brWaC (Brazilian Web as Corpus), composto por aproximadamente 2,68 bilhões de palavras extraídas da web em PT-BR.</p>\n<p>A arquitetura segue fielmente o BERT original de Devlin et al. (2019): encoder bidirecional baseado em Transformer, pré-treinado por duas tarefas não supervisionadas: Masked Language Model (MLM) e Next Sentence Prediction (NSP). O diferencial está no vocabulário: enquanto o mBERT compartilha um vocabulário de 119.000 tokens entre 104 línguas, o BERTimbau foi construído com vocabulário dedicado de 30.000 tokens para o português, o que resulta em representações mais eficientes e semanticamente ricas. Os modelos foram avaliados em três tarefas de downstream: Reconhecimento de Entidades Nomeadas (REN), Similaridade Semântica Textual (STS) e Reconhecimento de Implicação Textual (RTE). Em todas elas, o BERTimbau base e large superam os modelos multilíngues com margens expressivas.</p>\n<hr>\n<h2 id=\"analise-critica\" tabindex=\"-1\">Análise crítica</h2>\n<p>Para o <code>iconocracy-corpus</code>, o BERTimbau é a fundação operacional mais relevante de toda a literatura revisada. A análise de textos jurídico-históricos em PT-BR — sejam eles legislação imperial, doutrina oitocentista ou iconografia acompanhada de legenda textual — exige um modelo que compreenda as nuances morfossintáticas e semânticas do português legal brasileiro. O mBERT, treinado para 104 línguas simultaneamente, inevitavelmente dilui sua capacidade representacional para qualquer língua específica.</p>\n<p>O ponto mais relevante para a metodologia da tese não está na tarefa de STS ou RTE, mas no Reconhecimento de Entidades Nomeadas (REN). Identificar automaticamente nomes de figuras alegóricas, datas, instituições e suportes materiais nos textos do corpus é tarefa que o BERTimbau viabiliza diretamente, especialmente quando combinado com fine-tuning sobre textos jurídicos (cf. Legal-BERTimbau de Lima et al., 2021). Uma tensão metodológica a registrar: os autores avaliam o modelo sobre corpus contemporâneo da web, enquanto o <code>iconocracy-corpus</code> lida com textos históricos do século XIX. A deriva de domínio (domain shift) entre a linguagem jurídica oitocentista e o brWaC é uma variável que precisa ser gerenciada, possivelmente por fine-tuning supervisionado ou pela escolha do Legal-BERTimbau como modelo de partida.</p>\n<p>O texto de Souza, Nogueira e Lotufo é incontornável como referência metodológica porque constitui a evidência empírica de que o português brasileiro requer tratamento especializado e não pode ser subsumido ao processamento multilíngue genérico, argumento que ressoa com a própria premissa teórica da tese: a especificidade cultural-jurídica brasileira não é redutível a categorias universais.</p>\n<hr>\n<h2 id=\"citacoes-relevantes\" tabindex=\"-1\">Citações relevantes</h2>\n<blockquote>\n<p>&quot;We show that our monolingual models achieve state-of-the-art results in all three downstream tasks in comparison to multilingual BERT models.&quot; (p. 404)</p>\n</blockquote>\n<blockquote>\n<p>&quot;The vocabulary was built with 30,000 subword units using the WordPiece algorithm, trained exclusively on the brWaC corpus.&quot; (p. 406)</p>\n</blockquote>\n<hr>\n<h2 id=\"conexoes-com-a-tese\" tabindex=\"-1\">Conexões com a tese</h2>\n<ul>\n<li>Pipeline sugerido para o corpus: BERTimbau (base) + fine-tuning sobre corpus jurídico → NER de entidades iconográficas (nomes alegóricos, datas de circulação, instituições emissoras)</li>\n<li>Complementar com Legal BERTimbau (Lima et al., 2021) para análise semântica de textos doutrinários</li>\n<li>Ver também Justino et al. 2025 para aplicação direta em recuperação semântica de documentos jurídicos brasileiros</li>\n</ul>\n",
+  "plainText": "Referência ABNT NBR 6023:2025 SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto. BERTimbau: Pretrained BERT Models for Brazilian Portuguese. In: CERRI, Ricardo; PRATI, Ronaldo C. (ed.). Intelligent Systems: 9th Brazilian Conference, BRACIS 2020 . Lecture Notes in Computer Science, v. 12542. Cham: Springer, 2020. p. 403-417. DOI: 10.1007/978-3-030-61377-8_28. Disponível em: https://link.springer.com/chapter/10.1007/978-3-030-61377-8_28 . Acesso em: 8 abr. 2026. Síntese O artigo apresenta o BERTimbau, o primeiro modelo BERT pré-treinado exclusivamente em português brasileiro em larga escala. A tese central é simples e de grande alcance operacional: modelos de linguagem treinados monolingualmente em português superam sistematicamente tanto modelos multilíngues (como o mBERT do Google) quanto modelos treinados para português europeu em tarefas de processamento de linguagem natural (PLN) no domínio brasileiro. Os autores treinaram dois modelos de tamanhos distintos (base e large) sobre o corpus brWaC (Brazilian Web as Corpus), composto por aproximadamente 2,68 bilhões de palavras extraídas da web em PT-BR. A arquitetura segue fielmente o BERT original de Devlin et al. (2019): encoder bidirecional baseado em Transformer, pré-treinado por duas tarefas não supervisionadas: Masked Language Model (MLM) e Next Sentence Prediction (NSP). O diferencial está no vocabulário: enquanto o mBERT compartilha um vocabulário de 119.000 tokens entre 104 línguas, o BERTimbau foi construído com vocabulário dedicado de 30.000 tokens para o português, o que resulta em representações mais eficientes e semanticamente ricas. Os modelos foram avaliados em três tarefas de downstream: Reconhecimento de Entidades Nomeadas (REN), Similaridade Semântica Textual (STS) e Reconhecimento de Implicação Textual (RTE). Em todas elas, o BERTimbau base e large superam os modelos multilíngues com margens expressivas. Análise crítica Para o iconocracy-corpus , o BERTimbau é a fundação operacional mais relevante de toda a literatura revisada. A análise de textos jurídico-históricos em PT-BR — sejam eles legislação imperial, doutrina oitocentista ou iconografia acompanhada de legenda textual — exige um modelo que compreenda as nuances morfossintáticas e semânticas do português legal brasileiro. O mBERT, treinado para 104 línguas simultaneamente, inevitavelmente dilui sua capacidade representacional para qualquer língua específica. O ponto mais relevante para a metodologia da tese não está na tarefa de STS ou RTE, mas no Reconhecimento de Entidades Nomeadas (REN). Identificar automaticamente nomes de figuras alegóricas, datas, instituições e suportes materiais nos textos do corpus é tarefa que o BERTimbau viabiliza diretamente, especialmente quando combinado com fine-tuning sobre textos jurídicos (cf. Legal-BERTimbau de Lima et al., 2021). Uma tensão metodológica a registrar: os autores avaliam o modelo sobre corpus contemporâneo da web, enquanto o iconocracy-corpus lida com textos históricos do século XIX. A deriva de domínio (domain shift) entre a linguagem jurídica oitocentista e o brWaC é uma variável que precisa ser gerenciada, possivelmente por fine-tuning supervisionado ou pela escolha do Legal-BERTimbau como modelo de partida. O texto de Souza, Nogueira e Lotufo é incontornável como referência metodológica porque constitui a evidência empírica de que o português brasileiro requer tratamento especializado e não pode ser subsumido ao processamento multilíngue genérico, argumento que ressoa com a própria premissa teórica da tese: a especificidade cultural-jurídica brasileira não é redutível a categorias universais. Citações relevantes \"We show that our monolingual models achieve state-of-the-art results in all three downstream tasks in comparison to multilingual BERT models.\" (p. 404) \"The vocabulary was built with 30,000 subword units using the WordPiece algorithm, trained exclusively on the brWaC corpus.\" (p. 406) Conexões com a tese Pipeline sugerido para o corpus: BERTimbau (base) + fine-tuning sobre corpus jurídico → NER de entidades iconográficas (nomes alegóricos, datas de circulação, instituições emissoras) Complementar com Legal BERTimbau (Lima et al., 2021) para análise semântica de textos doutrinários Ver também Justino et al. 2025 para aplicação direta em recuperação semântica de documentos jurídicos brasileiros",
+  "excerpt": "Referência ABNT NBR 6023:2025 SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto.",
+  "chunks": [
+    {
+      "id": "bertimbau::0",
+      "heading": "Referência ABNT NBR 6023:2025",
+      "index": 0,
+      "text": "SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto. BERTimbau: Pretrained BERT Models for Brazilian Portuguese. In: CERRI, Ricardo; PRATI, Ronaldo C. (ed.). Intelligent Systems: 9th Brazilian Conference, BRACIS 2020 . Lecture Notes in Computer Science, v. 12542. Cham: Springer, 2020. p. 403 417. DOI: 10.1007/978 3 030 61377 8 28. Disponível em: https://link.springer.com/chapter/10.1007/978 3 030 61377 8 28. Acesso em: 8 abr. 2026.",
+      "wordCount": 61
+    },
+    {
+      "id": "bertimbau::0",
+      "heading": "Síntese",
+      "index": 0,
+      "text": "O artigo apresenta o BERTimbau, o primeiro modelo BERT pré treinado exclusivamente em português brasileiro em larga escala. A tese central é simples e de grande alcance operacional: modelos de linguagem treinados monolingualmente em português superam sistematicamente tanto modelos multilíngues (como o mBERT do Google) quanto modelos treinados para português europeu em tarefas de processamento de linguagem natural (PLN) no domínio brasileiro. Os autores treinaram dois modelos de tamanhos distintos (base e large) sobre o corpus brWaC (Brazilian Web as Corpus), composto por aproximadamente 2,68 bilhões de palavras extraídas da web em PT BR. A arquitetura segue fielmente o BERT original de Devlin et al. (2019): encoder bidirecional baseado em Transformer, pré treinado por duas tarefas não supervisionadas: Masked Language Model (MLM) e Next Sentence Prediction (NSP). O diferencial está no vocabulário: enquanto o mBERT compartilha um vocabulário de 119.000 tokens entre 104 línguas, o BERTimbau foi construído com vocabulário dedicado de 30.000 tokens para o português, o que resulta em representações mais eficientes e semanticamente ricas. Os modelos foram avaliados em três tarefas de downstream: Reconhecimento de Entidades Nomeadas (REN), Similaridade Semântica Textual (STS) e Reconhecimento de Implicação Textual (RTE). Em todas elas, o BERTimbau base e large superam os modelos multilíngues com margens expressivas.",
+      "wordCount": 206
+    },
+    {
+      "id": "bertimbau::0",
+      "heading": "Análise crítica",
+      "index": 0,
+      "text": "Para o iconocracy corpus , o BERTimbau é a fundação operacional mais relevante de toda a literatura revisada. A análise de textos jurídico históricos em PT BR — sejam eles legislação imperial, doutrina oitocentista ou iconografia acompanhada de legenda textual — exige um modelo que compreenda as nuances morfossintáticas e semânticas do português legal brasileiro. O mBERT, treinado para 104 línguas simultaneamente, inevitavelmente dilui sua capacidade representacional para qualquer língua específica. O ponto mais relevante para a metodologia da tese não está na tarefa de STS ou RTE, mas no Reconhecimento de Entidades Nomeadas (REN). Identificar automaticamente nomes de figuras alegóricas, datas, instituições e suportes materiais nos textos do corpus é tarefa que o BERTimbau viabiliza diretamente, especialmente quando combinado com fine tuning sobre textos jurídicos (cf. Legal BERTimbau de Lima et al., 2021). Uma tensão metodológica a registrar: os autores avaliam o modelo sobre corpus contemporâneo da web, enquanto o iconocracy corpus lida com textos históricos do século XIX. A deriva de domínio (domain shift) entre a linguagem jurídica oitocentista e o brWaC é uma variável que precisa ser gerenciada, possivelmente por fine tuning supervisionado ou pela escolha do Legal BERTimbau como modelo de partida. O texto de Souza, Nogueira e Lotufo é incontornável como referência metodológica porque constitui a evidência empírica de que o português brasileiro requer tratamento especializado e não pode ser subsumido ao processamento multilíngue genérico, argumento que ressoa com a própria premissa teórica da tese: a especificidade cultural jurídica brasileira não é redutível a categorias universais.",
+      "wordCount": 251
+    },
+    {
+      "id": "bertimbau::0",
+      "heading": "Citações relevantes",
+      "index": 0,
+      "text": "\"We show that our monolingual models achieve state of the art results in all three downstream tasks in comparison to multilingual BERT models.\" (p. 404) \"The vocabulary was built with 30,000 subword units using the WordPiece algorithm, trained exclusively on the brWaC corpus.\" (p. 406)",
+      "wordCount": 45
+    },
+    {
+      "id": "bertimbau::0",
+      "heading": "Conexões com a tese",
+      "index": 0,
+      "text": "Pipeline sugerido para o corpus: BERTimbau (base) + fine tuning sobre corpus jurídico → NER de entidades iconográficas (nomes alegóricos, datas de circulação, instituições emissoras) Complementar com Legal BERTimbau (Lima et al., 2021) para análise semântica de textos doutrinários Ver também Justino et al. 2025 para aplicação direta em recuperação semântica de documentos jurídicos brasileiros",
+      "wordCount": 55
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "legal-bert-chalkidis",
+      "title": "LEGAL-BERT: The Muppets straight out of Law School",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "justino-semantic-retrieval",
+      "title": "Evaluating BERT Models for Semantic Retrieval in Long Portuguese Legal Documents",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "helbert-lima",
+      "title": "HelBERT: A BERT-Based Pretraining Model for Public Procurement Tasks in Portuguese",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    },
+    {
+      "slug": "sessao-nlp-2026-04-08",
+      "title": "sessao-nlp-2026-04-08",
+      "section": "methodology",
+      "sectionLabel": "Metodologia"
+    }
+  ]
+}
