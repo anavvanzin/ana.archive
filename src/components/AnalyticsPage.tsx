@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pie, Cell, Legend } from 'recharts';
-import { Globe, BarChart3, Clock, HelpCircle, Sparkles } from 'lucide-react';
+import { Globe, BarChart3, Clock, HelpCircle, Sparkles, Target } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import corpusRaw from '../data/corpus-data.json';
 

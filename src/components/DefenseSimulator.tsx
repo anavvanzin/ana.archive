@@ -22,7 +22,7 @@ import { cn } from '@/src/lib/utils';
 import { useAuth } from '../lib/AuthContext';
 import { db } from '../lib/firebase';
 import { collection, query, onSnapshot, doc, setDoc, deleteDoc, serverTimestamp, orderBy, limit } from 'firebase/firestore';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '../lib/gemini';
 import Markdown from 'react-markdown';
 
 interface DefenseMessage {
@@ -110,11 +110,6 @@ export function DefenseSimulator() {
     try {
       await setDoc(doc(db, 'users', user.uid, 'defense_sessions', userMsg.id), userMsg);
 
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       const nextPersona = isDefenseActive ? PERSONAS[currentRound % PERSONAS.length] : PERSONAS[0];
       setActivePersona(nextPersona);
 
@@ -123,25 +118,25 @@ export function DefenseSimulator() {
         parts: [{ text: m.content }]
       }));
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3.1-pro-preview',
+      const systemInstruction = `
+        Você está participando de um SIMULADOR DE BANCA DE DEFESA DE TESE.
+        Seu papel atual é: ${nextPersona.name} (${nextPersona.role}).
+        ${nextPersona.instruction}
+        
+        REGRAS DA BANCA:
+        1. Seja formal, acadêmico e desafiador.
+        2. Faça perguntas difíceis.
+        3. Não dê respostas prontas, peça justificativas.
+        4. Se o aluno for vago, pressione por detalhes.
+        5. Mantenha o tom de uma defesa de doutorado real.
+        
+        Contexto da Tese: IURIS VISIO - A Justiça de Trajano na Iconografia Jurídica.
+      `;
+
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: [...history, { role: 'user', parts: [{ text: input }] }],
-        config: {
-          systemInstruction: `
-            Você está participando de um SIMULADOR DE BANCA DE DEFESA DE TESE.
-            Seu papel atual é: ${nextPersona.name} (${nextPersona.role}).
-            ${nextPersona.instruction}
-            
-            REGRAS DA BANCA:
-            1. Seja formal, acadêmico e desafiador.
-            2. Faça perguntas difíceis.
-            3. Não dê respostas prontas, peça justificativas.
-            4. Se o aluno for vago, pressione por detalhes.
-            5. Mantenha o tom de uma defesa de doutorado real.
-            
-            Contexto da Tese: IURIS VISIO - A Justiça de Trajano na Iconografia Jurídica.
-          `
-        }
+        systemInstruction,
       });
 
       const responseText = response.text || 'Desculpe, não consegui gerar uma resposta.';

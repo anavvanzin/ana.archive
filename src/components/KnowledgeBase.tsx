@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { BookOpen, Plus, Trash2, Send, Bot, User, Loader2, Save, X, MessageSquare, FileText, Search, Wand2, List, Quote } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '../lib/gemini';
 import Markdown from 'react-markdown';
 import { useAuth } from '../lib/AuthContext';
 import { db } from '../lib/firebase';
@@ -151,11 +151,6 @@ export function KnowledgeBase() {
     setIsLoading(true);
 
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       const prompt = `
 Você é um assistente de pesquisa acadêmica (um "Mini NotebookLM").
 Sua tarefa é responder à pergunta do usuário baseando-se EXCLUSIVAMENTE no documento fornecido abaixo.
@@ -169,12 +164,10 @@ ${activeDoc.content}
 Pergunta do usuário: ${userMessage}
 `;
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3.1-pro-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: {
-          systemInstruction: `${PERSONAS[activePersona].instruction} Baseie-se EXCLUSIVAMENTE no documento fornecido. Se a resposta não estiver lá, admita. Seja preciso e cite o texto quando relevante.`
-        }
+        systemInstruction: `${PERSONAS[activePersona].instruction} Baseie-se EXCLUSIVAMENTE no documento fornecido. Se a resposta não estiver lá, admita. Seja preciso e cite o texto quando relevante.`
       });
 
       setMessages(prev => ({
@@ -197,11 +190,6 @@ Pergunta do usuário: ${userMessage}
     setIsAiActionLoading(true);
 
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       let prompt = '';
       let systemInstruction = '';
 
@@ -216,10 +204,10 @@ Pergunta do usuário: ${userMessage}
         systemInstruction = "Você é um assistente de pesquisa. Extraia as citações principais do texto.";
       }
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3-flash-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: { systemInstruction }
+        systemInstruction
       });
 
       const result = response.text || '';
@@ -243,11 +231,6 @@ Pergunta do usuário: ${userMessage}
     setIsCompiling(true);
     
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       const docsToCompile = documents.filter(d => selectedDocs.has(d.id));
       const context = docsToCompile.map(d => `--- TÍTULO: ${d.title} ---\n${d.content}`).join('\n\n');
 
@@ -259,12 +242,10 @@ ${context}
 
 Gere o rascunho em formato Markdown.`;
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3.1-pro-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: {
-          systemInstruction: "Você é um especialista em redação acadêmica. Sintetize e estruture as anotações em um rascunho coeso."
-        }
+        systemInstruction: "Você é um especialista em redação acadêmica. Sintetize e estruture as anotações em um rascunho coeso."
       });
 
       const draftContent = response.text || '';

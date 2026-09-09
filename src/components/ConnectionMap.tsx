@@ -4,7 +4,7 @@ import { useAuth } from '../lib/AuthContext';
 import { db } from '../lib/firebase';
 import { collection, query, getDocs, DocumentSnapshot } from 'firebase/firestore';
 import { Network, Loader2 } from 'lucide-react';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '../lib/gemini';
 
 interface FirestoreDoc {
   id: string;
@@ -57,11 +57,6 @@ export function ConnectionMap() {
         }
 
         // Use Gemini to find connections
-        const apiKey = process.env.GEMINI_API_KEY;
-        if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-        const ai = new GoogleGenAI({ apiKey });
-        
         const docsContext = docs.map(d => `ID: ${d.id} | Título: ${d.title} | Resumo do conteúdo: ${d.content.substring(0, 500)}...`).join('\n\n');
         
         const prompt = `
@@ -73,12 +68,10 @@ Documentos:
 ${docsContext}
 `;
 
-        const response = await ai.models.generateContent({
-          model: 'gemini-3.1-flash-lite-preview',
+        const response = await generateWithGemini({
+          model: 'gemini-3.8-flash',
           contents: prompt,
-          config: {
-            systemInstruction: "Você é um analista de dados. Retorne apenas JSON válido."
-          }
+          systemInstruction: "Você é um analista de dados. Retorne apenas JSON válido."
         });
 
         let linksData: any[] = [];

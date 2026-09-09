@@ -1,9 +1,11 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { BookOpen, Search, Sparkles, Loader2, ArrowLeft, ArrowRight, Bookmark, Tag, History, CheckCircle, ExternalLink, HelpCircle } from 'lucide-react';
+import { BookOpen, Search, Sparkles, Loader2, ArrowLeft, ArrowRight, Bookmark, Tag, History, CheckCircle, ExternalLink, HelpCircle, FileText } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import MiniSearch from 'minisearch';
 import Markdown from 'react-markdown';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '@/src/lib/gemini';
+import { useAuth } from '../lib/AuthContext';
+import { createGoogleDoc } from '../lib/googleDocs';
 
 type DocMetadata = {
   id: string;
@@ -56,6 +58,36 @@ export function ThesisReader() {
   // IA Simulation / Critique State
   const [isAiLoading, setIsAiLoading] = useState(false);
   const [aiCritique, setAiCritique] = useState<string | null>(null);
+
+  // Google Docs Export State
+  const { accessToken, requestWorkspaceAccess } = useAuth();
+  const [isExportingGDoc, setIsExportingGDoc] = useState(false);
+  const [gDocExportSuccess, setGDocExportSuccess] = useState<string | null>(null);
+
+  const handleExportToGoogleDoc = async () => {
+    if (!activeDoc) return;
+    setIsExportingGDoc(true);
+    setGDocExportSuccess(null);
+    try {
+      let token = accessToken;
+      if (!token) {
+        token = await requestWorkspaceAccess();
+      }
+      if (!token) throw new Error('Não foi possível obter acesso ao Google Docs.');
+
+      const title = `[Tese] ${activeDoc.meta.title}`;
+      const headerInfo = `# ${activeDoc.meta.title}\n\n**Seção:** ${activeDoc.meta.sectionLabel}\n**Status:** ${activeDoc.meta.status}\n**Resumo:** ${activeDoc.meta.summary}\n\n---\n\n`;
+      const fullText = headerInfo + (activeDoc.plainText || '');
+
+      const created = await createGoogleDoc(token, title, fullText);
+      setGDocExportSuccess(created.webViewLink);
+    } catch (err: any) {
+      console.error('Error exporting chapter to Google Docs:', err);
+      alert(err.message || 'Erro ao exportar para o Google Docs.');
+    } finally {
+      setIsExportingGDoc(false);
+    }
+  };
   
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -162,12 +194,15 @@ export function ThesisReader() {
           );
 
           // Reordena nossos resultados com base nos scores semânticos
-          const semanticMap = new Map(semanticResults.map((s: any) => [s.id, s.score]));
-          results = results.map(r => ({
-            ...r,
-            semanticScore: semanticMap.get(r.slug) || 0,
-            score: (semanticMap.get(r.slug) || 0) * 0.7 + r.score * 0.3 // Combinação híbrida
-          })).sort((a, b) => b.score - a.score);
+          const semanticMap = new Map<string, number>(semanticResults.map((s: any) => [s.id, Number(s.score) || 0]));
+          results = results.map(r => {
+            const semScore = semanticMap.get(r.slug) || 0;
+            return {
+              ...r,
+              semanticScore: semScore,
+              score: semScore * 0.7 + r.score * 0.3 // Combinação híbrida
+            };
+          }).sort((a, b) => b.score - a.score);
 
         } catch (err) {
           console.error("Erro no Rerank semântico, utilizando apenas busca lexical:", err);
@@ -193,12 +228,6 @@ export function ThesisReader() {
     setAiCritique(null);
 
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) {
-        throw new Error("GEMINI_API_KEY is not set");
-      }
-
-      const ai = new GoogleGenAI({ apiKey });
       const prompt = `Você é um avaliador de banca de doutorado extremamente inteligente, perspicaz e construtivo.
 O capítulo ou texto da tese que você irá ler se chama: "${activeDoc.meta.title}" (${activeDoc.meta.sectionLabel}).
 Resumo do capítulo: "${activeDoc.meta.summary}"
@@ -214,7 +243,7 @@ Analise o conteúdo deste capítulo sob a perspectiva de uma banca de doutorado 
 
 Forneça a resposta formatada em Markdown legível e com estilo Stardew Valley/envelhecido (acadêmico e preciso), em Português.`;
 
-      const response = await ai.models.generateContent({
+      const response = await generateWithGemini({
         model: 'gemini-3.5-flash',
         contents: prompt,
       });
@@ -405,6 +434,30 @@ Forneça a resposta formatada em Markdown legível e com estilo Stardew Valley/e
                 <h1 className="text-2xl sm:text-3xl font-bold text-[#5c3a21] leading-tight font-serif">
                   {activeDoc.meta.title}
                 </h1>
+
+                <div className="mt-3 flex items-center gap-2 flex-wrap">
+                  <button
+                    onClick={handleExportToGoogleDoc}
+                    disabled={isExportingGDoc}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#4285f4] text-white rounded-lg text-xs font-pixel shadow-[2px_2px_0px_0px_#1f5acc] hover:bg-[#3367d6] active:translate-y-[1px] disabled:opacity-50 transition-all"
+                    title="Exportar este capítulo para um novo documento no Google Docs"
+                  >
+                    {isExportingGDoc ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FileText className="w-3.5 h-3.5" />}
+                    <span>{isExportingGDoc ? 'Exportando...' : 'Exportar para Google Docs'}</span>
+                  </button>
+                  {gDocExportSuccess && (
+                    <a
+                      href={gDocExportSuccess}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#4a7c59] text-white rounded-lg text-xs font-bold hover:bg-[#5b966d] shadow-[2px_2px_0px_0px_#2d4a35] transition-all"
+                    >
+                      <CheckCircle className="w-3.5 h-3.5" />
+                      <span>Abrir no Google Docs</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                </div>
               </div>
 
               {/* Tabela de Conteúdos Interna (ToC) */}

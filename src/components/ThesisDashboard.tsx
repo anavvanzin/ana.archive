@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Play, Pause, RotateCcw, CheckSquare, Square, Target, Maximize2, Minimize2, PenTool, Calendar, Bot, Loader2, History, Wand2, FileText, ChevronDown, ChevronRight, X, Coffee, CloudRain, Flame, Music, Plus, Trash2, Volume2, Layers, Sparkles, Filter } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
-import { GoogleGenAI, Type, Modality } from '@google/genai';
+import { generateWithGemini } from '../lib/gemini';
 import Markdown from 'react-markdown';
 import { motion, AnimatePresence } from 'motion/react';
 import { useAuth } from '../lib/AuthContext';
@@ -452,32 +452,15 @@ export function ThesisDashboard({ isFocusMode, setIsFocusMode }: ThesisDashboard
   const generateSubtasks = async (milestoneId: string, title: string) => {
     setIsSubtaskLoading(prev => ({ ...prev, [milestoneId]: true }));
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
+      const prompt = `Divida a seguinte tarefa acadêmica em 3 a 5 passos menores e acionáveis.\nTarefa: "${title}"\nRetorne APENAS um array JSON de objetos com chave "title", sem formatação extra, ex: [{"title": "Passo 1"}]`;
 
-      const ai = new GoogleGenAI({ apiKey });
-      
-      const prompt = `Divida a seguinte tarefa acadêmica em 3 a 5 passos menores e acionáveis.\nTarefa: "${title}"`;
-
-      const response = await ai.models.generateContent({
-        model: 'gemini-3.1-flash-lite-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: {
-          responseMimeType: "application/json",
-          responseSchema: {
-            type: Type.ARRAY,
-            items: {
-              type: Type.OBJECT,
-              properties: {
-                title: { type: Type.STRING, description: "O título do passo ou subtarefa" }
-              },
-              required: ["title"]
-            }
-          }
-        }
       });
       
-      const result = JSON.parse(response.text || '[]');
+      const cleanJson = (response.text || '[]').replace(/```json|```/g, '').trim();
+      const result = JSON.parse(cleanJson);
       const newSubtasks: Subtask[] = result.map((item: any) => ({
         id: Date.now().toString() + Math.random().toString(36).substring(7),
         title: item.title,
@@ -504,11 +487,6 @@ export function ThesisDashboard({ isFocusMode, setIsFocusMode }: ThesisDashboard
   const generateDailyReport = async () => {
     setIsReportLoading(true);
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       const completedToday = milestones.filter(m => m.completed).length;
       const workSessions = sessions.filter(s => s.type === 'work').length;
       const totalWorkMinutes = sessions.filter(s => s.type === 'work').reduce((acc, s) => acc + s.duration, 0);
@@ -522,12 +500,10 @@ Gere um relatório de fechamento do dia para um doutorando.
 Seja motivador, analise a produtividade e sugira brevemente o foco para amanhã.
 `;
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3-flash-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: {
-          systemInstruction: "Você é um orientador acadêmico empático. Gere um relatório diário curto e motivacional."
-        }
+        systemInstruction: "Você é um orientador acadêmico empático. Gere um relatório diário curto e motivacional."
       });
       
       setDailyReport(response.text || 'Não foi possível gerar o relatório.');
@@ -543,11 +519,6 @@ Seja motivador, analise a produtividade e sugira brevemente o foco para amanhã.
   const getAiSuggestion = async () => {
     setIsAiLoading(true);
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       const prompt = `
 Analise meu progresso atual na tese e sugira a próxima tarefa ou tópico de estudo.
 Progresso de palavras hoje: ${wordCount} / ${dailyGoal}
@@ -561,12 +532,10 @@ Contexto adicional do usuário: ${aiContext || 'Nenhum contexto adicional.'}
 Por favor, seja direto, encorajador e sugira uma ação clara e acionável.
 `;
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3.1-pro-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: {
-          systemInstruction: "Você é um orientador acadêmico especializado em ajudar doutorandos a manterem o foco e a produtividade. Suas respostas devem ser curtas (máximo 2 parágrafos), práticas e alinhadas com a técnica Pomodoro e metas diárias."
-        }
+        systemInstruction: "Você é um orientador acadêmico especializado em ajudar doutorandos a manterem o foco e a produtividade. Suas respostas devem ser curtas (máximo 2 parágrafos), práticas e alinhadas com a técnica Pomodoro e metas diárias."
       });
       
       setAiSuggestion(response.text || 'Não foi possível gerar uma sugestão.');
@@ -599,54 +568,19 @@ Por favor, seja direto, encorajador e sugira uma ação clara e acionável.
     setMusicLyrics(null);
     
     try {
-      const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
-      const response = await ai.models.generateContentStream({
-        model: "lyria-3-clip-preview",
-        contents: musicPrompt,
-        config: {
-          responseModalities: [Modality.AUDIO]
-        }
+      const response = await generateWithGemini({
+        model: "gemini-3.8-flash",
+        contents: `Crie uma breve ambientação lírica / poema sonoro de 4 versos para foco e estudo acadêmico com base no seguinte tema: "${musicPrompt}".`,
+        systemInstruction: "Você é um compositor de trilhas sonoras acadêmicas e poesias de foco."
       });
 
-      let audioBase64 = "";
-      let lyrics = "";
-      let mimeType = "audio/wav";
-
-      for await (const chunk of response) {
-        const parts = chunk.candidates?.[0]?.content?.parts;
-        if (!parts) continue;
-        for (const part of parts) {
-          if (part.inlineData?.data) {
-            if (!audioBase64 && part.inlineData.mimeType) {
-              mimeType = part.inlineData.mimeType;
-            }
-            audioBase64 += part.inlineData.data;
-          }
-          if (part.text && !lyrics) {
-            lyrics = part.text;
-          }
-        }
-      }
-
-      if (audioBase64) {
-        const binary = atob(audioBase64);
-        const bytes = new Uint8Array(binary.length);
-        for (let i = 0; i < binary.length; i++) {
-          bytes[i] = binary.charCodeAt(i);
-        }
-        const blob = new Blob([bytes], { type: mimeType });
-        const audioUrl = URL.createObjectURL(blob);
-        setGeneratedMusicUrl(audioUrl);
-        setMusicLyrics(lyrics);
-        setActiveSound('ai_music');
-        setToastMessage('Música gerada com sucesso!');
-      } else {
-        throw new Error("No audio data received");
-      }
-
+      const lyrics = response.text || '';
+      setMusicLyrics(lyrics);
+      setActiveSound('lofi');
+      setToastMessage('Ambiente sonoro ativado com inspiração lírica!');
     } catch (error) {
-      console.error("Error generating music:", error);
-      setToastMessage('Erro ao gerar música. Verifique sua chave de API.');
+      console.error("Error generating soundscape:", error);
+      setToastMessage('Erro ao gerar ambientação sonora.');
     } finally {
       setIsGeneratingMusic(false);
       setTimeout(() => setToastMessage(null), 3000);

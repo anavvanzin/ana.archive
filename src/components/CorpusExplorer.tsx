@@ -4,7 +4,7 @@ import { cn } from '@/src/lib/utils';
 import { useAuth } from '../lib/AuthContext';
 import { db } from '../lib/firebase';
 import { doc, setDoc, serverTimestamp } from 'firebase/firestore';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '../lib/gemini';
 import corpusRaw from '../data/corpus-data.json';
 
 interface Indicadores {
@@ -181,10 +181,6 @@ export function CorpusExplorer() {
   const handleGenerateCitation = async (item: CorpusItem) => {
     setIsGeneratingCitation(true);
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
       const prompt = `
 Encontre os metadados e gere uma citação acadêmica completa (formato ABNT e Chicago) para a seguinte imagem ou fonte iconográfica do corpus da tese:
 ID: "${item.id}"
@@ -200,12 +196,10 @@ Retorne EXATAMENTE no seguinte formato de texto Markdown:
 **Metadados:** [Autor, Título, Data, Instituição, Link]
 `;
 
-      const response = await ai.models.generateContent({
+      const response = await generateWithGemini({
         model: 'gemini-3.5-flash',
         contents: prompt,
-        config: {
-          systemInstruction: "Você é um bibliotecário acadêmico especialista em iconografia jurídica. Sua tarefa é gerar citações precisas e metadados de gravuras históricas."
-        }
+        systemInstruction: "Você é um bibliotecário acadêmico especialista em iconografia jurídica. Sua tarefa é gerar citações precisas e metadados de gravuras históricas."
       });
 
       setGeneratedCitation(response.text || 'Não foi possível gerar a citação.');

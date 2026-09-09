@@ -17,8 +17,8 @@
     "jsx": "react-jsx",
     "paths": {
       "@/*": ["./*"],
-      "@shared/*": ["../shared/*"],
-      "@shared": ["../shared/index.ts"]
+      "@shared": ["./src/lib/shared.ts"],
+      "@shared/*": ["./src/lib/*"]
     },
     "allowImportingTsExtensions": true,
     "noEmit": true

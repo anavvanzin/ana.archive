@@ -4,7 +4,7 @@ import { db } from '../lib/firebase';
 import { collection, query, onSnapshot, doc, setDoc, deleteDoc, serverTimestamp, orderBy } from 'firebase/firestore';
 import { PenTool, Plus, Trash2, Copy, Sparkles, Loader2, Save, FileText, CheckSquare, Calendar, Tag, Layers, FileEdit } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '@/src/lib/gemini';
 import Markdown from 'react-markdown';
 
 type DiaryNote = {
@@ -210,12 +210,6 @@ ${note.action ? `\n## Ação / Próximo Passo\n${note.action}` : ''}
     setAiSuggestions(null);
 
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) {
-        throw new Error("GEMINI_API_KEY is not set");
-      }
-
-      const ai = new GoogleGenAI({ apiKey });
       const prompt = `Você é o co-orientador e assistente editorial da tese "ICONOCRACIA - Feminilidade de Estado e Contrato Sexual Visual".
 Analise a seguinte nota de diário de pesquisa de campo/teórica produzida pela doutoranda:
 
@@ -236,7 +230,7 @@ Com base nos quatro conceitos centrais da tese (Contrato Sexual Visual, Feminili
 
 Retorne em Markdown limpo e em Português, no mesmo estilo de diálogo sofisticado, sem rodeios ou excesso de formalismo robótico.`;
 
-      const response = await ai.models.generateContent({
+      const response = await generateWithGemini({
         model: 'gemini-3.5-flash',
         contents: prompt,
       });

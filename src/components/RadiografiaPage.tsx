@@ -90,7 +90,7 @@ function RadarChart({ items, size = 360 }: { items: CorpusItem[]; size?: number 
     const [lx, ly] = pointAt(i, maxR + 22);
     const angle = startAngle + i * angleStep;
     const deg = (angle * 180 / Math.PI) % 360;
-    let anchor = "middle";
+    let anchor: "start" | "middle" | "end" = "middle";
     if (deg > 10 && deg < 170) anchor = "start";
     if (deg > 190 && deg < 350) anchor = "end";
     return { x: lx, y: ly, name, anchor };

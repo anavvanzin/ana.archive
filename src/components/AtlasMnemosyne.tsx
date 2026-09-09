@@ -20,7 +20,7 @@ import { cn } from '@/src/lib/utils';
 import { useAuth } from '../lib/AuthContext';
 import { db } from '../lib/firebase';
 import { collection, query, onSnapshot, doc, setDoc, deleteDoc, serverTimestamp } from 'firebase/firestore';
-import { GoogleGenAI } from '@google/genai';
+import { generateWithGemini } from '../lib/gemini';
 
 type NodeType = 'image' | 'text';
 
@@ -122,11 +122,6 @@ export function AtlasMnemosyne() {
     setIsAiConnecting(true);
     
     try {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
-
-      const ai = new GoogleGenAI({ apiKey });
-      
       const nodesContext = nodes.map(n => `ID: ${n.id}, Título: ${n.title}, Conteúdo: ${n.content}`).join('\n');
       
       const prompt = `
@@ -142,12 +137,10 @@ Retorne APENAS um JSON no formato:
 ]
 `;
 
-      const response = await ai.models.generateContent({
-        model: 'gemini-3.1-pro-preview',
+      const response = await generateWithGemini({
+        model: 'gemini-3.8-flash',
         contents: prompt,
-        config: {
-          systemInstruction: "Você é um historiador da arte especialista em encontrar conexões simbólicas entre imagens e textos. Seja profundo e poético, mas conciso."
-        }
+        systemInstruction: "Você é um historiador da arte especialista em encontrar conexões simbólicas entre imagens e textos. Seja profundo e poético, mas conciso."
       });
 
       const text = response.text || '[]';

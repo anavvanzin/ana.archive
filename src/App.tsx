@@ -19,9 +19,11 @@ import { RadiografiaPage } from './components/RadiografiaPage';
 import { AnalyticsPage } from './components/AnalyticsPage';
 import { DiaryPage } from './components/DiaryPage';
 import { ThesisReader } from './components/ThesisReader';
+import { GoogleDocsManager } from './components/GoogleDocsManager';
+import { GoogleKeepHub } from './components/GoogleKeepHub';
 
 export default function App() {
-  const { user, loading, signIn } = useAuth();
+  const { user, loading, isSigningIn, error, signIn } = useAuth();
   const [activeTab, setActiveTab] = useState<TabType>('thesis');
   const [isFocusMode, setIsFocusMode] = useState(false);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -42,13 +44,30 @@ export default function App() {
       >
         <div className="bg-[#fdf6e3] border-4 border-[#8b5a2b] rounded-xl p-8 shadow-[8px_8px_0px_0px_rgba(139,90,43,0.3)] max-w-md w-full text-center">
           <h1 className="text-4xl font-pixel text-[#5c3a21] uppercase tracking-wide mb-4">IURIS VISIO</h1>
-          <p className="text-[#8b5a2b] font-medium mb-8">Faça login para acessar sua tese, base de conhecimento e progresso.</p>
+          <p className="text-[#8b5a2b] font-medium mb-6">Faça login para acessar sua tese, base de conhecimento e progresso.</p>
+          
+          {error && (
+            <div className="mb-6 p-3 bg-[#c84b31]/10 border-2 border-[#c84b31] rounded-xl text-[#c84b31] text-xs font-pixel text-left">
+              {error}
+            </div>
+          )}
+
           <button 
             onClick={signIn}
-            className="w-full flex items-center justify-center gap-3 bg-[#4a7c59] text-[#fdf6e3] border-4 border-[#2d4a35] rounded-xl px-6 py-4 font-pixel uppercase text-lg shadow-[4px_4px_0px_0px_#2d4a35] hover:bg-[#5b966d] active:translate-y-[4px] active:shadow-none transition-all"
+            disabled={isSigningIn}
+            className="w-full flex items-center justify-center gap-3 bg-[#4a7c59] text-[#fdf6e3] border-4 border-[#2d4a35] rounded-xl px-6 py-4 font-pixel uppercase text-lg shadow-[4px_4px_0px_0px_#2d4a35] hover:bg-[#5b966d] active:translate-y-[4px] active:shadow-none transition-all disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            <LogIn className="w-6 h-6" />
-            Entrar com Google
+            {isSigningIn ? (
+              <>
+                <Loader2 className="w-6 h-6 animate-spin" />
+                Autenticando...
+              </>
+            ) : (
+              <>
+                <LogIn className="w-6 h-6" />
+                Entrar com Google
+              </>
+            )}
           </button>
         </div>
       </div>
@@ -85,6 +104,10 @@ export default function App() {
             <AIAssistant />
           ) : activeTab === 'knowledge' ? (
             <KnowledgeBase />
+          ) : activeTab === 'gdocs' ? (
+            <GoogleDocsManager />
+          ) : activeTab === 'keep' ? (
+            <GoogleKeepHub />
           ) : activeTab === 'corpus' ? (
             <CorpusExplorer />
           ) : activeTab === 'radiografia' ? (

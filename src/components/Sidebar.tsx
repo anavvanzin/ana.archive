@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { cn } from '@/src/lib/utils';
-import { LayoutDashboard, ListTodo, AlertTriangle, CalendarDays, Bot, FileText, Target, X, BookOpen, Network, LogOut, Trophy, Globe, Layers, ShieldCheck, Compass, BarChart3, PenTool, BookMarked } from 'lucide-react';
+import { LayoutDashboard, ListTodo, AlertTriangle, CalendarDays, Bot, FileText, Target, X, BookOpen, Network, LogOut, Trophy, Globe, Layers, ShieldCheck, Compass, BarChart3, PenTool, BookMarked, StickyNote } from 'lucide-react';
 import { useAuth } from '../lib/AuthContext';
 import { doc, onSnapshot } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 import { VirtualPlant } from './VirtualPlant';
 
-export type TabType = 'overview' | 'phases' | 'risks' | 'timeline' | 'ai' | 'thesis' | 'knowledge' | 'map' | 'corpus' | 'atlas' | 'defense' | 'radiografia' | 'analytics' | 'diary' | 'thesis_reader';
+export type TabType = 'overview' | 'phases' | 'risks' | 'timeline' | 'ai' | 'thesis' | 'knowledge' | 'map' | 'corpus' | 'atlas' | 'defense' | 'radiografia' | 'analytics' | 'diary' | 'thesis_reader' | 'gdocs' | 'keep';
 
 interface SidebarProps {
   activeTab: TabType;
@@ -34,6 +34,8 @@ export function Sidebar({ activeTab, setActiveTab, isOpen, setIsOpen }: SidebarP
     { id: 'risks', label: 'Riscos & Mitigação', icon: AlertTriangle },
     { id: 'thesis', label: 'Tese Tracker', icon: Target },
     { id: 'thesis_reader', label: 'Leitor da Tese', icon: BookMarked },
+    { id: 'gdocs', label: 'Google Docs', icon: FileText },
+    { id: 'keep', label: 'Google Keep', icon: StickyNote },
     { id: 'diary', label: 'Diário de Campo', icon: PenTool },
     { id: 'corpus', label: 'Explorador de Corpus', icon: Globe },
     { id: 'radiografia', label: 'Radiografia', icon: Compass },

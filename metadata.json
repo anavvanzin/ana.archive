@@ -1,5 +1,8 @@
 {
   "name": "IURIS VISIO Roadmap",
-  "description": "Motor de Análise Iconográfica Jurídica com IA - Roadmap Estratégico e Assistente IA",
-  "requestFramePermissions": []
+  "description": "Motor de Análise Iconográfica Jurídica com IA, Integração Google Docs, Drive & Keep e Roadmap Estratégico",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
