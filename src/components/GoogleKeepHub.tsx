@@ -34,7 +34,10 @@ import {
   Loader2, 
   X,
   CheckCircle2,
-  AlertCircle
+  AlertCircle,
+  LayoutGrid,
+  List,
+  Edit3
 } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 
@@ -102,10 +105,30 @@ export function GoogleKeepHub() {
   const [editingNote, setEditingNote] = useState<KeepNote | null>(null);
   const [noteToDelete, setDocToDelete] = useState<KeepNote | null>(null);
   const [isExportingDocId, setIsExportingDocId] = useState<string | null>(null);
+  const [viewMode, setViewMode] = useState<'masonry' | 'list'>('masonry');
 
   const showToast = (msg: string) => {
     setToastMessage(msg);
     setTimeout(() => setToastMessage(null), 3500);
+  };
+
+  const handleUpdateNote = async (updatedNote: KeepNote) => {
+    if (!user) return;
+    try {
+      await updateDoc(doc(db, 'users', user.uid, 'keep_notes', updatedNote.id), {
+        title: updatedNote.title,
+        content: updatedNote.content,
+        color: updatedNote.color,
+        pinned: updatedNote.pinned,
+        checklist: updatedNote.checklist,
+        labels: updatedNote.labels,
+      });
+      setEditingNote(null);
+      showToast('Nota atualizada com sucesso!');
+    } catch (err) {
+      console.error('Error updating note:', err);
+      showToast('Erro ao atualizar nota.');
+    }
   };
 
   // Real-time listener for Firestore Keep Notes
@@ -381,25 +404,59 @@ export function GoogleKeepHub() {
         </div>
       )}
 
-      {/* Quick Filter & Search Bar */}
-      <div className="mt-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 shrink-0">
-        <div className="relative flex-1 max-w-md">
-          <Search className="w-4 h-4 text-[#8b5a2b] absolute left-3 top-1/2 -translate-y-1/2" />
-          <input
-            type="text"
-            placeholder="Pesquisar notas, checklists ou tags..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full bg-[#fdf6e3] border-2 border-[#8b5a2b] rounded-xl pl-9 pr-3 py-2 text-xs font-bold text-[#5c3a21] placeholder-[#8b5a2b]/60 focus:outline-none focus:border-[#d97706]"
-          />
-          {searchQuery && (
-            <button 
-              onClick={() => setSearchQuery('')}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8b5a2b] hover:text-[#5c3a21]"
+      {/* Quick Filter & Search Bar + View Switcher */}
+      <div className="mt-4 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 shrink-0">
+        <div className="flex items-center gap-2 flex-1">
+          <div className="relative flex-1 max-w-md">
+            <Search className="w-4 h-4 text-[#8b5a2b] absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              placeholder="Pesquisar notas, checklists ou tags..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full bg-[#fdf6e3] border-2 border-[#8b5a2b] rounded-xl pl-9 pr-3 py-2 text-xs font-bold text-[#5c3a21] placeholder-[#8b5a2b]/60 focus:outline-none focus:border-[#d97706]"
+            />
+            {searchQuery && (
+              <button 
+                onClick={() => setSearchQuery('')}
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8b5a2b] hover:text-[#5c3a21]"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            )}
+          </div>
+
+          {/* View Mode Switcher (Responsive Masonry Grid vs Single Column List) */}
+          <div className="flex items-center bg-[#fdf6e3] border-2 border-[#8b5a2b] rounded-xl p-1 shadow-[2px_2px_0px_0px_rgba(139,90,43,0.2)] shrink-0">
+            <button
+              type="button"
+              onClick={() => setViewMode('masonry')}
+              className={cn(
+                "px-2.5 py-1 rounded-lg text-xs font-pixel flex items-center gap-1.5 transition-all",
+                viewMode === 'masonry'
+                  ? "bg-[#d97706] text-white shadow-sm font-bold"
+                  : "text-[#8b5a2b] hover:text-[#5c3a21] hover:bg-black/5"
+              )}
+              title="Visualização em Grade Masonry (Mosaico dinâmico por altura)"
             >
-              <X className="w-3.5 h-3.5" />
+              <LayoutGrid className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Mosaico</span>
             </button>
-          )}
+            <button
+              type="button"
+              onClick={() => setViewMode('list')}
+              className={cn(
+                "px-2.5 py-1 rounded-lg text-xs font-pixel flex items-center gap-1.5 transition-all",
+                viewMode === 'list'
+                  ? "bg-[#d97706] text-white shadow-sm font-bold"
+                  : "text-[#8b5a2b] hover:text-[#5c3a21] hover:bg-black/5"
+              )}
+              title="Visualização em Lista Única centralizada"
+            >
+              <List className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Lista</span>
+            </button>
+          </div>
         </div>
 
         {/* Labels Filter Chips */}
@@ -678,7 +735,7 @@ export function GoogleKeepHub() {
             )}
           </div>
         ) : (
-          /* Cards Grid */
+          /* Cards Grid / Masonry Layout */
           <div className="space-y-6">
             {/* PINNED NOTES SECTION */}
             {pinnedNotes.length > 0 && (
@@ -687,18 +744,29 @@ export function GoogleKeepHub() {
                   <Pin className="w-3.5 h-3.5 fill-[#d97706] text-[#d97706]" />
                   <span>Fixadas ({pinnedNotes.length})</span>
                 </h2>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                <div
+                  className={
+                    viewMode === 'masonry'
+                      ? "columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4 [column-fill:_balance]"
+                      : "max-w-2xl mx-auto space-y-4"
+                  }
+                >
                   {pinnedNotes.map((note) => (
-                    <NoteCard
+                    <div
                       key={note.id}
-                      note={note}
-                      onTogglePin={() => handleTogglePin(note)}
-                      onToggleChecklist={(itemId) => handleToggleChecklistItem(note, itemId)}
-                      onDelete={() => setDocToDelete(note)}
-                      onCopyToKeep={() => handleCopyToKeep(note)}
-                      onExportDoc={() => handleExportToGoogleDoc(note)}
-                      isExporting={isExportingDocId === note.id}
-                    />
+                      className={viewMode === 'masonry' ? "break-inside-avoid inline-block w-full mb-4" : ""}
+                    >
+                      <NoteCard
+                        note={note}
+                        onClick={() => setEditingNote(note)}
+                        onTogglePin={() => handleTogglePin(note)}
+                        onToggleChecklist={(itemId) => handleToggleChecklistItem(note, itemId)}
+                        onDelete={() => setDocToDelete(note)}
+                        onCopyToKeep={() => handleCopyToKeep(note)}
+                        onExportDoc={() => handleExportToGoogleDoc(note)}
+                        isExporting={isExportingDocId === note.id}
+                      />
+                    </div>
                   ))}
                 </div>
               </div>
@@ -712,18 +780,29 @@ export function GoogleKeepHub() {
                     Outras Notas ({otherNotes.length})
                   </h2>
                 )}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                <div
+                  className={
+                    viewMode === 'masonry'
+                      ? "columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4 [column-fill:_balance]"
+                      : "max-w-2xl mx-auto space-y-4"
+                  }
+                >
                   {otherNotes.map((note) => (
-                    <NoteCard
+                    <div
                       key={note.id}
-                      note={note}
-                      onTogglePin={() => handleTogglePin(note)}
-                      onToggleChecklist={(itemId) => handleToggleChecklistItem(note, itemId)}
-                      onDelete={() => setDocToDelete(note)}
-                      onCopyToKeep={() => handleCopyToKeep(note)}
-                      onExportDoc={() => handleExportToGoogleDoc(note)}
-                      isExporting={isExportingDocId === note.id}
-                    />
+                      className={viewMode === 'masonry' ? "break-inside-avoid inline-block w-full mb-4" : ""}
+                    >
+                      <NoteCard
+                        note={note}
+                        onClick={() => setEditingNote(note)}
+                        onTogglePin={() => handleTogglePin(note)}
+                        onToggleChecklist={(itemId) => handleToggleChecklistItem(note, itemId)}
+                        onDelete={() => setDocToDelete(note)}
+                        onCopyToKeep={() => handleCopyToKeep(note)}
+                        onExportDoc={() => handleExportToGoogleDoc(note)}
+                        isExporting={isExportingDocId === note.id}
+                      />
+                    </div>
                   ))}
                 </div>
               </div>
@@ -732,9 +811,26 @@ export function GoogleKeepHub() {
         )}
       </div>
 
+      {/* EDITING NOTE MODAL */}
+      {editingNote && (
+        <EditNoteModal
+          note={editingNote}
+          onClose={() => setEditingNote(null)}
+          onSave={handleUpdateNote}
+          onDelete={() => {
+            const toDel = editingNote;
+            setEditingNote(null);
+            setDocToDelete(toDel);
+          }}
+          onCopyToKeep={() => handleCopyToKeep(editingNote)}
+          onExportDoc={() => handleExportToGoogleDoc(editingNote)}
+          isExporting={isExportingDocId === editingNote.id}
+        />
+      )}
+
       {/* CONFIRMATION MODAL FOR DELETING NOTE */}
       {noteToDelete && (
-        <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4 animate-fadeIn">
           <div className="bg-[#fdf6e3] border-4 border-[#c84b31] rounded-2xl max-w-sm w-full p-5 shadow-[8px_8px_0px_0px_rgba(200,75,49,0.3)]">
             <h3 className="text-base font-pixel text-[#c84b31] uppercase mb-2">Excluir Nota?</h3>
             <p className="text-xs text-[#8b5a2b] mb-4">
@@ -766,6 +862,7 @@ export function GoogleKeepHub() {
 // NOTE CARD COMPONENT
 interface NoteCardProps {
   note: KeepNote;
+  onClick: () => void;
   onTogglePin: () => void;
   onToggleChecklist: (itemId: string) => void;
   onDelete: () => void;
@@ -776,6 +873,7 @@ interface NoteCardProps {
 
 function NoteCard({
   note,
+  onClick,
   onTogglePin,
   onToggleChecklist,
   onDelete,
@@ -787,7 +885,8 @@ function NoteCard({
 
   return (
     <div
-      className="rounded-2xl p-4 border-2 shadow-[3px_3px_0px_0px_rgba(0,0,0,0.1)] flex flex-col justify-between transition-all hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,0.15)] hover:-translate-y-0.5 group"
+      onClick={onClick}
+      className="w-full rounded-2xl p-4 border-2 shadow-[3px_3px_0px_0px_rgba(0,0,0,0.1)] flex flex-col justify-between transition-all hover:shadow-[5px_5px_0px_0px_rgba(0,0,0,0.18)] hover:-translate-y-0.5 group cursor-pointer"
       style={{
         backgroundColor: colorConfig.bg,
         borderColor: colorConfig.border,
@@ -800,11 +899,14 @@ function NoteCard({
             className="text-xs sm:text-sm font-bold leading-snug break-words tracking-tight"
             style={{ color: colorConfig.text }}
           >
-            {note.title}
+            {note.title || 'Sem título'}
           </h3>
           <button
             type="button"
-            onClick={onTogglePin}
+            onClick={(e) => {
+              e.stopPropagation();
+              onTogglePin();
+            }}
             className={cn(
               "p-1 rounded-lg transition-all shrink-0",
               note.pinned ? "text-[#d97706] opacity-100" : "text-[#8b5a2b] opacity-0 group-hover:opacity-100 hover:bg-black/5"
@@ -815,9 +917,9 @@ function NoteCard({
           </button>
         </div>
 
-        {/* Content */}
+        {/* Content (auto-sizes height for masonry) */}
         {note.content && (
-          <p className="text-xs text-[#5c3a21] leading-relaxed whitespace-pre-line mb-3 font-medium">
+          <p className="text-xs text-[#5c3a21] leading-relaxed whitespace-pre-line mb-3 font-medium break-words">
             {note.content}
           </p>
         )}
@@ -828,8 +930,11 @@ function NoteCard({
             {note.checklist.map((item) => (
               <div
                 key={item.id}
-                onClick={() => onToggleChecklist(item.id)}
-                className="flex items-start gap-2 text-xs cursor-pointer select-none"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onToggleChecklist(item.id);
+                }}
+                className="flex items-start gap-2 text-xs cursor-pointer select-none group/item"
               >
                 <div className="mt-0.5 shrink-0">
                   {item.completed ? (
@@ -871,7 +976,10 @@ function NoteCard({
           {/* Export to Google Docs */}
           <button
             type="button"
-            onClick={onExportDoc}
+            onClick={(e) => {
+              e.stopPropagation();
+              onExportDoc();
+            }}
             disabled={isExporting}
             className="p-1.5 rounded-lg text-[#5c3a21] hover:bg-black/5 transition-all"
             title="Exportar esta nota para o Google Docs"
@@ -882,7 +990,10 @@ function NoteCard({
           {/* Send to Google Keep */}
           <button
             type="button"
-            onClick={onCopyToKeep}
+            onClick={(e) => {
+              e.stopPropagation();
+              onCopyToKeep();
+            }}
             className="p-1.5 rounded-lg text-[#d97706] hover:bg-black/5 transition-all"
             title="Copiar e abrir no Google Keep Oficial"
           >
@@ -892,7 +1003,10 @@ function NoteCard({
           {/* Delete */}
           <button
             type="button"
-            onClick={onDelete}
+            onClick={(e) => {
+              e.stopPropagation();
+              onDelete();
+            }}
             className="p-1.5 rounded-lg text-[#c84b31] hover:bg-black/5 transition-all"
             title="Excluir nota"
           >
@@ -903,3 +1017,281 @@ function NoteCard({
     </div>
   );
 }
+
+// EDIT NOTE MODAL COMPONENT (Google Keep style in-place expansion/modal)
+interface EditNoteModalProps {
+  note: KeepNote;
+  onClose: () => void;
+  onSave: (updatedNote: KeepNote) => void;
+  onDelete: () => void;
+  onCopyToKeep: () => void;
+  onExportDoc: () => void;
+  isExporting: boolean;
+}
+
+function EditNoteModal({
+  note,
+  onClose,
+  onSave,
+  onDelete,
+  onCopyToKeep,
+  onExportDoc,
+  isExporting,
+}: EditNoteModalProps) {
+  const [title, setTitle] = useState(note.title);
+  const [content, setContent] = useState(note.content);
+  const [color, setColor] = useState(note.color);
+  const [pinned, setPinned] = useState(note.pinned);
+  const [checklist, setChecklist] = useState<KeepChecklistItem[]>(note.checklist || []);
+  const [labels, setLabels] = useState<string[]>(note.labels || []);
+  const [newChecklistText, setNewChecklistText] = useState('');
+  const [isChecklistMode, setIsChecklistMode] = useState(checklist.length > 0);
+
+  const colorConfig = KEEP_COLORS.find(c => c.id === color) || KEEP_COLORS[0];
+
+  const handleAddChecklistItem = () => {
+    if (!newChecklistText.trim()) return;
+    setChecklist([
+      ...checklist,
+      { id: Date.now().toString(), text: newChecklistText.trim(), completed: false }
+    ]);
+    setNewChecklistText('');
+  };
+
+  const handleSave = () => {
+    onSave({
+      ...note,
+      title: title.trim(),
+      content: content.trim(),
+      color,
+      pinned,
+      checklist,
+      labels,
+    });
+  };
+
+  return (
+    <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto animate-fadeIn">
+      <div 
+        className="w-full max-w-xl rounded-2xl p-5 border-3 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.25)] space-y-4 max-h-[90vh] flex flex-col"
+        style={{
+          backgroundColor: colorConfig.bg,
+          borderColor: colorConfig.border,
+        }}
+      >
+        {/* Modal Top Bar */}
+        <div className="flex items-center justify-between gap-3">
+          <input
+            type="text"
+            placeholder="Título da nota"
+            value={title}
+            onChange={(e) => setTitle(e.target.value)}
+            className="w-full bg-transparent border-none text-base sm:text-lg font-bold text-[#5c3a21] placeholder-[#8b5a2b]/60 focus:outline-none"
+          />
+          <button
+            type="button"
+            onClick={() => setPinned(!pinned)}
+            className={cn(
+              "p-2 rounded-lg transition-all shrink-0",
+              pinned ? "text-[#d97706] bg-black/5" : "text-[#8b5a2b] hover:bg-black/5"
+            )}
+            title={pinned ? "Desafixar" : "Fixar"}
+          >
+            <Pin className={cn("w-4 h-4", pinned && "fill-[#d97706]")} />
+          </button>
+        </div>
+
+        {/* Scrollable Content Area */}
+        <div className="flex-1 overflow-y-auto pr-1 space-y-3">
+          {/* Text Area */}
+          <textarea
+            rows={5}
+            placeholder="Escreva sua anotação ou insight..."
+            value={content}
+            onChange={(e) => setContent(e.target.value)}
+            className="w-full bg-transparent border-none text-xs sm:text-sm font-medium text-[#5c3a21] placeholder-[#8b5a2b]/60 focus:outline-none resize-none leading-relaxed"
+          />
+
+          {/* Checklist Items */}
+          {isChecklistMode && (
+            <div className="space-y-2 pt-2 border-t border-black/10">
+              <p className="text-[11px] font-bold text-[#8b5a2b] uppercase tracking-wider">Itens da Lista:</p>
+              {checklist.map((item) => (
+                <div key={item.id} className="flex items-center gap-2 text-xs">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setChecklist(checklist.map(ci => 
+                        ci.id === item.id ? { ...ci, completed: !ci.completed } : ci
+                      ));
+                    }}
+                  >
+                    {item.completed ? (
+                      <CheckSquare className="w-4 h-4 text-[#16a34a]" />
+                    ) : (
+                      <Square className="w-4 h-4 text-[#8b5a2b]" />
+                    )}
+                  </button>
+                  <input
+                    type="text"
+                    value={item.text}
+                    onChange={(e) => {
+                      const newText = e.target.value;
+                      setChecklist(checklist.map(ci => 
+                        ci.id === item.id ? { ...ci, text: newText } : ci
+                      ));
+                    }}
+                    className={cn(
+                      "flex-1 bg-transparent border-none focus:outline-none text-xs text-[#5c3a21]",
+                      item.completed && "line-through opacity-60"
+                    )}
+                  />
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setChecklist(checklist.filter(ci => ci.id !== item.id));
+                    }}
+                    className="text-[#8b5a2b] hover:text-[#dc2626]"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              ))}
+
+              <div className="flex items-center gap-2 pt-1">
+                <Plus className="w-4 h-4 text-[#8b5a2b]" />
+                <input
+                  type="text"
+                  placeholder="Adicionar item..."
+                  value={newChecklistText}
+                  onChange={(e) => setNewChecklistText(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      e.preventDefault();
+                      handleAddChecklistItem();
+                    }
+                  }}
+                  className="w-full bg-transparent border-b border-[#8b5a2b]/40 text-xs font-medium text-[#5c3a21] placeholder-[#8b5a2b]/60 focus:outline-none pb-0.5"
+                />
+                <button
+                  type="button"
+                  onClick={handleAddChecklistItem}
+                  className="px-2.5 py-1 bg-[#8b5a2b] text-[#fdf6e3] rounded text-[11px] font-bold"
+                >
+                  Adicionar
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Tag Selector */}
+          <div className="flex items-center gap-1.5 flex-wrap pt-2 border-t border-black/10">
+            <Tag className="w-3.5 h-3.5 text-[#8b5a2b] shrink-0" />
+            {PRESET_LABELS.map((lbl) => {
+              const isSelected = labels.includes(lbl);
+              return (
+                <button
+                  key={lbl}
+                  type="button"
+                  onClick={() => {
+                    if (isSelected) {
+                      setLabels(labels.filter(l => l !== lbl));
+                    } else {
+                      setLabels([...labels, lbl]);
+                    }
+                  }}
+                  className={cn(
+                    "text-[10px] px-2 py-0.5 rounded-full font-bold transition-all border",
+                    isSelected
+                      ? "bg-[#8b5a2b] text-[#fdf6e3] border-[#5c3a21]"
+                      : "bg-black/5 text-[#5c3a21] border-transparent hover:border-[#8b5a2b]"
+                  )}
+                >
+                  #{lbl}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Modal Footer Controls */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 border-t border-black/10 shrink-0">
+          <div className="flex items-center gap-1.5 flex-wrap">
+            {/* Color swatches */}
+            {KEEP_COLORS.map((c) => (
+              <button
+                key={c.id}
+                type="button"
+                onClick={() => setColor(c.id)}
+                title={c.name}
+                style={{ backgroundColor: c.bg }}
+                className={cn(
+                  "w-5 h-5 rounded-full border transition-all",
+                  color === c.id ? "ring-2 ring-[#5c3a21] scale-110" : "border-black/20 hover:scale-105"
+                )}
+              />
+            ))}
+
+            <button
+              type="button"
+              onClick={() => setIsChecklistMode(!isChecklistMode)}
+              className={cn(
+                "p-1.5 rounded-lg text-xs font-bold flex items-center gap-1 ml-1 transition-all",
+                isChecklistMode ? "bg-[#d97706] text-white" : "text-[#8b5a2b] hover:bg-black/5"
+              )}
+              title="Alternar lista de tarefas"
+            >
+              <CheckSquare className="w-3.5 h-3.5" />
+              <span className="text-[10px]">Lista</span>
+            </button>
+
+            {/* Google Keep & Docs shortcuts */}
+            <button
+              type="button"
+              onClick={onExportDoc}
+              disabled={isExporting}
+              className="p-1.5 rounded-lg text-[#5c3a21] hover:bg-black/5 transition-all ml-1"
+              title="Exportar para Google Docs"
+            >
+              {isExporting ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FileText className="w-3.5 h-3.5" />}
+            </button>
+            <button
+              type="button"
+              onClick={onCopyToKeep}
+              className="p-1.5 rounded-lg text-[#d97706] hover:bg-black/5 transition-all"
+              title="Copiar para o Google Keep Oficial"
+            >
+              <Copy className="w-3.5 h-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={onDelete}
+              className="p-1.5 rounded-lg text-[#c84b31] hover:bg-black/5 transition-all"
+              title="Excluir nota"
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+            </button>
+          </div>
+
+          <div className="flex items-center justify-end gap-2">
+            <button
+              type="button"
+              onClick={onClose}
+              className="px-3 py-1.5 text-xs font-bold text-[#8b5a2b] hover:text-[#5c3a21]"
+            >
+              Cancelar
+            </button>
+            <button
+              type="button"
+              onClick={handleSave}
+              className="px-4 py-1.5 bg-[#4a7c59] text-white rounded-xl text-xs font-pixel shadow-[2px_2px_0px_0px_#2d4a35] hover:bg-[#5b966d] active:translate-y-[1px] active:shadow-none font-bold"
+            >
+              SALVAR
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
